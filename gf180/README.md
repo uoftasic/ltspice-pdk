@@ -2,6 +2,8 @@
 
 This library ports the nominal GF180D primitive models to LTspice 24.1.9 for Windows. The reference is ngspice 47 in iic-osic-tools, using the original `gf180mcuD` five-metal PDK with 1.1 µm top metal. The library preserves the PDK device names and uses SI geometry.
 
+[Download GF180 for LTspice](../downloads/gf180.zip?raw=true)
+
 | Family | Devices | LTspice sections |
 |---|---|---|
 | Core MOSFETs | `nfet_03v3`, `pfet_03v3`, `nfet_06v0`, `pfet_06v0`, `nfet_06v0_nvt`, and the `nfet_05v0` / `pfet_05v0` aliases | `tt ss ff sf fs` |
@@ -16,14 +18,16 @@ This library ports the nominal GF180D primitive models to LTspice 24.1.9 for Win
 
 ## Install
 
-For the copy-in ZIP, follow the [repository installation guide](../README.md#install-on-windows). The steps below apply when using the converter output directly.
+1. In LTspice, find your **User Files** folder under **Settings → Search Paths**. On Windows it is usually `Documents\LTspice`.
+2. Extract [`gf180.zip`](../downloads/gf180.zip?raw=true) and merge its `lib` folder into **User Files**.
+3. Open `lib\sub\gf180\examples\inverter_tt.net` in LTspice and click **Run**. The same folder contains `all_families_tt.net`.
 
-1. Keep `out/gf180_ltspice.lib` beside `out/models/` in the installation folder. Keep `gf180_fullnoise.lib` there if you use the thermal-noise variant.
-2. Copy `out/symbols/*.asy` into your LTspice symbol search path or place them beside the schematic. Each public device has a `Prefix X` symbol generated from its subcircuit pin order.
-3. Add a quoted `.lib` directive and select one section per simulation.
+The symbols install under `lib\sym\gf180`. Press **F2** and browse to `gf180`. If the folder does not appear, add the installed `lib\sym` folder under **Settings → Search Paths → Symbol Search Paths**. Each primitive symbol uses `Prefix X` and the model's subcircuit pin order.
+
+In your own schematic, add a quoted `.lib` directive using your **User Files** path and the corner you want.
 
 ```spice
-.lib "C:\Users\<you>\Documents\LTspice\gf180\gf180_ltspice.lib" tt
+.lib "C:\Users\<you>\Documents\LTspice\lib\sub\gf180\gf180_ltspice.lib" tt
 ```
 
 The model files are loaded through relative includes. Keep their directory structure. Run each corner in a separate simulation since a `.step` cannot select a `.lib` section.
@@ -51,15 +55,13 @@ The translated diode models use the `X` element format. Change the leading `D` i
 
 The MOS symbol defaults include the xschem junction geometry. Directly written core MOS wrappers default to zero for junction areas, perimeters and diffusion squares, as in the source subcircuits. Negative values for individual geometry arguments select the xschem formula for that argument. For example, `ad=-1` gives `floor((nf+1)/2)*W/nf*0.18u`. The xschem symbol shipped for `nfet_06v0_nvt` names `nfet_06v0`; the LTspice native symbol names `nfet_06v0_nvt`.
 
-[3.3 V inverter example](out/examples/inverter_tt.net) · [All families example](out/examples/all_families_tt.net)
-
 ## 5 V standard cells
 
-The GF180D foundry 7-track and 9-track libraries each provide 229 transistor-level subcircuits. Copy the chosen library's folder from `out/symbols/` into the LTspice symbol search path. Keep the matching SPICE deck in `out/stdcells/` and load it with the primitive models.
+The GF180D foundry 7-track and 9-track libraries each provide 229 transistor-level subcircuits. The ZIP installs their symbol folders under `lib\sym\gf180` and their model decks under `lib\sub\gf180\stdcells`. Include the deck that matches the symbol library, along with the primitive models.
 
 ```spice
-.lib "C:\path\to\out\gf180_ltspice.lib" tt
-.include "C:\path\to\out\stdcells\gf180mcu_fd_sc_mcu7t5v0.lib"
+.lib "C:\Users\<you>\Documents\LTspice\lib\sub\gf180\gf180_ltspice.lib" tt
+.include "C:\Users\<you>\Documents\LTspice\lib\sub\gf180\stdcells\gf180mcu_fd_sc_mcu7t5v0.lib"
 * Pin order: I ZN VDD VNW VPW VSS
 XU1 in out vdd vdd 0 0 gf180mcu_fd_sc_mcu7t5v0__inv_1
 ```
