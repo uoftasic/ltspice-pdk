@@ -4,9 +4,9 @@ __pycache__/
 .venv/
 
 # The working clone is separate from the pinned IHP input snapshot.
-/ihp-ltspice/pdk_main/
-/ihp-ltspice/pdk/ngspice/osdi/
-/ihp-ltspice/pdk/xyce/plugins/
+/ihpsg13/pdk_main/
+/ihpsg13/pdk/ngspice/osdi/
+/ihpsg13/pdk/xyce/plugins/
 
 # Simulation outputs and scratch directories. Keep reports and summary data.
 *.raw
@@ -21,7 +21,7 @@ __pycache__/
 /*/out/probe*/*.cir
 /*/out/probe*/*.spice
 /*/out/probe*/*.lib
-/sky130-ltspice/out/bintest/
-/sky130-ltspice/out/smoke/
+/sky130/out/bintest/
+/sky130/out/smoke/
 
 /downloads/*.tmp

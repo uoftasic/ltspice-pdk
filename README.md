@@ -4,9 +4,9 @@ Community LTspice ports of SKY130A, GF180MCU-D, and IHP SG13G2. Download the ZIP
 
 | PDK | Download | Coverage |
 | --- | --- | --- |
-| SKY130A | [Download ZIP](downloads/sky130-ltspice.zip?raw=true) | Deterministic device corners, primitive symbols, and HD/HVL transistor-level standard cells. [Coverage and validation](sky130-ltspice/README.md) |
-| GF180MCU-D | [Download ZIP](downloads/gf180-ltspice.zip?raw=true) | Deterministic device corners, primitive symbols, and 7-track and 9-track 5 V standard cells. [Coverage and validation](gf180-ltspice/README.md) |
-| IHP SG13G2 | [Download preview ZIP](downloads/ihp-sg13g2-preview-ltspice.zip?raw=true) | Netlists for HBTs, diodes, passives, MOS capacitors, and an experimental varactor. MOSFETs and MOS ESD clamps are still in development. [Coverage and validation](ihp-ltspice/README.md) |
+| SKY130A | [Download ZIP](downloads/sky130.zip?raw=true) | Deterministic device corners, primitive symbols, and HD/HVL transistor-level standard cells. [Coverage and validation](sky130/README.md) |
+| GF180MCU-D | [Download ZIP](downloads/gf180.zip?raw=true) | Deterministic device corners, primitive symbols, and 7-track and 9-track 5 V standard cells. [Coverage and validation](gf180/README.md) |
+| IHP SG13G2 | [Download preview ZIP](downloads/ihpsg13.zip?raw=true) | Netlists for HBTs, diodes, passives, MOS capacitors, and an experimental varactor. MOSFETs and MOS ESD clamps are still in development. [Coverage and validation](ihpsg13/README.md) |
 
 ## Install on Windows
 
@@ -44,7 +44,7 @@ For standard cells, add an `.include` for the matching deck under the PDK's `std
 
 ## Repository and packaging
 
-Each `*-ltspice/` directory keeps its converter in `tools/`, its input snapshot in `pdk/`, and its generated libraries, symbols, examples, and validation reports in `out/`. The individual PDK readmes document regeneration and supported device ranges. The separate IHP upstream checkout at `ihp-ltspice/pdk_main/` is ignored by this repo.
+Each PDK directory (`sky130/`, `gf180/`, and `ihpsg13/`) keeps its converter in `tools/`, its input snapshot in `pdk/`, and its generated files and validation reports in `out/`. The individual PDK readmes document regeneration and supported device ranges. The separate IHP upstream checkout at `ihpsg13/pdk_main/` is ignored by this repo.
 
 After refreshing the converter outputs, rebuild the linked downloads from the repo root with Python 3.10 or newer:
 

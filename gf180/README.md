@@ -66,7 +66,7 @@ XU1 in out vdd vdd 0 0 gf180mcu_fd_sc_mcu7t5v0__inv_1
 
 For a single 5 V domain, connect `VDD` and `VNW` to 5 V and `VSS` and `VPW` to ground where those pins are present. The [pin and source manifest](out/stdcells/MANIFEST.json) gives the PDK pin order for every cell. Symbols reuse matching Sky130 HD drawings with GF180 pin names and order. Other cells use labeled boxes. The GF180 decks retain their transistor connections and geometry, with the two antenna diodes in each deck using the primitive port's `X` prefix.
 
-To regenerate, place both foundry `.spice` decks under their original `pdk/libs.ref/<library>/spice/` paths and run `python tools/convert_stdcells.py`. The converter looks for Sky130 HD LTspice artwork in the adjacent `sky130-ltspice` workspace. Use `--sky-symbols` to point at a different copy. Run `python tools/validate_stdcells.py` to check the pin orders and run the reference comparisons. [Standard-cell validation](out/validation/stdcells/report.md)
+To regenerate, place both foundry `.spice` decks under their original `pdk/libs.ref/<library>/spice/` paths and run `python tools/convert_stdcells.py`. The converter looks for Sky130 HD LTspice artwork in the adjacent `sky130/` directory. Use `--sky-symbols` to point at a different copy. Run `python tools/validate_stdcells.py` to check the pin orders and run the reference comparisons. [Standard-cell validation](out/validation/stdcells/report.md)
 
 ## How it works
 

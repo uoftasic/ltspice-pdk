@@ -11,7 +11,7 @@ from spice_parse import PDK, ROOT
 
 
 LIBRARIES = tuple(f"gf180mcu_fd_sc_mcu{tracks}t5v0" for tracks in (7, 9))
-SKY = ROOT.parent / "sky130-ltspice/out/symbols/sky130_fd_sc_hd"
+SKY = ROOT.parent / "sky130/out/symbols/sky130_fd_sc_hd"
 SUPPLY = {"VPWR": "VDD", "VPB": "VNW", "VGND": "VSS", "VNB": "VPW"}
 OUTPUTS = {"Z", "ZN", "Q", "CO"}
 

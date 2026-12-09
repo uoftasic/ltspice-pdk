@@ -70,14 +70,14 @@ def write_package(archive, files):
 
 def main():
     packages = (
-        ("sky130-ltspice", "sky130", "sky130-ltspice.zip", (
+        ("sky130", "sky130", "sky130.zip", (
             "sky130_ltspice.lib", "sky130_passives.lib",
             "sky130_passives_fullnoise.lib", "sky130_passives_pdknoise.lib",
         ), ("models", "passives", "stdcells")),
-        ("gf180-ltspice", "gf180", "gf180-ltspice.zip",
+        ("gf180", "gf180", "gf180.zip",
          ("gf180_ltspice.lib", "gf180_fullnoise.lib"),
          ("models", "stdcells")),
-        ("ihp-ltspice", "ihp-sg13g2", "ihp-sg13g2-preview-ltspice.zip", (
+        ("ihpsg13", "ihp-sg13g2", "ihpsg13.zip", (
             "ihp_sg13g2.lib", "ihp_sg13g2_passives.lib", "ihp_sg13g2_moscaps.lib",
         ), ("models",)),
     )
