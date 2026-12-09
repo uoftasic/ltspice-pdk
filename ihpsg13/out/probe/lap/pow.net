@@ -1,0 +1,8 @@
+* laplace frac power
+R1 n 0 1k
+E1 o 0 n 0 Laplace=pow(s/(2*pi),-0.1335)
+R2 o 0 1k noiseless
+V1 x 0 0 ac 1
+R3 x n 1e12 noiseless
+.noise V(o) V1 dec 2 1 1e9
+.end

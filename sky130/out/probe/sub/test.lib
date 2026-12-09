@@ -1,0 +1,3 @@
+.lib tt
+.include "inner.inc"
+.endl tt

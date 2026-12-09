@@ -1,0 +1,21 @@
+* ngspice R model params
+R1 n1 0 rm l=10u w=1u
+.model rm r rsh=100 tnom=30
+I1 0 n1 1
+R2 n2 0 rm2 l=10u w=1u
+.model rm2 r rsh=100 p2=5 q2=3 p3=1 q3=1 sw_et=0 isnoisy=0 tnom=30
+I2 0 n2 1
+R3 n3 0 rm3 l=10u w=1u
+.model rm3 r rsh=100 tc1r=0.1 tnom=30
+I3 0 n3 1
+R4 n4 0 rm4 l=10u w=1u
+.model rm4 r rsh=100 dw=0.1u tnom=30
+I4 0 n4 1
+R5 n5 0 rm5 l=10u w=1u
+.model rm5 r rsh=100 tc1=0.1 tnom=30
+I5 0 n5 1
+.control
+op
+print v(n1) v(n2) v(n3) v(n4) v(n5)
+.endc
+.end

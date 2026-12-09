@@ -1,0 +1,15 @@
+* cap smoke
+.lib "C:/Users/Roshan/Documents/ihp-ltspice/out/ihp_sg13g2_passives.lib" typ
+V1 a 0 0 ac 1
+X1 a 0 cap_cmim
+V2 b 0 0 ac 1
+X2 b 0 0 cap_rfcmim
+V3 c 0 0 ac 1
+X3 c 0 cap_cmomi
+V4 d 0 0 ac 1
+X4 d 0 cap_cmomf feed=double
+V5 e 0 0 ac 1
+X5 e 0 cparasitic c=1p
+X6 e bondpad
+.ac dec 1 1e6 1e9
+.end

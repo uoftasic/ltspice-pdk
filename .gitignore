@@ -1,0 +1,27 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.venv/
+
+# The working clone is separate from the pinned IHP input snapshot.
+/ihp-ltspice/pdk_main/
+/ihp-ltspice/pdk/ngspice/osdi/
+/ihp-ltspice/pdk/xyce/plugins/
+
+# Simulation outputs and scratch directories. Keep reports and summary data.
+*.raw
+*.log
+*.db
+/*/out/.build/
+/*/out/validation/**/*.net
+/*/out/validation/**/*.cir
+/*/out/validation/**/*.spice
+/*/out/validation/**/*.lib
+/*/out/probe*/*.net
+/*/out/probe*/*.cir
+/*/out/probe*/*.spice
+/*/out/probe*/*.lib
+/sky130-ltspice/out/bintest/
+/sky130-ltspice/out/smoke/
+
+/downloads/*.tmp

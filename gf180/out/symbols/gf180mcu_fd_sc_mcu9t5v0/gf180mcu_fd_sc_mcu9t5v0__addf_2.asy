@@ -1,0 +1,56 @@
+Version 4
+SymbolType CELL
+LINE Normal -32 -40 32 -40
+LINE Normal -32 40 32 40
+LINE Normal -32 -40 -32 40
+LINE Normal 32 -40 32 40
+LINE Normal -48 -32 -32 -32
+LINE Normal -48 0 -32 0
+LINE Normal -48 32 -32 32
+LINE Normal 32 -32 48 -32
+LINE Normal 32 32 48 32
+LINE Normal -16 -64 -16 -40
+LINE Normal 16 -64 16 -40
+LINE Normal -16 64 -16 40
+LINE Normal 16 64 16 40
+TEXT -28 -30 Left 1 A
+TEXT -28 2 Left 1 B
+TEXT -28 34 Left 1 CI
+TEXT 28 -30 Right 1 CO
+TEXT 28 34 Right 1 S
+TEXT -16 -72 Center 0 VDD
+TEXT 16 -72 Center 0 VNW
+TEXT -16 72 Center 0 VSS
+TEXT 16 72 Center 0 VPW
+WINDOW 0 -20 3 Left 1
+WINDOW 3 0 88 Center 1
+PIN -48 -32 NONE 0
+PINATTR PinName A
+PINATTR SpiceOrder 1
+PIN -48 0 NONE 0
+PINATTR PinName B
+PINATTR SpiceOrder 2
+PIN -48 32 NONE 0
+PINATTR PinName CI
+PINATTR SpiceOrder 3
+PIN 48 -32 NONE 0
+PINATTR PinName CO
+PINATTR SpiceOrder 4
+PIN 48 32 NONE 0
+PINATTR PinName S
+PINATTR SpiceOrder 5
+PIN -16 -64 NONE 0
+PINATTR PinName VDD
+PINATTR SpiceOrder 6
+PIN 16 -64 NONE 0
+PINATTR PinName VNW
+PINATTR SpiceOrder 7
+PIN 16 64 NONE 0
+PINATTR PinName VPW
+PINATTR SpiceOrder 8
+PIN -16 64 NONE 0
+PINATTR PinName VSS
+PINATTR SpiceOrder 9
+SYMATTR Value gf180mcu_fd_sc_mcu9t5v0__addf_2
+SYMATTR Prefix X
+SYMATTR Description GF180D 5 V addf. Include stdcells/gf180mcu_fd_sc_mcu9t5v0.lib

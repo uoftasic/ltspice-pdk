@@ -1,0 +1,8 @@
+Derived from IHP-Open-PDK, ihp-sg13g2, at commit
+e73adb4045731ddec21634146d536380057f6a26.
+Copyright 2023-2026 IHP PDK Authors.
+https://github.com/IHP-GmbH/IHP-Open-PDK
+
+The device models were translated or fitted for LTspice. The conversion
+changes are described in ihp-ltspice/README.md and in the headers of the
+generated libraries. See Apache-2.0.txt for the license.

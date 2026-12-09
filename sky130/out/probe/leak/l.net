@@ -1,0 +1,15 @@
+* hd__nand2_1 tt 27 C (lt)
+.lib "C:/Users/Roshan/Documents/sky130-ltspice/out/sky130_ltspice.lib" tt
+.lib "C:/Users/Roshan/Documents/sky130-ltspice/out/sky130_passives.lib" typical
+.include "C:/Users/Roshan/Documents/sky130-ltspice/out/stdcells/sky130_fd_sc_hd.lib"
+.options plotwinsize=0 numdgt=15
+.temp 27
+.options reltol=1e-4 abstol=1e-15 vntol=1e-7
+Vdd vdd 0 1.8
+X1 a b 0 0 vdd vdd y sky130_fd_sc_hd__nand2_1
+Va a 0 {table(st,0,0,1,1.8,2,1.8,3,0)}
+Vb b 0 {table(st,0,0,1,0,2,1.8,3,1.8)}
+.step param st 0 3 1
+.op
+.save i(vdd)
+.end

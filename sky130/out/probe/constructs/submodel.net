@@ -1,0 +1,10 @@
+* submodel
+.subckt rr a b w=1
+R1 a b rmx l=10u w={w*1u}
+.model rmx r rsh={100*w}
+.ends
+X1 n 0 rr w=2
+I1 0 n 1
+.meas op v find V(n)
+.op
+.end

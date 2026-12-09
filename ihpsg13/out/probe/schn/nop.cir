@@ -1,0 +1,33 @@
+* diode validation
+.lib /foss/pdks/ihp-sg13g2/libs.tech/ngspice/models/cornerDIO.lib dio_tt
+.options gmin=1e-12 reltol=1e-7 abstol=1e-18 vntol=1e-10
+.subckt schottky_nbl1_areac1 A C S 
+.params
++ l=1E-06  
++ w=3E-07  
++ Nx=1  
++ Ny=1  
++ scaling=1E-06  
++ ls=((Nx*(l+2e-6))/scaling)+0.5  
++ ws=((Ny*(w+1.7e-6))/scaling)+0.5
+
+dmain 1  C   dmain_mod area = ((Nx*Ny)*(l*w))/(scaling*scaling)
+drev  C  1   drev_mod area = ((Nx*Ny)*(l*w))/(scaling*scaling)
+dsub  S  C   dsub_mod area = (ls*ws)
+Q1 A C S C mod1_pnp area= ((Nx*Ny)*(l*w))/(scaling*scaling) areac=1
+
+rsmain A  1   R=(1360)/(Nx*Ny) tc1=2.975e-3 tc2=4.630e-6 
+cstray A  C   C=(2.185E-014/25)*(Nx*Ny)
+cin    A  S   C=(5E-016/5)*(Nx)
+cdsub  C  2   C=(1.7E-014/168)*(ls*ws)
+csub   2  S   C=6E-016
+rsub   2  S   R=1E+004
+
+.ends
+.temp 27
+VB b 0 -0.7 ac 1
+RS b a 10k
+X1 0 a 0 schottky_nbl1_areac1
+.op
+.save all @q.x1.q1[ib] @q.x1.q1[ic] @q.x1.q1[ie] @q.x1.q1[is] @q.x1.q1[vbe] @q.x1.q1[vbc]
+.end

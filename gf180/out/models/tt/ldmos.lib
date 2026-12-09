@@ -1,0 +1,190 @@
+* GF180D ldmos, tt
+* Model data copyright 2022 GlobalFoundries PDK Authors. Licensed under Apache-2.0.
+
+.subckt nfet_10v0_asym d g s b w=25e-6 l=0.6e-6 nf=1 m=1 ad={w*1.48e-6} pd={2*(1.48e-6+w)} as={w*0.48e-6} ps={(w+0.48e-6)*2} nrd=0 nrs=0 dtemp=0 sa=0 sb=0 sd=0 par=1
+.param rdrift1=1.5433e3
+.param wa=-1.6705e-8
+.param rd=0.17322
+.param ra=4.631e-3
+.param rb=1.1181
+.param lb=-1.0648e-6
+.param wb=-2.8512e-7
+.param trx1=2.8643e-3
+.param trx2=1.0098e-5
+.param trth1=5.5e-4
+.param trth2=0
+.param cgdl_d2=5.0343e-10
+.param toxep=1.376e-8
+.param lcgd_d2=6.4774e-10
+.param cgdv_d=1.0253
+.param cgd_val=0.20473
+.param cgsl_s=1.2929e-10
+.param lcgs=2.9695e-8
+.param cgs_slope=4.0853
+.param cgs_vth=0.10612
+.param cgs_factor=0.9
+.param vthd=4.18986e-2
+.param cgd_vthd=0.31232
+.param cgb_slope=1.0158
+.param cgb_vth=0.82325
+.param cgb_amp=1.3591e-9
+.param cgb_min=7.4448e-10
+.param cgb_power=2.5552
+.param lcgd_d=1.4497e-7
+.param polar_d=-1.0276e-3
+.param polard_min=7.05
+.param polar_s=-0.35192
+.param polars_min=4.2
+.param cgs_factor2=1
+.param cgdv_d2=-2.1473
+.param cgdl_d=1.3222e-11
+.param cgs_vth1=0.20635
+.param cgds_fixed={3.9*8.854e-12/toxep}
+.model nfet_10v0_asym_core.1 nmos
++ a0=1.0212000000000001 a1=-0.065307000000000004 a2=0.93999999999999995 acde=0.54774999999999996 acnqsmod=0
++ agidl=5.7877000000000003e-16 ags=0.13804 alpha0=-2.5480999999999999e-07 alpha1=0.59769000000000005 at=33000
++ b0=6.4799999999999998e-06 b1=5.9518999999999997e-05 beta0=37.484999999999999 bgidl=1171000000 binunit=1
++ bvd=14.5 bvs=11 capmod=2 cdsc=1.1423999999999999e-05 cdscb=2.4893999999999998e-06
++ cdscd=0 cgbo=1e-13 cgdl=0 cgdo=0 cgidl=0.22800000000000001
++ cgsl=0 cgso=0 cit=0 cjd=0.00014914 cjs=0.00095
++ cjswd=5.8719000000000002e-10 cjswgd=5.8719000000000002e-10 cjswgs=1.3300000000000001e-10 cjsws=1.3300000000000001e-10 ckappad=0.59999999999999998
++ ckappas=0.59999999999999998 delta=0.01 diomod=2 dlc=1.723e-07 drout=0.45000000000000001
++ dsub=0.56000000000000005 dvt0=0.097619999999999998 dvt0w=3.4487999999999999 dvt1=0.021131 dvt1w=95865
++ dvt2=-0.046683000000000002 dvt2w=0.034425999999999998 dvtp0=0 dvtp1=0 dwb=-3.3646999999999997e-08
++ dwg=-2.9806999999999997e-08 ef=1.0913999999999999 egidl=0.096799999999999997 em=41000000 epsrox=3.8999999999999999
++ eta0=0.039833 etab=-1.2927999999999999 fnoimod=1 geomod=0 igbmod=0
++ igcmod=0 jsd=1.6119e-06 jss=6.8800000000000002e-07 jswd=4.8239999999999996e-12 jswgd=4.8239999999999996e-12
++ jswgs=4.8800000000000004e-13 jsws=4.8800000000000004e-13 jtsd=0.00014512999999999999 k1=0.96209999999999996 k2=-0.0072357000000000003
++ k3=13.237 k3b=0.25485000000000002 keta=-0.01362 kt1=-0.42425000000000002 kt1l=-1.8892000000000001e-08
++ kt2=-0.060553000000000003 la0=-0.55503999999999998 lags=0 lat=0 lbeta0=-11.164
++ level=54 lint=0 lk1=0 lk2=0 lketa=-0.0033806999999999999
++ ll=0 lln=1 lmax=2.0011e-05 lmin=5.99e-07 lnfactor=6.4799999999999998e-07
++ lnoff=1 lpe0=1.0439000000000001e-06 lpeb=6.2516999999999998e-07 lu0=0.0052002999999999997 lua=4.2193999999999999e-10
++ lua1=0 lub=-1.9301999999999999e-18 lub1=0 luc=-4.7701999999999998e-11 lute=0.045576999999999999
++ lvsat=9844 lvth0=0 lw=0 lwl=0 lwn=1
++ minv=0 mjd=0.30525000000000002 mjs=0.29599999999999999 mjswd=0.21757000000000001 mjswgd=0.21757000000000001
++ mjswgs=0.01 mjsws=0.01 mobmod=0 moin=16.920000000000002 ndep=1.7e+17
++ nfactor=0.90693999999999997 ngate=2.9860999999999999e+21 njd=1 njs=1.0541 noff=1.9257
++ noia=1.1021e+42 noib=2.8475999999999999e+24 noic=8.75 nsd=1e+20 paramchk=1
++ pat=-9000 pbd=0.43905 pbeta0=-0.64500000000000002 pbs=0.60599999999999998 pbswd=0.48991000000000001
++ pbswgd=0.48991000000000001 pbswgs=0.47999999999999998 pbsws=0.47999999999999998 pclm=0.02794 pdiblc1=0.46226
++ pdiblc2=0.0001092 pdiblcb=-0.0050000000000000001 permod=1 phin=0 pkt1=0
++ pkt2=-0.096250000000000002 pprt=0 pprwb=0 pprwg=0 prdsw=0
++ prt=200 prwb=0.81000000000000005 prwg=0.037837999999999997 pscbe1=496540000 pscbe2=1.6381000000000001e-07
++ pu0=0.0039064 pua=0 pua1=0 pub=-6.8000000000000004e-19 pub1=0
++ puc=-6.8588000000000001e-11 pute=0.17695 pvag=0.90000000000000002 pvsat=-3168 pvth0=0.19878999999999999
++ rbodymod=0 rdsmod=0 rdsw=200 rdswmin=500 rsh=7
++ tcj=0.00165 tcjsw=0.0016100000000000001 tcjswg=0.0016100000000000001 tempmod=0 tnoimod=0
++ tnom=25 toxe=1.398e-08 tpb=0.0021099999999999999 tpbsw=0.0019 tpbswg=0.0019
++ trnqsmod=0 u0=0.048599999999999997 ua=-1.05e-10 ua1=3.2446000000000001e-09 ub=3.0678e-18
++ ub1=-4.2148000000000001e-18 uc=1.0312e-10 uc1=-7.2992999999999998e-11 ute=-1.3028 version=4.6
++ vfb=-0.55000000000000004 voff=-0.092551999999999995 voffcv=-0.037999999999999999 voffl=-1.4059e-08 vsat=79784
++ vth0=0.65300000000000002 vtsd=2.1600000000000001 w0=9.9999999999999995e-07 wags=-0.012 wbeta0=2.0339999999999998
++ wint=0 wk3=0 wkt1=0 wl=0 wln=1
++ wmax=5.0011e-05 wmin=3.999e-06 wr=1 wu0=-0.020671999999999999 wvsat=0
++ wvth0=0 ww=0 wwl=0 wwn=1 xj=1.4999999999999999e-07
++ xjbvd=1 xjbvs=1 xl=0 xpart=1 xtid=3
++ xtis=3 xtsd=0.63817999999999997 xw=0
+rdrift d d2 {((rdrift1*(1))*1.2e-6/(w/nf-wa))/nf*(1+(trx1)*(temp+(0)-(27))+(trx2)*(temp+(0)-(27))**2)}
+rd2 d2 d1 R={(max(1e-2,(rd*(1)*(1+trth1*(temp+dtemp-25)+trth2*(temp+dtemp-25)*(temp+dtemp-25)))/(w/nf-wb)*(tanh(ra*(v(d,s)-rb*(l-lb)/(0.6e-6-lb))))))/nf*(1+(0)*(temp+(0)-(27))+(0)*(temp+(0)-(27))**2)}
+m0 d1 g s b nfet_10v0_asym_core ad={ad} as={as} l={l} m={m} nf={nf} nrd={nrd} nrs={nrs} pd={pd} ps={ps} sa={sa} sb={sb} sd={sd} w={w}
+c1_gd g d {(1)*1.89e-14}
+c1_gd2 g d1 {(1)*2.6e-14}
+c2_gs g s {(1)*1.1e-14}
+c3_gb g b {1.284e-9*w}
+.ends nfet_10v0_asym
+
+.subckt pfet_10v0_asym d g s b w=2.5e-5 l=6e-7 dtemp=0 nf=1 m=1 ad={(w*1.78e-6)} pd={2*(w+1.78e-6)} as={w*0.48e-6} ps={(w+0.48e-6)*2} nrd=0 nrs=0 sa=0 sb=0 sd=0 par=1
+.param rdrift=5.751e-3
+.param rd=0.94645
+.param ra=1.1954e-3
+.param rb=1.5957
+.param lb=6.78e-6
+.param wa=-6.5504e-7
+.param wb=4.1955e-8
+.param trx1=2.836e-3
+.param trx2=7.4236e-6
+.param trd1=-3.7522e-3
+.param cgdl_d2=4.3795e-10
+.param toxep=1.568e-8
+.param lcgd_d2=6.4774e-10
+.param cgdv_d=1.0253
+.param cgd_val=0.20473
+.param cgsl_s=1.2929e-11
+.param lcgs=6.4247e-9
+.param cgs_slope=0.81706
+.param cgs_vth=0.021224
+.param cgs_factor=0.9
+.param vthd=4.18986e-2
+.param cgd_vthd=0.31232
+.param cgb_slope=1.0219
+.param cgb_vth=0.89948
+.param cgb_amp=9.9049e-10
+.param cgb_min=3.2564e-11
+.param cgb_power=2.5552
+.param lcgd_d=1.4497e-7
+.param polar_d=-4.1926e-4
+.param polard_min=7.05
+.param polar_s=-0.35192
+.param polars_min=4.2
+.param cgs_factor2=1
+.param cgdv_d2=-1.2197
+.param cgdl_d=1.6046e-11
+.param cgs_vth1=0.13041
+.param cgds_fixed={3.9*8.854e-12/toxep}
+.model pfet_10v0_asym_core.1 pmos
++ a0=1.1348 a1=-0.070519999999999999 a2=1 acde=1 acnqsmod=0
++ agidl=3.7498000000000002e-17 ags=0.083400000000000002 aigbacc=0.42999999999999999 aigbinv=0.34999999999999998 aigc=0.42999999999999999
++ aigsd=0.42999999999999999 alpha0=7.0633999999999996e-08 alpha1=0.14712 at=3960 b0=0
++ b1=0 beta0=66.680000000000007 bgidl=119600000 bigbacc=0.053999999999999999 bigbinv=0.029999999999999999
++ bigc=0.053999999999999999 bigsd=0.053999999999999999 binunit=2 bvd=14.5 bvs=10.5
++ capmod=2 cdsc=0.00042480000000000003 cdscb=6.0000000000000002e-05 cdscd=0 cgbo=0
++ cgdl=0 cgdo=0 cgidl=0.5 cgsl=0 cgso=0
++ cigbacc=0.074999999999999997 cigbinv=0.0060000000000000001 cigc=0.074999999999999997 cigsd=0.074999999999999997 cit=0
++ cjd=0.00032123999999999998 cjs=0.00091200000000000005 cjswd=5.4658999999999997e-10 cjswgd=5.4658999999999997e-10 cjswgs=1.4649e-10
++ cjsws=1.4649e-10 ckappad=0.59999999999999998 ckappas=0.59999999999999998 clc=9.9999999999999995e-08 cle=0.59999999999999998
++ delta=0.01 diomod=0 dlc=5.0578999999999999e-08 drout=0.56000000000000005 dsub=0.56000000000000005
++ dvt0=4.0503 dvt0w=0 dvt1=0.16044 dvt1w=27518 dvt2=-0.038473
++ dvt2w=-0.032000000000000001 dvtp0=0 dvtp1=0 dwb=0 dwg=1.0544e-08
++ ef=1.1236999999999999 egidl=0.80000000000000004 eigbinv=1.1000000000000001 em=41000000 epsrox=3.8999999999999999
++ eta0=0.080000000000000002 etab=-0.57865 eu=1.6699999999999999 fnoimod=1 fprout=0
++ geomod=0 igbmod=0 igcmod=0 jsd=5.2139000000000004e-07 jss=2.0867e-07
++ jswd=1.4999999999999999e-13 jswgd=1.4999999999999999e-13 jswgs=1.6087999999999999e-13 jsws=1.6087999999999999e-13 jtsd=1.0891000000000001e-06
++ k1=1.0900000000000001 k2=-0.014623000000000001 k3=5.4745999999999997 k3b=3.8727 keta=-0.0015039999999999999
++ kt1=-0.45028000000000001 kt1l=-4.1552e-08 kt2=-0.051369999999999999 la0=-3.8458999999999998e-07 lags=0
++ lbeta0=-2.1874999999999998e-06 level=54 lint=0 lketa=-2.0415000000000001e-08 ll=0
++ llpe0=0 lmax=2.0011e-05 lmin=5.99e-07 lnoff=1.2657e-06 lpe0=2.8140000000000002e-07
++ lpeb=3.0680000000000002e-07 lu0=2.7385e-09 lua=1.2893000000000001e-16 lua1=0 lub=0
++ lub1=-2.0019e-25 luc=5.8800000000000001e-17 luc1=0 lute=-1.1751e-07 lwl=0
++ minv=0 mjd=0.31113000000000002 mjs=0.32712999999999998 mjswd=0.39816000000000001 mjswgd=0.39816000000000001
++ mjswgs=0.056777000000000001 mjsws=0.056777000000000001 mobmod=0 moin=11.1 ndep=1.7e+17
++ nfactor=1.0960000000000001 ngate=1e+20 nigbacc=1 nigbinv=3 nigc=1
++ noff=1.8144 noia=2.9072999999999999e+41 noib=8.0736000000000007e+25 noic=12780 nsd=1e+20
++ ntox=1 pags=6.4228999999999998e-13 paramchk=1 pbd=0.63390999999999997 pbeta0=0
++ pbs=0.76836000000000004 pbswd=0.77751999999999999 pbswgd=0.77751999999999999 pbswgs=0.5 pbsws=0.5
++ pclm=0.37314999999999998 pdiblc1=0.094659999999999994 pdiblc2=5.5859999999999999e-08 pdiblcb=0 pdits=0
++ pditsd=0 pditsl=0 pdvt0=-2.3524999999999999e-12 pdvt1=0 permod=1
++ phin=0.061991999999999998 pigcd=1 pk2=-9.0399999999999999e-14 pketa=-7.5093999999999998e-14 pkt1=0
++ pkt2=-1.1e-13 plpe0=0 poxedge=1 prt=0 prwb=1.24
++ prwg=1 pscbe1=598430000 pscbe2=9.3756999999999997e-08 pu0=-2.0000000000000002e-15 pua=6.315e-22
++ pute=1.0911e-13 pvag=1.2 pvsat=0 pvth0=1.44e-14 rbodymod=0
++ rdsmod=0 rdsw=200 rdswmin=0 rdw=100 rdwmin=0
++ rsh=5.5999999999999996 rshg=0.40000000000000002 rsw=100 rswmin=0 tempmod=0
++ tnoimod=0 toxe=1.5679999999999999e-08 trnqsmod=0 u0=0.013723000000000001 ua=1.26e-09
++ ua1=5.0000000000000003e-10 ub=7.2607999999999997e-19 ub1=-2.2324000000000002e-18 uc=-4.5217e-11 uc1=-3.0911999999999998e-11
++ ute=-1.2450000000000001 vbm=-3 version=4.6 vfb=-1 vfbcv=-1
++ voff=-0.087679999999999994 voffcv=-0.0038635000000000002 voffl=0 vsat=71505 vth0=-0.88800000000000001
++ vtsd=2.4399999999999999 w0=3.2399999999999999e-06 wags=6.5664e-09 wbeta0=4.8600000000000001e-06 wdvt0=0
++ wdvt1=0 wint=0 wk2=0 wketa=2.6799999999999998e-08 wkt1=0
++ wlpe0=-3.5893999999999998e-13 wmax=5.0011e-05 wmin=3.999e-06 wr=1 wu0=-6.9999999999999996e-10
++ wute=-4.0000000000000001e-08 wvsat=0 wvth0=0 ww=0 wwl=0
++ xj=1.4999999999999999e-07 xjbvd=1 xjbvs=1 xl=0 xtsd=0.92537999999999998
++ xw=0
+rd1 d d2 {((rdrift*(1))/(w/nf-wa))/nf*(1+(trx1)*(temp+(0)-(27))+(trx2)*(temp+(0)-(27))**2)}
+rd2 d2 d1 R={(max(0.1,(rd*(1)*(1+trd1*(temp+dtemp-25))/(w/nf-wb)*(tanh(ra*(v(s,d)-rb*(l-lb)/(0.6e-6-lb)))))))/nf*(1+(0)*(temp+(0)-(27))+(0)*(temp+(0)-(27))**2)}
+m0 d1 g s b pfet_10v0_asym_core ad={ad} as={as} l={l} m={m} nf={nf} nrd={nrd} nrs={nrs} pd={pd} ps={ps} sa={sa} sb={sb} sd={sd} w={w}
+c1_gd g d {(1)*1.89e-14}
+c1_gd2 g d1 {(1)*2.6e-14}
+c2_gs g s {(1)*1.1e-14}
+c3_gb g b {1.284e-9*w}
+.ends pfet_10v0_asym

@@ -1,0 +1,7 @@
+* p
+.lib "C:/Users/Roshan/Documents/ihp-ltspice/out/validation/diodes/lib/ihp_sg13g2.lib" tt
+.temp 27
+VA a 0 -3
+X1 a 0 ddnwpsub
+.op
+.end

@@ -1,0 +1,17 @@
+* exact-edge check
+.lib "../sky130_ltspice.lib" tt
+VD d 0 1.8
+VG g 0 1.2
+VDP dp 0 -1.8
+VGP gp 0 -1.2
+V1 dp d1 0
+X1 d1 gp 0 0 sky130_fd_pr__pfet_01v8 l=0.15 w=0.42
+V2 d d2 0
+X2 d2 g 0 0 sky130_fd_pr__nfet_01v8 l=0.15 w=0.54
+V3 d d3 0
+X3 d3 g 0 0 sky130_fd_pr__nfet_01v8 l=100 w=100
+.meas op i1 find I(V1)
+.meas op i2 find I(V2)
+.meas op i3 find I(V3)
+.op
+.end

@@ -1,0 +1,7 @@
+* corner section test
+.lib tt
+.param cval=1
+.endl tt
+.lib ff
+.param cval=2
+.endl ff

@@ -1,0 +1,7 @@
+* tempvar
+.temp 50
+R1 n 0 {100*(1+0.01*(temp-30))}
+I1 0 n 1
+.meas op v find V(n)
+.op
+.end

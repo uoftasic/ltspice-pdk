@@ -1,0 +1,15 @@
+* hvl__dfxtp_1 fs 27 C (lt)
+.lib "C:/Users/Roshan/Documents/sky130-ltspice/out/sky130_ltspice.lib" fs
+.lib "C:/Users/Roshan/Documents/sky130-ltspice/out/sky130_passives.lib" typical
+.include "C:/Users/Roshan/Documents/sky130-ltspice/out/stdcells/sky130_fd_sc_hvl.lib"
+.options plotwinsize=0 numdgt=15
+.temp 27
+.options reltol=1e-4 abstol=1e-15 vntol=1e-7
+Vdd vdd 0 5.0
+X1 clk d 0 0 vdd vdd q sky130_fd_sc_hvl__dfxtp_1
+Vclk clk 0 PWL(0 0 4e-09 0 4.1e-09 5 8e-09 5 8.1e-09 0 1.2e-08 0 1.21e-08 5 1.6e-08 5 1.61e-08 0 2e-08 0 2.01e-08 5 2.4e-08 5 2.41e-08 0 2.8e-08 0 2.81e-08 5 3.2e-08 5 3.21e-08 0 3.6e-08 0 3.61e-08 5 4e-08 5 4.01e-08 0 4.4e-08 0 4.41e-08 5 4.8e-08 5 4.81e-08 0)
+Vd d 0 PWL(0 0 2e-09 0 2.1e-09 0 1e-08 0 1.01e-08 5 1.8e-08 5 1.81e-08 5 2.6e-08 5 2.61e-08 0 3.4e-08 0 3.41e-08 5 4.2e-08 5 4.21e-08 0)
+Clq q 0 2e-14
+.tran 0 5.2e-08 0 2e-11
+.save v(q) i(vdd) v(clk) v(d)
+.end

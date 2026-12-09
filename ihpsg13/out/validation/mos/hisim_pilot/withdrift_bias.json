@@ -1,0 +1,42 @@
+[
+  {
+    "device": "sg13_lv_nmos",
+    "model": "hisim",
+    "vds_v": [
+      0.375,
+      0.8999999999999999
+    ],
+    "worst_relative": 0.8895408210254268,
+    "p95_relative": 0.875865213081146
+  },
+  {
+    "device": "sg13_lv_nmos",
+    "model": "bsim",
+    "vds_v": [
+      0.375,
+      0.8999999999999999
+    ],
+    "worst_relative": 0.07954020894440039,
+    "p95_relative": 0.07892843007346216
+  },
+  {
+    "device": "sg13_hv_nmos",
+    "model": "hisim",
+    "vds_v": [
+      0.825,
+      1.9799999999999998
+    ],
+    "worst_relative": 0.6448702502487536,
+    "p95_relative": 0.6155140267718584
+  },
+  {
+    "device": "sg13_hv_nmos",
+    "model": "bsim",
+    "vds_v": [
+      0.825,
+      1.9799999999999998
+    ],
+    "worst_relative": 0.03790314591194388,
+    "p95_relative": 0.036931981673826365
+  }
+]

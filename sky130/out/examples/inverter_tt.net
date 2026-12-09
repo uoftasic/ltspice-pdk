@@ -1,0 +1,15 @@
+* sky130A inverter + gm/Id example for the binned LTspice library
+* Change "tt" to ff, ss, fs or sf for the other process corners.
+.lib "../sky130_ltspice.lib" tt
+
+VDD vdd 0 1.8
+VIN in 0 PULSE(0 1.8 1n 50p 50p 2n 4n)
+* sky130 conventions: l, w in microns; nf fingers; mult multiplicity
+XP out in vdd vdd sky130_fd_pr__pfet_01v8 l=0.15 w=2 nf=2
+XN out in 0 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1
+CL out 0 5f
+
+.tran 0 10n 0 5p
+.meas tran tpd_hl trig V(in) val=0.9 rise=1 targ V(out) val=0.9 fall=1
+.meas tran tpd_lh trig V(in) val=0.9 fall=1 targ V(out) val=0.9 rise=1
+.end

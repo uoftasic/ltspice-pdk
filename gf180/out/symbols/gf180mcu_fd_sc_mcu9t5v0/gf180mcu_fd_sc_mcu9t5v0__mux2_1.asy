@@ -1,0 +1,52 @@
+Version 4
+SymbolType CELL
+LINE Normal 14 0 32 0
+LINE Normal -32 -16 -16 -16
+LINE Normal -32 16 -16 16
+LINE Normal -32 48 0 48
+LINE Normal -16 -24 -16 24
+LINE Normal -16 24 14 12
+LINE Normal 14 -12 14 12
+LINE Normal -16 -24 14 -12
+LINE Normal 0 18 0 48
+LINE Normal -32 -48 -32 -40
+LINE Normal 0 -48 0 -40
+LINE Normal -32 64 -32 56
+LINE Normal 0 64 0 56
+TEXT -28 -22 Left 1 I0
+TEXT -28 10 Left 1 I1
+TEXT 28 -6 Right 1 Z
+TEXT -28 42 Left 1 S
+TEXT -32 -56 Center 0 VDD
+TEXT 0 -56 Center 0 VNW
+TEXT -32 72 Center 0 VSS
+TEXT 0 72 Center 0 VPW
+WINDOW 0 -15 1 Left 1
+WINDOW 3 -16 88 Center 1
+PIN -32 -16 NONE 0
+PINATTR PinName I0
+PINATTR SpiceOrder 1
+PIN -32 16 NONE 0
+PINATTR PinName I1
+PINATTR SpiceOrder 2
+PIN -32 48 NONE 0
+PINATTR PinName S
+PINATTR SpiceOrder 3
+PIN 32 0 NONE 0
+PINATTR PinName Z
+PINATTR SpiceOrder 4
+PIN -32 -48 NONE 0
+PINATTR PinName VDD
+PINATTR SpiceOrder 5
+PIN 0 -48 NONE 0
+PINATTR PinName VNW
+PINATTR SpiceOrder 6
+PIN 0 64 NONE 0
+PINATTR PinName VPW
+PINATTR SpiceOrder 7
+PIN -32 64 NONE 0
+PINATTR PinName VSS
+PINATTR SpiceOrder 8
+SYMATTR Value gf180mcu_fd_sc_mcu9t5v0__mux2_1
+SYMATTR Prefix X
+SYMATTR Description GF180D 5 V mux2. Include stdcells/gf180mcu_fd_sc_mcu9t5v0.lib

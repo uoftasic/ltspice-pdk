@@ -1,0 +1,7 @@
+* t
+.lib C:\Users\Roshan\Documents\sky130-ltspice\out\bintest\libsec.lib ff
+R1 a 0 {cval}
+I1 0 a 1
+.meas op va find V(a)
+.op
+.end

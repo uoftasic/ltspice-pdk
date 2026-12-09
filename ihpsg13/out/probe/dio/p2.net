@@ -1,0 +1,13 @@
+* param temp probe (op)
+.subckt tp out area=2
+.param k={area*(temp+273.15)}
+.param x0={1}
+.param x1={if(x0>0.5, x0*k, 0)}
+.param x2={x1+log(x1)}
+R1 out 0 1
+I1 0 out {x2}
+.ends
+X1 a tp area=3
+.step temp list 0 50
+.op
+.end

@@ -1,0 +1,7 @@
+* rinst_tc
+.temp 80
+R1 n 0 100 tc1=0.01
+I1 0 n 1
+.meas op v find V(n)
+.op
+.end

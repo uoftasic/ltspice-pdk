@@ -1,0 +1,21 @@
+running 120 ngspice decks in docker ...
+Traceback (most recent call last):
+  File "C:\Users\Roshan\Documents\sky130-ltspice\tools\validate.py", line 700, in <module>
+    main()
+  File "C:\Users\Roshan\Documents\sky130-ltspice\tools\validate.py", line 461, in main
+    ng_ok = run_ng_batch(ngdir, args.jobs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Roshan\Documents\sky130-ltspice\tools\validate.py", line 317, in run_ng_batch
+    subprocess.run(["docker", "exec", CONTAINER, "sh", "-c", cmd], check=True, env=env, timeout=7200)
+  File "C:\Users\Roshan\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 550, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Roshan\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1228, in communicate
+    sts = self.wait(timeout=self._remaining_time(endtime))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Roshan\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1264, in wait
+    return self._wait(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Roshan\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1593, in _wait
+    raise TimeoutExpired(self.args, timeout)
+subprocess.TimeoutExpired: Command '['docker', 'exec', 'chipalooza-sky130', 'sh', '-c', "cd /tmp/sky130_ltspice_val && cp /tmp/sky130A/libs.tech/ngspice/spinit .spiceinit && ls *.spice | xargs -P 6 -I{} sh -c '/foss/tools/bin/ngspice -b {} > {}.log 2>&1'"]' timed out after 7200.0 seconds

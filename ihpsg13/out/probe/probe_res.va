@@ -1,0 +1,7 @@
+`include "disciplines.vams"
+module probe_res(p,n);
+ inout p,n;
+ electrical p,n;
+ parameter real r=1k;
+ analog I(p,n) <+ V(p,n)/r;
+endmodule

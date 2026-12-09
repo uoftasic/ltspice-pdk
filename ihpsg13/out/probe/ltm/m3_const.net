@@ -1,0 +1,10 @@
+* m test
+.model qp pnp is=1e-16 bf=100 rb=200 re=5 rc=20 kf=0
+.options gmin=1e-15
+VBB bb 0 -0.75 ac 1
+RB bb b 10k
+VCC vcc 0 -1.5
+RL vcc c 1k
+Q1 c b 0 qp m=3
+.noise v(c) VBB list 1e4
+.end

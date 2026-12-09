@@ -1,0 +1,186 @@
+[
+  {
+    "device": "nplus_u",
+    "ngspice": 7.473354935422118e-10,
+    "ltspice": 7.473359786104043e-10,
+    "fullnoise": 3.1023528889868613e-09,
+    "thermal": 3.102351429322271e-09,
+    "fullnoise_ac_difference": 0.0
+  },
+  {
+    "device": "pplus_u",
+    "ngspice": 1.3223938537789281e-09,
+    "ltspice": 1.3223947303781435e-09,
+    "fullnoise": 5.855622308807584e-09,
+    "thermal": 5.855619558079342e-09,
+    "fullnoise_ac_difference": 0.0
+  },
+  {
+    "device": "nplus_s",
+    "ngspice": 4.411531113088056e-10,
+    "ltspice": 4.411533957587746e-10,
+    "fullnoise": 1.1046074110713325e-09,
+    "thermal": 1.1046068910708254e-09,
+    "fullnoise_ac_difference": 0.0
+  },
+  {
+    "device": "pplus_s",
+    "ngspice": 4.432968589473652e-10,
+    "ltspice": 4.43297144784071e-10,
+    "fullnoise": 1.1218150196075312e-09,
+    "thermal": 1.1218144915077365e-09,
+    "fullnoise_ac_difference": 0.0
+  },
+  {
+    "device": "nwell",
+    "ngspice": 3.867605087156894e-09,
+    "ltspice": 3.8676082770650985e-09,
+    "fullnoise": 1.771588476903174e-08,
+    "thermal": 1.771587659623832e-08,
+    "fullnoise_ac_difference": 0.0
+  },
+  {
+    "device": "npolyf_u",
+    "ngspice": 1.1824691506421195e-09,
+    "ltspice": 1.1824699875771933e-09,
+    "fullnoise": 7.450342643055801e-09,
+    "thermal": 7.450339135488492e-09,
+    "fullnoise_ac_difference": 0.0
+  },
+  {
+    "device": "ppolyf_u",
+    "ngspice": 1.445638192242204e-09,
+    "ltspice": 1.445639202089841e-09,
+    "fullnoise": 7.950656738998366e-09,
+    "thermal": 7.950652995886808e-09,
+    "fullnoise_ac_difference": 0.0
+  },
+  {
+    "device": "npolyf_s",
+    "ngspice": 4.3036134388812046e-10,
+    "ltspice": 4.303616214021472e-10,
+    "fullnoise": 1.1552813524474076e-09,
+    "thermal": 1.1552808085493215e-09,
+    "fullnoise_ac_difference": 0.0
+  },
+  {
+    "device": "ppolyf_s",
+    "ngspice": 4.1073934826289127e-10,
+    "ltspice": 4.1073961314776235e-10,
+    "fullnoise": 1.185380176323282e-09,
+    "thermal": 1.1853796182548878e-09,
+    "fullnoise_ac_difference": 0.0
+  },
+  {
+    "device": "ppolyf_u_1k",
+    "ngspice": 1.6951445338690016e-09,
+    "ltspice": 1.695146143865022e-09,
+    "fullnoise": 1.3167011227521821e-08,
+    "thermal": 1.3167005028588382e-08,
+    "fullnoise_ac_difference": 0.0
+  },
+  {
+    "device": "ppolyf_u_2k",
+    "ngspice": 1.0689480840509072e-09,
+    "ltspice": 1.0689522790706412e-09,
+    "fullnoise": 1.8804925609046442e-08,
+    "thermal": 1.880491675582378e-08,
+    "fullnoise_ac_difference": 0.0
+  },
+  {
+    "device": "ppolyf_u_1k_6p0",
+    "ngspice": 1.6951445338690016e-09,
+    "ltspice": 1.695146143865022e-09,
+    "fullnoise": 1.3167011227521821e-08,
+    "thermal": 1.3167005028588382e-08,
+    "fullnoise_ac_difference": 0.0
+  },
+  {
+    "device": "ppolyf_u_2k_6p0",
+    "ngspice": 1.0689480840509072e-09,
+    "ltspice": 1.0689522790706412e-09,
+    "fullnoise": 1.8804925609046442e-08,
+    "thermal": 1.880491675582378e-08,
+    "fullnoise_ac_difference": 0.0
+  },
+  {
+    "device": "ppolyf_u_3k",
+    "ngspice": 1.0689480840509438e-09,
+    "ltspice": 1.068956661491366e-09,
+    "fullnoise": 2.301882945289237e-08,
+    "thermal": 2.3018818615794327e-08,
+    "fullnoise_ac_difference": 0.0
+  },
+  {
+    "device": "rm1",
+    "ngspice": 0.0,
+    "ltspice": 1.1664505624318706e-16,
+    "fullnoise": 1.2254727993754976e-10,
+    "thermal": 1.225472222431787e-10,
+    "fullnoise_ac_difference": 0.0
+  },
+  {
+    "device": "rm2",
+    "ngspice": 0.0,
+    "ltspice": 1.1664505624318706e-16,
+    "fullnoise": 1.2254727993754976e-10,
+    "thermal": 1.225472222431787e-10,
+    "fullnoise_ac_difference": 0.0
+  },
+  {
+    "device": "rm3",
+    "ngspice": 0.0,
+    "ltspice": 1.1664505624318706e-16,
+    "fullnoise": 1.2254727993754976e-10,
+    "thermal": 1.225472222431787e-10,
+    "fullnoise_ac_difference": 0.0
+  },
+  {
+    "device": "rm4",
+    "ngspice": 0.0,
+    "ltspice": 1.1664505624318706e-16,
+    "fullnoise": 1.2254727993754976e-10,
+    "thermal": 1.225472222431787e-10,
+    "fullnoise_ac_difference": 0.0
+  },
+  {
+    "device": "tm6k",
+    "ngspice": 0.0,
+    "ltspice": 7.778963545250285e-17,
+    "fullnoise": 1.0007633121063895e-10,
+    "thermal": 1.0007628409542766e-10,
+    "fullnoise_ac_difference": 0.0
+  },
+  {
+    "device": "tm9k",
+    "ngspice": 0.0,
+    "ltspice": 5.188035667319906e-17,
+    "fullnoise": 8.172820944889615e-11,
+    "thermal": 8.172817097184759e-11,
+    "fullnoise_ac_difference": 0.0
+  },
+  {
+    "device": "tm11k",
+    "ngspice": 0.0,
+    "ltspice": 5.188035667319906e-17,
+    "fullnoise": 8.172820944889615e-11,
+    "thermal": 8.172817097184759e-11,
+    "fullnoise_ac_difference": 0.0
+  },
+  {
+    "device": "tm30k",
+    "ngspice": 0.0,
+    "ltspice": 1.2325572529502227e-17,
+    "fullnoise": 3.9835847256003936e-11,
+    "thermal": 3.983582850157582e-11,
+    "fullnoise_ac_difference": 0.0
+  },
+  {
+    "device": "efuse",
+    "ngspice": 3.019409937738829e-09,
+    "ltspice": 3.0194118841241254e-09,
+    "fullnoise": 3.0194118841241254e-09,
+    "thermal": 3.0194104626068978e-09,
+    "fullnoise_ac_difference": 0.0
+  }
+]

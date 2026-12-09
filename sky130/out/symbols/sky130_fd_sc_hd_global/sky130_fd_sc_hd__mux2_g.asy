@@ -1,0 +1,32 @@
+Version 4
+SymbolType CELL
+LINE Normal 14 0 32 0
+LINE Normal -32 -16 -16 -16
+LINE Normal -32 16 -16 16
+LINE Normal -32 48 0 48
+LINE Normal -16 -24 -16 24
+LINE Normal -16 24 14 12
+LINE Normal 14 -12 14 12
+LINE Normal -16 -24 14 -12
+LINE Normal 0 18 0 48
+TEXT -28 -22 Left 1 A0
+TEXT -28 10 Left 1 A1
+TEXT 28 -6 Right 1 X
+TEXT -28 42 Left 1 S
+WINDOW 0 -15 1 Left 1
+WINDOW 3 -12 -31 Left 1
+SYMATTR Value sky130_fd_sc_hd__mux2_1_g
+SYMATTR Prefix X
+SYMATTR Description sky130_fd_sc_hd mux2 (global supplies), drive strengths: 1 2 4 8 (edit the Value). Needs .lib "sky130_ltspice.lib" <corner> and .include "stdcells/sky130_fd_sc_hd_global.lib"; VGND=VNB=0, VPWR=VPB=$G_VPWR
+PIN -32 -16 NONE 0
+PINATTR PinName A0
+PINATTR SpiceOrder 1
+PIN -32 16 NONE 0
+PINATTR PinName A1
+PINATTR SpiceOrder 2
+PIN -32 48 NONE 0
+PINATTR PinName S
+PINATTR SpiceOrder 3
+PIN 32 0 NONE 0
+PINATTR PinName X
+PINATTR SpiceOrder 4

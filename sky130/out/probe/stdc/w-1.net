@@ -1,0 +1,7 @@
+* nrd probe
+.lib "C:/Users/Roshan/Documents/sky130-ltspice/out/sky130_ltspice.lib" tt
+X1 d g 0 0 sky130_fd_pr__nfet_01v8 w=0.42 l=0.15 ad=0 as=0 pd=0 ps=0 nrd=-1 nrs=-1
+Vd d 0 1.8
+Vg g 0 1.8
+.op
+.end

@@ -1,0 +1,1058 @@
+* GF180D passives with zero-bias thermal noise, fs
+* Model data copyright 2022 GlobalFoundries PDK Authors. Licensed under Apache-2.0.
+
+.subckt gf180_internal_nplus_u_diode_nd2ps_03v3_r a k area=1 pj=0 m=1 dtemp=0 perim=-1 d_gmin=1p
+.param tk={temp+dtemp+273.15} dt={temp+dtemp-(25)} tr={tk/298.14999999999998}
+.param vt={8.617333262145e-5*tk} pp={if(perim<0,pj,perim)}
+.param nv={1*vt} tv={30*vt}
+.param jsb={1e-14*area*m*exp((tr-1)*1.1100000000000001/nv+(3)/1*ln(tr))}
+.param jss={0*pp*m*exp((tr-1)*1.1100000000000001/vt+(3)*ln(tr))}
+.param vb={1000000-(0)*dt} cb={0.001*area*m} isum={max(jsb+jss,1e-100)}
+.param b0={vb-nv*ln(1+cb/isum)}
+.param b1={vb-nv*ln(max(cb/isum+1-b0/vt,1))}
+.param b2={vb-nv*ln(max(cb/isum+1-b1/vt,1))}
+.param b3={vb-nv*ln(max(cb/isum+1-b2/vt,1))}
+.param b4={vb-nv*ln(max(cb/isum+1-b3/vt,1))}
+.param b5={vb-nv*ln(max(cb/isum+1-b4/vt,1))}
+.param knee={if(cb<isum*vb/vt,vb,b5)}
+.func safeexp(y) {exp(min(y,80))}
+.func jcurr(y) {if(y>=-3*nv,safeexp(y/nv)-1,if(y>=-knee,-(1-(3*nv/(max(-y,3*nv)*exp(1)))**3),-safeexp(-(knee+y)/nv)))}
+.func jhi(z,lim) {z/(1+sqrt(abs(z)/max(lim,1e-300)))}
+.param ikf={0*area*m} ikr={0*area*m}
+.func jun(y) {jsb*jcurr(y)-0*area*m*exp((tr-1)*1.1100000000000001/tv+(3)/30*ln(tr))*(safeexp(-y/tv)-1)}
+.func jbottom(y) {if(y>=-3*nv,if(ikf>0&jun(y)>1e-18,jhi(jun(y),ikf),jun(y)),if(ikr>0&jun(y)<-1e-18,jhi(jun(y),ikr),jun(y)))}
+.func jsidetun(y) {0*pp*m*exp((tr-1)*1.1100000000000001/tv+(3)/30*ln(tr))*(safeexp(-y/tv)-1)}
+.func jswcurr(y) {if(y>=-knee,jcurr(y),-safeexp(-knee/nv))}
+Bcurrent a k I={jbottom(V(a,k))+jss*jswcurr(V(a,k))-jsidetun(V(a,k))+d_gmin*V(a,k)}
+.param qb={0.00096796999999999996*area*m*(1+(0.00094379999999999996)*(temp+dtemp-27))}
+.param qs={1.5663000000000001e-10*pp*m*(1+(0.00060473999999999999)*(temp+dtemp-27))}
+.param pb0={0.70172000000000001-(0.0018129000000000001)*(temp+dtemp-27)} ps0={0.80620000000000003-(5.0000000000000002e-05)*(temp+dtemp-27)}
+.func qlow(y,p,c,g) {p*c*(1-(1-min(y,0.5*p)/p)**(1-g))/(1-g)}
+.func qhi(y,p,g) {((1-0.5*(1+g))*(y-0.5*p)+g/(2*p)*(y*y-(0.5*p)**2))/0.5**(1+g)}
+.func qj(y,p,c,g,cross) {if(y<0.5*p,qlow(y,p,c,g),c*(cross+qhi(y,p,g)))}
+Ccharge a k Q={qj(x,pb0,qb,0.32071,qlow(0.5*pb0,pb0,1,0.32071))+qj(x,ps0,qs,0.10000000000000001,qlow(0.5*pb0,pb0,1,0.32071))}
+.ends gf180_internal_nplus_u_diode_nd2ps_03v3_r
+
+.subckt nplus_u 1 2 3 r_length=1u r_width=1u dtemp=0 par=1 s=1 m=1
+.param r_rsh0={(60)*(1+((0)/((60)))*(3)*(0))}
+.param r_dw={-5e-8*(1+(0)*(3)*(0))}
+.param r_dl=2e-11
+.param r_vc1=0
+.param r_vc2=0
+.param r_tc1=1.36e-3
+.param r_tc2=6.5e-7
+.param r_tnom=25
+.param r_l={s*(r_length-2*r_dl)}
+.param r_w={r_width-2*r_dw}
+.param r_n={r_l/r_w}
+.param r_temp={1+r_tc1*(temp+dtemp-r_tnom)+r_tc2*(temp+dtemp-r_tnom)*(temp+dtemp-r_tnom)}
+.param mis_r=0
+rt1 1 11 {((18.5+(0)*(3)*(0))*(s*1u)/(r_w))*(1+(8.5e-4)*(temp+(dtemp)-(25))+(1.75e-6)*(temp+(dtemp)-(25))**2)/m}
+Xd1 3 1 gf180_internal_nplus_u_diode_nd2ps_03v3_r m={m} area={r_w*r_l/2} dtemp={dtemp} pj={r_w+2*r_l/2}
+rb 11 21 R={(r_temp*r_n*(r_rsh0+r_vc1*abs(v(11,21))/r_n+r_vc2*abs(v(11,21))*abs(v(11,21))/r_n/r_n)*(1+mis_r*(0)))*(1+(0)*(temp+(0)-(27))+(0)*(temp+(0)-(27))**2)/m}
+Rnoise_rb noise_rb 0 {(r_temp*r_n*(r_rsh0+r_vc1*abs(0)/r_n+r_vc2*abs(0)*abs(0)/r_n/r_n)*(1+mis_r*(0)))*(1+(0)*(temp+(0)-(27))+(0)*(temp+(0)-(27))**2)/m}
+Vnoise_rb noise_rb 0 0
+Fnoise_rb 11 21 Vnoise_rb 1
+rt2 21 2 {((18.5+(0)*(3)*(0))*(s*1u)/(r_w))*(1+(8.5e-4)*(temp+(dtemp)-(25))+(1.75e-6)*(temp+(dtemp)-(25))**2)/m}
+Xd2 3 2 gf180_internal_nplus_u_diode_nd2ps_03v3_r m={m} area={r_w*r_l/2} dtemp={dtemp} pj={r_w+2*r_l/2}
+.ends nplus_u
+
+.subckt gf180_internal_pplus_u_diode_pd2nw_03v3 a k area=1 pj=0 m=1 dtemp=0 perim=-1 d_gmin=1p
+.param tk={temp+dtemp+273.15} dt={temp+dtemp-(25)} tr={tk/298.14999999999998}
+.param vt={8.617333262145e-5*tk} pp={if(perim<0,pj,perim)}
+.param nv={1*vt} tv={30*vt}
+.param jsb={1e-14*area*m*exp((tr-1)*1.1100000000000001/nv+(3)/1*ln(tr))}
+.param jss={0*pp*m*exp((tr-1)*1.1100000000000001/vt+(3)*ln(tr))}
+.param vb={1000000-(0)*dt} cb={0.001*area*m} isum={max(jsb+jss,1e-100)}
+.param b0={vb-nv*ln(1+cb/isum)}
+.param b1={vb-nv*ln(max(cb/isum+1-b0/vt,1))}
+.param b2={vb-nv*ln(max(cb/isum+1-b1/vt,1))}
+.param b3={vb-nv*ln(max(cb/isum+1-b2/vt,1))}
+.param b4={vb-nv*ln(max(cb/isum+1-b3/vt,1))}
+.param b5={vb-nv*ln(max(cb/isum+1-b4/vt,1))}
+.param knee={if(cb<isum*vb/vt,vb,b5)}
+.func safeexp(y) {exp(min(y,80))}
+.func jcurr(y) {if(y>=-3*nv,safeexp(y/nv)-1,if(y>=-knee,-(1-(3*nv/(max(-y,3*nv)*exp(1)))**3),-safeexp(-(knee+y)/nv)))}
+.func jhi(z,lim) {z/(1+sqrt(abs(z)/max(lim,1e-300)))}
+.param ikf={0*area*m} ikr={0*area*m}
+.func jun(y) {jsb*jcurr(y)-0*area*m*exp((tr-1)*1.1100000000000001/tv+(3)/30*ln(tr))*(safeexp(-y/tv)-1)}
+.func jbottom(y) {if(y>=-3*nv,if(ikf>0&jun(y)>1e-18,jhi(jun(y),ikf),jun(y)),if(ikr>0&jun(y)<-1e-18,jhi(jun(y),ikr),jun(y)))}
+.func jsidetun(y) {0*pp*m*exp((tr-1)*1.1100000000000001/tv+(3)/30*ln(tr))*(safeexp(-y/tv)-1)}
+.func jswcurr(y) {if(y>=-knee,jcurr(y),-safeexp(-knee/nv))}
+Bcurrent a k I={jbottom(V(a,k))+jss*jswcurr(V(a,k))-jsidetun(V(a,k))+d_gmin*V(a,k)}
+.param qb={0.00094344000000000003*area*m*(1+(0.00099186999999999995)*(temp+dtemp-27))}
+.param qs={1.5078e-10*pp*m*(1+(0.00063482999999999996)*(temp+dtemp-27))}
+.param pb0={0.69938999999999996-(0.0016906)*(temp+dtemp-27)} ps0={0.80220000000000002-(0.0058422999999999999)*(temp+dtemp-27)}
+.func qlow(y,p,c,g) {p*c*(1-(1-min(y,0.5*p)/p)**(1-g))/(1-g)}
+.func qhi(y,p,g) {((1-0.5*(1+g))*(y-0.5*p)+g/(2*p)*(y*y-(0.5*p)**2))/0.5**(1+g)}
+.func qj(y,p,c,g,cross) {if(y<0.5*p,qlow(y,p,c,g),c*(cross+qhi(y,p,g)))}
+Ccharge a k Q={qj(x,pb0,qb,0.32084000000000001,qlow(0.5*pb0,pb0,1,0.32084000000000001))+qj(x,ps0,qs,0.050000000000000003,qlow(0.5*pb0,pb0,1,0.32084000000000001))}
+.ends gf180_internal_pplus_u_diode_pd2nw_03v3
+
+.subckt pplus_u 1 2 3 r_length=1u r_width=1u dtemp=0 par=1 s=1 m=1
+.param r_rsh0={(185)*(1+(0)/((185))*(3)*(0))}
+.param r_dw={2.75e-8*(1+(0)*(3)*(0))}
+.param r_dl=5.0e-11
+.param r_vc1=0
+.param r_vc2=0
+.param r_tc1=1.375e-3
+.param r_tc2=1e-6
+.param r_tnom=25
+.param r_l={s*(r_length-2*r_dl)}
+.param r_w={r_width-2*r_dw}
+.param r_n={r_l/r_w}
+.param r_temp={1+r_tc1*(temp+dtemp-r_tnom)+r_tc2*(temp+dtemp-r_tnom)*(temp+dtemp-r_tnom)}
+.param mis_r=0
+rt1 1 11 {((50+(0)*(3)*(0))*(s*1u)/(r_w))*(1+(-1.528e-3)*(temp+(dtemp)-(25))+(0.7e-6)*(temp+(dtemp)-(25))**2)/m}
+Xd1 1 3 gf180_internal_pplus_u_diode_pd2nw_03v3 m={m} area={r_w*r_l/2} dtemp={dtemp} pj={r_w+2*r_l/2}
+rb 11 21 R={(r_temp*r_n*(r_rsh0+r_vc1*abs(v(11,21))/r_n+r_vc2*abs(v(11,21))*abs(v(11,21))/r_n/r_n)*(1+mis_r*(0)))*(1+(0)*(temp+(0)-(27))+(0)*(temp+(0)-(27))**2)/m}
+Rnoise_rb noise_rb 0 {(r_temp*r_n*(r_rsh0+r_vc1*abs(0)/r_n+r_vc2*abs(0)*abs(0)/r_n/r_n)*(1+mis_r*(0)))*(1+(0)*(temp+(0)-(27))+(0)*(temp+(0)-(27))**2)/m}
+Vnoise_rb noise_rb 0 0
+Fnoise_rb 11 21 Vnoise_rb 1
+rt2 21 2 {((50+(0)*(3)*(0))*(s*1u)/(r_w))*(1+(-1.528e-3)*(temp+(dtemp)-(25))+(0.7e-6)*(temp+(dtemp)-(25))**2)/m}
+Xd2 2 3 gf180_internal_pplus_u_diode_pd2nw_03v3 m={m} area={r_w*r_l/2} dtemp={dtemp} pj={r_w+2*r_l/2}
+.ends pplus_u
+
+.subckt gf180_internal_nplus_s_diode_nd2ps_03v3_r a k area=1 pj=0 m=1 dtemp=0 perim=-1 d_gmin=1p
+.param tk={temp+dtemp+273.15} dt={temp+dtemp-(25)} tr={tk/298.14999999999998}
+.param vt={8.617333262145e-5*tk} pp={if(perim<0,pj,perim)}
+.param nv={1*vt} tv={30*vt}
+.param jsb={1e-14*area*m*exp((tr-1)*1.1100000000000001/nv+(3)/1*ln(tr))}
+.param jss={0*pp*m*exp((tr-1)*1.1100000000000001/vt+(3)*ln(tr))}
+.param vb={1000000-(0)*dt} cb={0.001*area*m} isum={max(jsb+jss,1e-100)}
+.param b0={vb-nv*ln(1+cb/isum)}
+.param b1={vb-nv*ln(max(cb/isum+1-b0/vt,1))}
+.param b2={vb-nv*ln(max(cb/isum+1-b1/vt,1))}
+.param b3={vb-nv*ln(max(cb/isum+1-b2/vt,1))}
+.param b4={vb-nv*ln(max(cb/isum+1-b3/vt,1))}
+.param b5={vb-nv*ln(max(cb/isum+1-b4/vt,1))}
+.param knee={if(cb<isum*vb/vt,vb,b5)}
+.func safeexp(y) {exp(min(y,80))}
+.func jcurr(y) {if(y>=-3*nv,safeexp(y/nv)-1,if(y>=-knee,-(1-(3*nv/(max(-y,3*nv)*exp(1)))**3),-safeexp(-(knee+y)/nv)))}
+.func jhi(z,lim) {z/(1+sqrt(abs(z)/max(lim,1e-300)))}
+.param ikf={0*area*m} ikr={0*area*m}
+.func jun(y) {jsb*jcurr(y)-0*area*m*exp((tr-1)*1.1100000000000001/tv+(3)/30*ln(tr))*(safeexp(-y/tv)-1)}
+.func jbottom(y) {if(y>=-3*nv,if(ikf>0&jun(y)>1e-18,jhi(jun(y),ikf),jun(y)),if(ikr>0&jun(y)<-1e-18,jhi(jun(y),ikr),jun(y)))}
+.func jsidetun(y) {0*pp*m*exp((tr-1)*1.1100000000000001/tv+(3)/30*ln(tr))*(safeexp(-y/tv)-1)}
+.func jswcurr(y) {if(y>=-knee,jcurr(y),-safeexp(-knee/nv))}
+Bcurrent a k I={jbottom(V(a,k))+jss*jswcurr(V(a,k))-jsidetun(V(a,k))+d_gmin*V(a,k)}
+.param qb={0.00096796999999999996*area*m*(1+(0.00094379999999999996)*(temp+dtemp-27))}
+.param qs={1.5663000000000001e-10*pp*m*(1+(0.00060473999999999999)*(temp+dtemp-27))}
+.param pb0={0.70172000000000001-(0.0018129000000000001)*(temp+dtemp-27)} ps0={0.80620000000000003-(5.0000000000000002e-05)*(temp+dtemp-27)}
+.func qlow(y,p,c,g) {p*c*(1-(1-min(y,0.5*p)/p)**(1-g))/(1-g)}
+.func qhi(y,p,g) {((1-0.5*(1+g))*(y-0.5*p)+g/(2*p)*(y*y-(0.5*p)**2))/0.5**(1+g)}
+.func qj(y,p,c,g,cross) {if(y<0.5*p,qlow(y,p,c,g),c*(cross+qhi(y,p,g)))}
+Ccharge a k Q={qj(x,pb0,qb,0.32071,qlow(0.5*pb0,pb0,1,0.32071))+qj(x,ps0,qs,0.10000000000000001,qlow(0.5*pb0,pb0,1,0.32071))}
+.ends gf180_internal_nplus_s_diode_nd2ps_03v3_r
+
+.subckt nplus_s 1 2 3 r_length=1u r_width=1u dtemp=0 par=1 s=1 m=1
+.param r_rsh0={(6.2999999999999998)*(1+(0)/((6.2999999999999998))*(3)*(0))}
+.param r_dw={-1.25e-8*(1+(0)*(3)*(0))}
+.param r_dl=3.5e-11
+.param r_vc1=0
+.param r_vc2=0
+.param r_tc1=3.3e-3
+.param r_tc2=3e-7
+.param r_tnom=25
+.param r_l={s*(r_length-2*r_dl)}
+.param r_w={r_width-2*r_dw}
+.param r_n={r_l/r_w}
+.param r_temp={1+r_tc1*(temp+dtemp-r_tnom)+r_tc2*(temp+dtemp-r_tnom)*(temp+dtemp-r_tnom)}
+rt1 1 11 {((6)*(s*1u)/(r_w))*(1+(1.43e-3)*(temp+(dtemp)-(25))+(-0.27e-6)*(temp+(dtemp)-(25))**2)/m}
+Xd1 3 1 gf180_internal_nplus_s_diode_nd2ps_03v3_r m={m} area={r_w*r_l/2} dtemp={dtemp} pj={r_w+2*r_l/2}
+rb 11 21 R={(r_temp*r_n*(r_rsh0+r_vc1*abs(v(11,21))/r_n+r_vc2*abs(v(11,21))*abs(v(11,21))/r_n/r_n))*(1+(0)*(temp+(0)-(27))+(0)*(temp+(0)-(27))**2)/m}
+Rnoise_rb noise_rb 0 {(r_temp*r_n*(r_rsh0+r_vc1*abs(0)/r_n+r_vc2*abs(0)*abs(0)/r_n/r_n))*(1+(0)*(temp+(0)-(27))+(0)*(temp+(0)-(27))**2)/m}
+Vnoise_rb noise_rb 0 0
+Fnoise_rb 11 21 Vnoise_rb 1
+rt2 21 2 {((6)*(s*1u)/(r_w))*(1+(1.43e-3)*(temp+(dtemp)-(25))+(-0.27e-6)*(temp+(dtemp)-(25))**2)/m}
+Xd2 3 2 gf180_internal_nplus_s_diode_nd2ps_03v3_r m={m} area={r_w*r_l/2} dtemp={dtemp} pj={r_w+2*r_l/2}
+.ends nplus_s
+
+.subckt gf180_internal_pplus_s_diode_pd2nw_03v3 a k area=1 pj=0 m=1 dtemp=0 perim=-1 d_gmin=1p
+.param tk={temp+dtemp+273.15} dt={temp+dtemp-(25)} tr={tk/298.14999999999998}
+.param vt={8.617333262145e-5*tk} pp={if(perim<0,pj,perim)}
+.param nv={1*vt} tv={30*vt}
+.param jsb={1e-14*area*m*exp((tr-1)*1.1100000000000001/nv+(3)/1*ln(tr))}
+.param jss={0*pp*m*exp((tr-1)*1.1100000000000001/vt+(3)*ln(tr))}
+.param vb={1000000-(0)*dt} cb={0.001*area*m} isum={max(jsb+jss,1e-100)}
+.param b0={vb-nv*ln(1+cb/isum)}
+.param b1={vb-nv*ln(max(cb/isum+1-b0/vt,1))}
+.param b2={vb-nv*ln(max(cb/isum+1-b1/vt,1))}
+.param b3={vb-nv*ln(max(cb/isum+1-b2/vt,1))}
+.param b4={vb-nv*ln(max(cb/isum+1-b3/vt,1))}
+.param b5={vb-nv*ln(max(cb/isum+1-b4/vt,1))}
+.param knee={if(cb<isum*vb/vt,vb,b5)}
+.func safeexp(y) {exp(min(y,80))}
+.func jcurr(y) {if(y>=-3*nv,safeexp(y/nv)-1,if(y>=-knee,-(1-(3*nv/(max(-y,3*nv)*exp(1)))**3),-safeexp(-(knee+y)/nv)))}
+.func jhi(z,lim) {z/(1+sqrt(abs(z)/max(lim,1e-300)))}
+.param ikf={0*area*m} ikr={0*area*m}
+.func jun(y) {jsb*jcurr(y)-0*area*m*exp((tr-1)*1.1100000000000001/tv+(3)/30*ln(tr))*(safeexp(-y/tv)-1)}
+.func jbottom(y) {if(y>=-3*nv,if(ikf>0&jun(y)>1e-18,jhi(jun(y),ikf),jun(y)),if(ikr>0&jun(y)<-1e-18,jhi(jun(y),ikr),jun(y)))}
+.func jsidetun(y) {0*pp*m*exp((tr-1)*1.1100000000000001/tv+(3)/30*ln(tr))*(safeexp(-y/tv)-1)}
+.func jswcurr(y) {if(y>=-knee,jcurr(y),-safeexp(-knee/nv))}
+Bcurrent a k I={jbottom(V(a,k))+jss*jswcurr(V(a,k))-jsidetun(V(a,k))+d_gmin*V(a,k)}
+.param qb={0.00094344000000000003*area*m*(1+(0.00099186999999999995)*(temp+dtemp-27))}
+.param qs={1.5078e-10*pp*m*(1+(0.00063482999999999996)*(temp+dtemp-27))}
+.param pb0={0.69938999999999996-(0.0016906)*(temp+dtemp-27)} ps0={0.80220000000000002-(0.0058422999999999999)*(temp+dtemp-27)}
+.func qlow(y,p,c,g) {p*c*(1-(1-min(y,0.5*p)/p)**(1-g))/(1-g)}
+.func qhi(y,p,g) {((1-0.5*(1+g))*(y-0.5*p)+g/(2*p)*(y*y-(0.5*p)**2))/0.5**(1+g)}
+.func qj(y,p,c,g,cross) {if(y<0.5*p,qlow(y,p,c,g),c*(cross+qhi(y,p,g)))}
+Ccharge a k Q={qj(x,pb0,qb,0.32084000000000001,qlow(0.5*pb0,pb0,1,0.32084000000000001))+qj(x,ps0,qs,0.050000000000000003,qlow(0.5*pb0,pb0,1,0.32084000000000001))}
+.ends gf180_internal_pplus_s_diode_pd2nw_03v3
+
+.subckt pplus_s 1 2 3 r_length=1u r_width=1u dtemp=0 par=1 s=1 m=1
+.param r_rsh0={(7)*(1+(0)/((7))*(3)*(0))}
+.param r_dw={-5e-8*(1+(0)*(3)*(0))}
+.param r_dl=3.5e-11
+.param r_vc1=0
+.param r_vc2=0
+.param r_tc1=3.375e-3
+.param r_tc2=0.45e-6
+.param r_tnom=25
+.param r_l={s*(r_length-2*r_dl)}
+.param r_w={r_width-2*r_dw}
+.param r_n={r_l/r_w}
+.param r_temp={1+r_tc1*(temp+dtemp-r_tnom)+r_tc2*(temp+dtemp-r_tnom)*(temp+dtemp-r_tnom)}
+rt1 1 11 {((6.5)*(s*1u)/(r_w))*(1+(1.565e-3)*(temp+(dtemp)-(25))+(-0.028e-6)*(temp+(dtemp)-(25))**2)/m}
+Xd1 1 3 gf180_internal_pplus_s_diode_pd2nw_03v3 m={m} area={r_w*r_l/2} dtemp={dtemp} pj={r_w+2*r_l/2}
+rb 11 21 R={(r_temp*r_n*(r_rsh0+r_vc1*abs(v(11,21))/r_n+r_vc2*abs(v(11,21))*abs(v(11,21))/r_n/r_n))*(1+(0)*(temp+(0)-(27))+(0)*(temp+(0)-(27))**2)/m}
+Rnoise_rb noise_rb 0 {(r_temp*r_n*(r_rsh0+r_vc1*abs(0)/r_n+r_vc2*abs(0)*abs(0)/r_n/r_n))*(1+(0)*(temp+(0)-(27))+(0)*(temp+(0)-(27))**2)/m}
+Vnoise_rb noise_rb 0 0
+Fnoise_rb 11 21 Vnoise_rb 1
+rt2 21 2 {((6.5)*(s*1u)/(r_w))*(1+(1.565e-3)*(temp+(dtemp)-(25))+(-0.028e-6)*(temp+(dtemp)-(25))**2)/m}
+Xd2 2 3 gf180_internal_pplus_s_diode_pd2nw_03v3 m={m} area={r_w*r_l/2} dtemp={dtemp} pj={r_w+2*r_l/2}
+.ends pplus_s
+
+.subckt gf180_internal_nwell_nwp a k area=1 pj=0 m=1 dtemp=0 perim=-1 d_gmin=1p
+.param tk={temp+dtemp+273.15} dt={temp+dtemp-(25)} tr={tk/298.14999999999998}
+.param vt={8.617333262145e-5*tk} pp={if(perim<0,pj,perim)}
+.param nv={1*vt} tv={30*vt}
+.param jsb={1e-14*area*m*exp((tr-1)*1.1100000000000001/nv+(3)/1*ln(tr))}
+.param jss={0*pp*m*exp((tr-1)*1.1100000000000001/vt+(3)*ln(tr))}
+.param vb={1000000-(0)*dt} cb={0.001*area*m} isum={max(jsb+jss,1e-100)}
+.param b0={vb-nv*ln(1+cb/isum)}
+.param b1={vb-nv*ln(max(cb/isum+1-b0/vt,1))}
+.param b2={vb-nv*ln(max(cb/isum+1-b1/vt,1))}
+.param b3={vb-nv*ln(max(cb/isum+1-b2/vt,1))}
+.param b4={vb-nv*ln(max(cb/isum+1-b3/vt,1))}
+.param b5={vb-nv*ln(max(cb/isum+1-b4/vt,1))}
+.param knee={if(cb<isum*vb/vt,vb,b5)}
+.func safeexp(y) {exp(min(y,80))}
+.func jcurr(y) {if(y>=-3*nv,safeexp(y/nv)-1,if(y>=-knee,-(1-(3*nv/(max(-y,3*nv)*exp(1)))**3),-safeexp(-(knee+y)/nv)))}
+.func jhi(z,lim) {z/(1+sqrt(abs(z)/max(lim,1e-300)))}
+.param ikf={0*area*m} ikr={0*area*m}
+.func jun(y) {jsb*jcurr(y)-0*area*m*exp((tr-1)*1.1100000000000001/tv+(3)/30*ln(tr))*(safeexp(-y/tv)-1)}
+.func jbottom(y) {if(y>=-3*nv,if(ikf>0&jun(y)>1e-18,jhi(jun(y),ikf),jun(y)),if(ikr>0&jun(y)<-1e-18,jhi(jun(y),ikr),jun(y)))}
+.func jsidetun(y) {0*pp*m*exp((tr-1)*1.1100000000000001/tv+(3)/30*ln(tr))*(safeexp(-y/tv)-1)}
+.func jswcurr(y) {if(y>=-knee,jcurr(y),-safeexp(-knee/nv))}
+Bcurrent a k I={jbottom(V(a,k))+jss*jswcurr(V(a,k))-jsidetun(V(a,k))+d_gmin*V(a,k)}
+.param qb={0.00014917000000000001*area*m*(1+(0.0023998000000000001)*(temp+dtemp-27))}
+.param qs={5.8113000000000004e-10*pp*m*(1+(0.0010977000000000001)*(temp+dtemp-27))}
+.param pb0={0.57550000000000001-(0.0027640999999999998)*(temp+dtemp-27)} ps0={0.55456000000000005-(0.0019629000000000001)*(temp+dtemp-27)}
+.func qlow(y,p,c,g) {p*c*(1-(1-min(y,0.5*p)/p)**(1-g))/(1-g)}
+.func qhi(y,p,g) {((1-0.5*(1+g))*(y-0.5*p)+g/(2*p)*(y*y-(0.5*p)**2))/0.5**(1+g)}
+.func qj(y,p,c,g,cross) {if(y<0.5*p,qlow(y,p,c,g),c*(cross+qhi(y,p,g)))}
+Ccharge a k Q={qj(x,pb0,qb,0.33978999999999998,qlow(0.5*pb0,pb0,1,0.33978999999999998))+qj(x,ps0,qs,0.22570000000000001,qlow(0.5*pb0,pb0,1,0.33978999999999998))}
+.ends gf180_internal_nwell_nwp
+
+.subckt nwell 1 2 3 r_length=1u r_width=1u dtemp=0 par=1 s=1 m=1
+.param r_rsh0={(1000)}
+.param r_dw=2.22e-7
+.param r_dl=1.02e-8
+.param r_vc1=0
+.param r_vc2=0
+.param r_tc1=2.285e-3
+.param r_tc2=9.78e-6
+.param r_tnom=25
+.param r_l={s*(r_length-2*r_dl)}
+.param r_w={r_width-2*r_dw}
+.param r_n={r_l/r_w}
+.param r_temp={1+r_tc1*(temp+dtemp-r_tnom)+r_tc2*(temp+dtemp-r_tnom)*(temp+dtemp-r_tnom)}
+rt1 1 11 {((250)*(s*1u)/(r_w))*(1+(1.72e-3)*(temp+(dtemp)-(25))+(9.34e-6)*(temp+(dtemp)-(25))**2)/m}
+Xd1 3 1 gf180_internal_nwell_nwp m={m} area={r_w*r_l/2} dtemp={dtemp} pj={r_w+2*r_l/2}
+rb 11 21 R={(r_temp*r_n*(r_rsh0+r_vc1*abs(v(11,21))/r_n+r_vc2*abs(v(11,21))*abs(v(11,21))/r_n/r_n))*(1+(0)*(temp+(0)-(27))+(0)*(temp+(0)-(27))**2)/m}
+Rnoise_rb noise_rb 0 {(r_temp*r_n*(r_rsh0+r_vc1*abs(0)/r_n+r_vc2*abs(0)*abs(0)/r_n/r_n))*(1+(0)*(temp+(0)-(27))+(0)*(temp+(0)-(27))**2)/m}
+Vnoise_rb noise_rb 0 0
+Fnoise_rb 11 21 Vnoise_rb 1
+rt2 21 2 {((250)*(s*1u)/(r_w))*(1+(1.72e-3)*(temp+(dtemp)-(25))+(9.34e-6)*(temp+(dtemp)-(25))**2)/m}
+Xd2 3 2 gf180_internal_nwell_nwp m={m} area={r_w*r_l/2} dtemp={dtemp} pj={r_w+2*r_l/2}
+.ends nwell
+
+.subckt npolyf_u 1 2 3 r_length=1u r_width=1u dtemp=0 par=1 s=1 m=1
+.param r_rsh0={(310)*(1+(0)/((310))*(3)*(0))}
+.param r_dw={0.0265e-6*(1+(0)*(3)*(0))}
+.param r_dl=8.48e-11
+.param r_vc1=0
+.param r_vc2=0
+.param r_tc1=-1.4e-3
+.param r_tc2=2.2e-6
+.param r_tnom=25
+.param r_l={s*(r_length-2*r_dl)}
+.param r_w={r_width-2*r_dw}
+.param r_n={r_l/r_w}
+.param r_temp={1+r_tc1*(temp+dtemp-r_tnom)+r_tc2*(temp+dtemp-r_tnom)*(temp+dtemp-r_tnom)}
+.param mis_r=0
+rt1 1 11 {((40+(0)*(3)*(0))*(s*1u)/(r_w))*(1+(-0.735e-3)*(temp+(dtemp)-(25))+(-1.7e-6)*(temp+(dtemp)-(25))**2)/m}
+c1 1 3 {m*((8.85e-05)*(r_l/2)*(r_w))*(1+(0)*(temp+(dtemp)-(27))+(0)*(temp+(dtemp)-(27))**2)}
+rb 11 21 R={(r_temp*r_n*(r_rsh0+r_vc1*abs(v(11,21))/r_n+r_vc2*abs(v(11,21))*abs(v(11,21))/r_n/r_n)*(1+mis_r*(0)))*(1+(0)*(temp+(dtemp)-(27))+(0)*(temp+(dtemp)-(27))**2)/m}
+Rnoise_rb noise_rb 0 {(r_temp*r_n*(r_rsh0+r_vc1*abs(0)/r_n+r_vc2*abs(0)*abs(0)/r_n/r_n)*(1+mis_r*(0)))*(1+(0)*(temp+(dtemp)-(27))+(0)*(temp+(dtemp)-(27))**2)/m}
+Vnoise_rb noise_rb 0 0
+Fnoise_rb 11 21 Vnoise_rb 1
+rt2 21 2 {((40+(0)*(3)*(0))*(s*1u)/(r_w))*(1+(-0.735e-3)*(temp+(dtemp)-(25))+(-1.7e-6)*(temp+(dtemp)-(25))**2)/m}
+c2 2 3 {m*((8.85e-05)*(r_l/2)*(r_w))*(1+(0)*(temp+(dtemp)-(27))+(0)*(temp+(dtemp)-(27))**2)}
+.ends npolyf_u
+
+.subckt ppolyf_u 1 2 3 r_length=1u r_width=1u dtemp=0 par=1 s=1 m=1
+.param r_rsh0={(350)*(1+(0)/((350))*(3)*(0))}
+.param r_dw={2.55e-8*(1+(0)*(3)*(0))}
+.param r_dl=2e-11
+.param r_vc1=0
+.param r_vc2=0
+.param r_tc1=-0.9e-4
+.param r_tc2=7e-7
+.param r_tnom=25
+.param r_l={s*(r_length-2*r_dl)}
+.param r_w={r_width-2*r_dw}
+.param r_n={r_l/r_w}
+.param r_temp={1+r_tc1*(temp+dtemp-r_tnom)+r_tc2*(temp+dtemp-r_tnom)*(temp+dtemp-r_tnom)}
+.param mis_r=0
+rt1 1 11 {((60+(0)*(3)*(0))*(s*1u)/(r_w))*(1+(-1.47e-3)*(temp+(dtemp)-(25))+(0.82e-6)*(temp+(dtemp)-(25))**2)/m}
+c1 1 3 {m*((8.85e-05)*(r_l/2)*(r_w))*(1+(0)*(temp+(dtemp)-(27))+(0)*(temp+(dtemp)-(27))**2)}
+rb 11 21 R={((r_temp*r_n*(r_rsh0+r_vc1*abs(v(11,21))/r_n+r_vc2*abs(v(11,21))*abs(v(11,21))/r_n/r_n))*(1+mis_r*(0)))*(1+(0)*(temp+(dtemp)-(27))+(0)*(temp+(dtemp)-(27))**2)/m}
+Rnoise_rb noise_rb 0 {((r_temp*r_n*(r_rsh0+r_vc1*abs(0)/r_n+r_vc2*abs(0)*abs(0)/r_n/r_n))*(1+mis_r*(0)))*(1+(0)*(temp+(dtemp)-(27))+(0)*(temp+(dtemp)-(27))**2)/m}
+Vnoise_rb noise_rb 0 0
+Fnoise_rb 11 21 Vnoise_rb 1
+rt2 21 2 {((60+(0)*(3)*(0))*(s*1u)/(r_w))*(1+(-1.47e-3)*(temp+(dtemp)-(25))+(0.82e-6)*(temp+(dtemp)-(25))**2)/m}
+c2 2 3 {m*((8.85e-05)*(r_l/2)*(r_w))*(1+(0)*(temp+(dtemp)-(27))+(0)*(temp+(dtemp)-(27))**2)}
+.ends ppolyf_u
+
+.subckt npolyf_s 1 2 3 r_length=1u r_width=1u dtemp=0 par=1 s=1 m=1
+.param r_rsh0={(6.7999999999999998)*(1+(0)/((6.7999999999999998))*(3)*(0))}
+.param r_dw={6.5e-9*(1+(0)*(3)*(0))}
+.param r_dl=1.5e-11
+.param r_vc1=0
+.param r_vc2=0
+.param r_tc1=3.26e-3
+.param r_tc2=0.25e-6
+.param r_tnom=25
+.param r_l={s*(r_length-2*r_dl)}
+.param r_w={r_width-2*r_dw}
+.param r_n={r_l/r_w}
+.param r_temp={1+r_tc1*(temp+dtemp-r_tnom)+r_tc2*(temp+dtemp-r_tnom)*(temp+dtemp-r_tnom)}
+rt1 1 11 {((5.5)*(s*1u)/(r_w))*(1+(1.28e-3)*(temp+(dtemp)-(25))+(-0.5e-6)*(temp+(dtemp)-(25))**2)/m}
+c1 1 3 {m*((8.85e-05)*(r_l/2)*(r_w))*(1+(0)*(temp+(dtemp)-(27))+(0)*(temp+(dtemp)-(27))**2)}
+rb 11 21 R={(r_temp*r_n*(r_rsh0+r_vc1*abs(v(11,21))/r_n+r_vc2*abs(v(11,21))*abs(v(11,21))/r_n/r_n))*(1+(0)*(temp+(dtemp)-(27))+(0)*(temp+(dtemp)-(27))**2)/m}
+Rnoise_rb noise_rb 0 {(r_temp*r_n*(r_rsh0+r_vc1*abs(0)/r_n+r_vc2*abs(0)*abs(0)/r_n/r_n))*(1+(0)*(temp+(dtemp)-(27))+(0)*(temp+(dtemp)-(27))**2)/m}
+Vnoise_rb noise_rb 0 0
+Fnoise_rb 11 21 Vnoise_rb 1
+rt2 21 2 {((5.5)*(s*1u)/(r_w))*(1+(1.28e-3)*(temp+(dtemp)-(25))+(-0.5e-6)*(temp+(dtemp)-(25))**2)/m}
+c2 2 3 {m*((8.85e-05)*(r_l/2)*(r_w))*(1+(0)*(temp+(dtemp)-(27))+(0)*(temp+(dtemp)-(27))**2)}
+.ends npolyf_s
+
+.subckt ppolyf_s 1 2 3 r_length=1u r_width=1u dtemp=0 par=1 s=1 m=1
+.param r_rsh0={(7.2999999999999998)*(1+(0)/((7.2999999999999998))*(3)*(0))}
+.param r_dw={7.5e-9*(1+(0)*(3)*(0))}
+.param r_dl=1.5e-10
+.param r_vc1=0
+.param r_vc2=0
+.param r_tc1=3.245e-3
+.param r_tc2=3.6e-7
+.param r_tnom=25
+.param r_l={s*(r_length-2*r_dl)}
+.param r_w={r_width-2*r_dw}
+.param r_n={r_l/r_w}
+.param r_temp={1+r_tc1*(temp+dtemp-r_tnom)+r_tc2*(temp+dtemp-r_tnom)*(temp+dtemp-r_tnom)}
+rt1 1 11 {((5)*(s*1u)/(r_w))*(1+(1.254e-3)*(temp+(dtemp)-(25))+(-0.27e-6)*(temp+(dtemp)-(25))**2)/m}
+c1 1 3 {m*((8.85e-05)*(r_l/2)*(r_w))*(1+(0)*(temp+(dtemp)-(27))+(0)*(temp+(dtemp)-(27))**2)}
+rb 11 21 R={((r_temp*r_n*(r_rsh0+r_vc1*abs(v(11,21))/r_n+r_vc2*abs(v(11,21))*abs(v(11,21))/r_n/r_n)))*(1+(0)*(temp+(dtemp)-(27))+(0)*(temp+(dtemp)-(27))**2)/m}
+Rnoise_rb noise_rb 0 {((r_temp*r_n*(r_rsh0+r_vc1*abs(0)/r_n+r_vc2*abs(0)*abs(0)/r_n/r_n)))*(1+(0)*(temp+(dtemp)-(27))+(0)*(temp+(dtemp)-(27))**2)/m}
+Vnoise_rb noise_rb 0 0
+Fnoise_rb 11 21 Vnoise_rb 1
+rt2 21 2 {((5)*(s*1u)/(r_w))*(1+(1.254e-3)*(temp+(dtemp)-(25))+(-0.27e-6)*(temp+(dtemp)-(25))**2)/m}
+c2 2 3 {m*((8.85e-05)*(r_l/2)*(r_w))*(1+(0)*(temp+(dtemp)-(27))+(0)*(temp+(dtemp)-(27))**2)}
+.ends ppolyf_s
+
+.subckt ppolyf_u_1k 1 2 3 r_length=1u r_width=1u dtemp=0 par=1 s=1 m=1
+.param r_rsh0={(1000)*(1+(0)/((1000))*(3)*(0))}
+.param r_dw={0.0148e-6*(1+(0)*(3)*(0))}
+.param r_dl=3.85e-11
+.param r_vc1=0
+.param r_vc2=0
+.param r_tc1=-9.39e-4
+.param r_tc2=2.51e-6
+.param r_tnom=25
+.param r_l={s*(r_length-2*r_dl)}
+.param r_w={r_width-2*r_dw}
+.param r_n={r_l/r_w}
+.param r_temp={1+r_tc1*(temp+dtemp-r_tnom)+r_tc2*(temp+dtemp-r_tnom)*(temp+dtemp-r_tnom)}
+rt1 1 11 {((85.45+(0)*(3)*(0))*(s*1u)/(r_w))*(1+(-7.92e-3)*(temp+(dtemp)-(25))+(4.25e-5)*(temp+(dtemp)-(25))**2)/m}
+c1 1 3 {m*((8.85e-05)*(r_l/2)*(r_w))*(1+(0)*(temp+(dtemp)-(27))+(0)*(temp+(dtemp)-(27))**2)}
+rb 11 21 R={(r_temp*r_n*(r_rsh0+r_vc1*abs(v(11,21))/r_n+r_vc2*abs(v(11,21))*abs(v(11,21))/r_n/r_n))*(1+(0)*(temp+(dtemp)-(27))+(0)*(temp+(dtemp)-(27))**2)/m}
+Rnoise_rb noise_rb 0 {(r_temp*r_n*(r_rsh0+r_vc1*abs(0)/r_n+r_vc2*abs(0)*abs(0)/r_n/r_n))*(1+(0)*(temp+(dtemp)-(27))+(0)*(temp+(dtemp)-(27))**2)/m}
+Vnoise_rb noise_rb 0 0
+Fnoise_rb 11 21 Vnoise_rb 1
+rt2 21 2 {((85.45+(0)*(3)*(0))*(s*1u)/(r_w))*(1+(-7.92e-3)*(temp+(dtemp)-(25))+(4.25e-5)*(temp+(dtemp)-(25))**2)/m}
+c2 2 3 {m*((8.85e-05)*(r_l/2)*(r_w))*(1+(0)*(temp+(dtemp)-(27))+(0)*(temp+(dtemp)-(27))**2)}
+.ends ppolyf_u_1k
+
+.subckt ppolyf_u_2k 1 2 3 r_length=1u r_width=1u dtemp=0 par=1 s=1 m=1
+.param r_rsh0={(2000)*(1+(0)/((2000))*(3)*(0))}
+.param r_dw={0.02256e-6*(1+(0)*(3)*(0))}
+.param r_dl=-0.0932e-6
+.param r_vc1=0
+.param r_vc2=0
+.param r_tc1=-0.001669823
+.param r_tc2=3.74326e-06
+.param r_tnom=25
+.param r_l={s*(r_length-2*r_dl)}
+.param r_w={r_width-2*r_dw}
+.param r_n={r_l/r_w}
+.param r_temp={1+r_tc1*(temp+dtemp-r_tnom)+r_tc2*(temp+dtemp-r_tnom)*(temp+dtemp-r_tnom)}
+rt1 1 11 {((33.16+(0)*(3)*(0))*(s*1u)/(r_w))*(1+(-0.003763316)*(temp+(dtemp)-(25))+(9.81166e-06)*(temp+(dtemp)-(25))**2)/m}
+c1 1 3 {m*((8.85e-05)*(r_l/2)*(r_w))*(1+(0)*(temp+(dtemp)-(27))+(0)*(temp+(dtemp)-(27))**2)}
+rb 11 21 R={(r_temp*r_n*(r_rsh0+r_vc1*abs(v(11,21))/r_n+r_vc2*abs(v(11,21))*abs(v(11,21))/r_n/r_n))*(1+(0)*(temp+(dtemp)-(27))+(0)*(temp+(dtemp)-(27))**2)/m}
+Rnoise_rb noise_rb 0 {(r_temp*r_n*(r_rsh0+r_vc1*abs(0)/r_n+r_vc2*abs(0)*abs(0)/r_n/r_n))*(1+(0)*(temp+(dtemp)-(27))+(0)*(temp+(dtemp)-(27))**2)/m}
+Vnoise_rb noise_rb 0 0
+Fnoise_rb 11 21 Vnoise_rb 1
+rt2 21 2 {((33.16+(0)*(3)*(0))*(s*1u)/(r_w))*(1+(-0.003763316)*(temp+(dtemp)-(25))+(9.81166e-06)*(temp+(dtemp)-(25))**2)/m}
+c2 2 3 {m*((8.85e-05)*(r_l/2)*(r_w))*(1+(0)*(temp+(dtemp)-(27))+(0)*(temp+(dtemp)-(27))**2)}
+.ends ppolyf_u_2k
+
+.subckt ppolyf_u_1k_6p0 1 2 3 r_length=1u r_width=1u dtemp=0 par=1 s=1 m=1
+.param r_rsh0={(1000)*(1+(0)/((1000))*(3)*(0))}
+.param r_dw={0.0148e-6*(1+(0)*(3)*(0))}
+.param r_dl=3.85e-11
+.param r_vc1=0
+.param r_vc2=0
+.param r_tc1=-9.39e-4
+.param r_tc2=2.51e-6
+.param r_tnom=25
+.param r_l={s*(r_length-2*r_dl)}
+.param r_w={r_width-2*r_dw}
+.param r_n={r_l/r_w}
+.param r_temp={1+r_tc1*(temp+dtemp-r_tnom)+r_tc2*(temp+dtemp-r_tnom)*(temp+dtemp-r_tnom)}
+rt1 1 11 {((85.45+(0)*(3)*(0))*(s*1u)/(r_w))*(1+(-7.92e-3)*(temp+(dtemp)-(25))+(4.25e-5)*(temp+(dtemp)-(25))**2)/m}
+c1 1 3 {m*((8.85e-05)*(r_l/2)*(r_w))*(1+(0)*(temp+(dtemp)-(27))+(0)*(temp+(dtemp)-(27))**2)}
+rb 11 21 R={(r_temp*r_n*(r_rsh0+r_vc1*abs(v(11,21))/r_n+r_vc2*abs(v(11,21))*abs(v(11,21))/r_n/r_n))*(1+(0)*(temp+(dtemp)-(27))+(0)*(temp+(dtemp)-(27))**2)/m}
+Rnoise_rb noise_rb 0 {(r_temp*r_n*(r_rsh0+r_vc1*abs(0)/r_n+r_vc2*abs(0)*abs(0)/r_n/r_n))*(1+(0)*(temp+(dtemp)-(27))+(0)*(temp+(dtemp)-(27))**2)/m}
+Vnoise_rb noise_rb 0 0
+Fnoise_rb 11 21 Vnoise_rb 1
+rt2 21 2 {((85.45+(0)*(3)*(0))*(s*1u)/(r_w))*(1+(-7.92e-3)*(temp+(dtemp)-(25))+(4.25e-5)*(temp+(dtemp)-(25))**2)/m}
+c2 2 3 {m*((8.85e-05)*(r_l/2)*(r_w))*(1+(0)*(temp+(dtemp)-(27))+(0)*(temp+(dtemp)-(27))**2)}
+.ends ppolyf_u_1k_6p0
+
+.subckt ppolyf_u_2k_6p0 1 2 3 r_length=1u r_width=1u dtemp=0 par=1 s=1 m=1
+.param r_rsh0={(2000)+(0)*(3)*(0)}
+.param r_dw={0.02256e-6*(1+(0)*(3)*(0))}
+.param r_dl=-0.0932e-6
+.param r_vc1=0
+.param r_vc2=0
+.param r_tc1=-0.001669823
+.param r_tc2=3.74326e-06
+.param r_tnom=25
+.param r_l={s*(r_length-2*r_dl)}
+.param r_w={r_width-2*r_dw}
+.param r_n={r_l/r_w}
+.param r_temp={1+r_tc1*(temp+dtemp-r_tnom)+r_tc2*(temp+dtemp-r_tnom)*(temp+dtemp-r_tnom)}
+rt1 1 11 {((33.16+(0)*(3)*(0))*(s*1u)/(r_w))*(1+(-0.003763316)*(temp+(dtemp)-(25))+(9.81166e-06)*(temp+(dtemp)-(25))**2)/m}
+c1 1 3 {m*((8.85e-05)*(r_l/2)*(r_w))*(1+(0)*(temp+(dtemp)-(27))+(0)*(temp+(dtemp)-(27))**2)}
+rb 11 21 R={(r_temp*r_n*(r_rsh0+r_vc1*abs(v(11,21))/r_n+r_vc2*abs(v(11,21))*abs(v(11,21))/r_n/r_n))*(1+(0)*(temp+(dtemp)-(27))+(0)*(temp+(dtemp)-(27))**2)/m}
+Rnoise_rb noise_rb 0 {(r_temp*r_n*(r_rsh0+r_vc1*abs(0)/r_n+r_vc2*abs(0)*abs(0)/r_n/r_n))*(1+(0)*(temp+(dtemp)-(27))+(0)*(temp+(dtemp)-(27))**2)/m}
+Vnoise_rb noise_rb 0 0
+Fnoise_rb 11 21 Vnoise_rb 1
+rt2 21 2 {((33.16+(0)*(3)*(0))*(s*1u)/(r_w))*(1+(-0.003763316)*(temp+(dtemp)-(25))+(9.81166e-06)*(temp+(dtemp)-(25))**2)/m}
+c2 2 3 {m*((8.85e-05)*(r_l/2)*(r_w))*(1+(0)*(temp+(dtemp)-(27))+(0)*(temp+(dtemp)-(27))**2)}
+.ends ppolyf_u_2k_6p0
+
+.subckt ppolyf_u_3k 1 2 3 r_length=1u r_width=1u dtemp=0 par=1 s=1 m=1
+.param r_rsh0={(3000)*(1+(0)/((3000))*(3)*(0))}
+.param r_dw={0.02256e-6*(1+(0)*(3)*(0))}
+.param r_dl=-0.0932e-6
+.param r_vc1=0
+.param r_vc2=0
+.param r_tc1=-0.001669823
+.param r_tc2=3.74326e-06
+.param r_tnom=25
+.param r_l={s*(r_length-2*r_dl)}
+.param r_w={r_width-2*r_dw}
+.param r_n={r_l/r_w}
+.param r_temp={1+r_tc1*(temp+dtemp-r_tnom)+r_tc2*(temp+dtemp-r_tnom)*(temp+dtemp-r_tnom)}
+rt1 1 11 {((33.16+(0)*(3)*(0))*(s*1u)/(r_w))*(1+(-0.003763316)*(temp+(dtemp)-(25))+(9.81166e-06)*(temp+(dtemp)-(25))**2)/m}
+c1 1 3 {m*((8.85e-05)*(r_l/2)*(r_w))*(1+(0)*(temp+(dtemp)-(27))+(0)*(temp+(dtemp)-(27))**2)}
+rb 11 21 R={(r_temp*r_n*(r_rsh0+r_vc1*abs(v(11,21))/r_n+r_vc2*abs(v(11,21))*abs(v(11,21))/r_n/r_n))*(1+(0)*(temp+(dtemp)-(27))+(0)*(temp+(dtemp)-(27))**2)/m}
+Rnoise_rb noise_rb 0 {(r_temp*r_n*(r_rsh0+r_vc1*abs(0)/r_n+r_vc2*abs(0)*abs(0)/r_n/r_n))*(1+(0)*(temp+(dtemp)-(27))+(0)*(temp+(dtemp)-(27))**2)/m}
+Vnoise_rb noise_rb 0 0
+Fnoise_rb 11 21 Vnoise_rb 1
+rt2 21 2 {((33.16+(0)*(3)*(0))*(s*1u)/(r_w))*(1+(-0.003763316)*(temp+(dtemp)-(25))+(9.81166e-06)*(temp+(dtemp)-(25))**2)/m}
+c2 2 3 {m*((8.85e-05)*(r_l/2)*(r_w))*(1+(0)*(temp+(dtemp)-(27))+(0)*(temp+(dtemp)-(27))**2)}
+.ends ppolyf_u_3k
+
+.subckt rm1 1 2 r_length=1u r_width=1u dtemp=0 par=1 s=1 m=1
+.param r_rsh0={(0.089999999999999997)}
+.param r_dw=0
+.param r_dl=0
+.param r_vc1=0
+.param r_vc2=0
+.param r_tc1=3.33e-3
+.param r_tc2=0
+.param r_tnom=25
+.param r_l={s*(r_length-2*r_dl)}
+.param r_w={r_width-2*r_dw}
+.param r_n={r_l/r_w}
+.param r_temp={1+r_tc1*(temp+dtemp-r_tnom)+r_tc2*(temp+dtemp-r_tnom)*(temp+dtemp-r_tnom)}
+rb 1 2 R={(r_temp*r_n*(r_rsh0+r_vc1*abs(v(1,2))/r_n+r_vc2*abs(v(1,2))*abs(v(1,2))/r_n/r_n))*(1+(0)*(temp+(0)-(27))+(0)*(temp+(0)-(27))**2)/m}
+Rnoise_rb noise_rb 0 {(r_temp*r_n*(r_rsh0+r_vc1*abs(0)/r_n+r_vc2*abs(0)*abs(0)/r_n/r_n))*(1+(0)*(temp+(0)-(27))+(0)*(temp+(0)-(27))**2)/m}
+Vnoise_rb noise_rb 0 0
+Fnoise_rb 1 2 Vnoise_rb 1
+.ends rm1
+
+.subckt rm2 1 2 r_length=1u r_width=1u dtemp=0 par=1 s=1 m=1
+.param r_rsh0={(0.089999999999999997)}
+.param r_dw=0
+.param r_dl=0
+.param r_vc1=0
+.param r_vc2=0
+.param r_tc1=3.33e-3
+.param r_tc2=0
+.param r_tnom=25
+.param r_l={s*(r_length-2*r_dl)}
+.param r_w={r_width-2*r_dw}
+.param r_n={r_l/r_w}
+.param r_temp={1+r_tc1*(temp+dtemp-r_tnom)+r_tc2*(temp+dtemp-r_tnom)*(temp+dtemp-r_tnom)}
+rb 1 2 R={(r_temp*r_n*(r_rsh0+r_vc1*abs(v(1,2))/r_n+r_vc2*abs(v(1,2))*abs(v(1,2))/r_n/r_n))*(1+(0)*(temp+(0)-(27))+(0)*(temp+(0)-(27))**2)/m}
+Rnoise_rb noise_rb 0 {(r_temp*r_n*(r_rsh0+r_vc1*abs(0)/r_n+r_vc2*abs(0)*abs(0)/r_n/r_n))*(1+(0)*(temp+(0)-(27))+(0)*(temp+(0)-(27))**2)/m}
+Vnoise_rb noise_rb 0 0
+Fnoise_rb 1 2 Vnoise_rb 1
+.ends rm2
+
+.subckt rm3 1 2 r_length=1u r_width=1u dtemp=0 par=1 s=1 m=1
+.param r_rsh0={(0.089999999999999997)}
+.param r_dw=0
+.param r_dl=0
+.param r_vc1=0
+.param r_vc2=0
+.param r_tc1=3.33e-3
+.param r_tc2=0
+.param r_tnom=25
+.param r_l={s*(r_length-2*r_dl)}
+.param r_w={r_width-2*r_dw}
+.param r_n={r_l/r_w}
+.param r_temp={1+r_tc1*(temp+dtemp-r_tnom)+r_tc2*(temp+dtemp-r_tnom)*(temp+dtemp-r_tnom)}
+rb 1 2 R={(r_temp*r_n*(r_rsh0+r_vc1*abs(v(1,2))/r_n+r_vc2*abs(v(1,2))*abs(v(1,2))/r_n/r_n))*(1+(0)*(temp+(0)-(27))+(0)*(temp+(0)-(27))**2)/m}
+Rnoise_rb noise_rb 0 {(r_temp*r_n*(r_rsh0+r_vc1*abs(0)/r_n+r_vc2*abs(0)*abs(0)/r_n/r_n))*(1+(0)*(temp+(0)-(27))+(0)*(temp+(0)-(27))**2)/m}
+Vnoise_rb noise_rb 0 0
+Fnoise_rb 1 2 Vnoise_rb 1
+.ends rm3
+
+.subckt rm4 1 2 r_length=1u r_width=1u dtemp=0 par=1 s=1 m=1
+.param r_rsh0={(0.089999999999999997)}
+.param r_dw=0
+.param r_dl=0
+.param r_vc1=0
+.param r_vc2=0
+.param r_tc1=3.33e-3
+.param r_tc2=0
+.param r_tnom=25
+.param r_l={s*(r_length-2*r_dl)}
+.param r_w={r_width-2*r_dw}
+.param r_n={r_l/r_w}
+.param r_temp={1+r_tc1*(temp+dtemp-r_tnom)+r_tc2*(temp+dtemp-r_tnom)*(temp+dtemp-r_tnom)}
+rb 1 2 R={(r_temp*r_n*(r_rsh0+r_vc1*abs(v(1,2))/r_n+r_vc2*abs(v(1,2))*abs(v(1,2))/r_n/r_n))*(1+(0)*(temp+(0)-(27))+(0)*(temp+(0)-(27))**2)/m}
+Rnoise_rb noise_rb 0 {(r_temp*r_n*(r_rsh0+r_vc1*abs(0)/r_n+r_vc2*abs(0)*abs(0)/r_n/r_n))*(1+(0)*(temp+(0)-(27))+(0)*(temp+(0)-(27))**2)/m}
+Vnoise_rb noise_rb 0 0
+Fnoise_rb 1 2 Vnoise_rb 1
+.ends rm4
+
+.subckt tm6k 1 2 r_length=1u r_width=1u dtemp=0 par=1 s=1 m=1
+.param r_rsh0={(0.059999999999999998)}
+.param r_dw=0
+.param r_dl=0
+.param r_vc1=0
+.param r_vc2=0
+.param r_tc1=3.5e-3
+.param r_tc2=0
+.param r_tnom=25
+.param r_l={s*(r_length-2*r_dl)}
+.param r_w={r_width-2*r_dw}
+.param r_n={r_l/r_w}
+.param r_temp={1+r_tc1*(temp+dtemp-r_tnom)+r_tc2*(temp+dtemp-r_tnom)*(temp+dtemp-r_tnom)}
+rb 1 2 R={(r_temp*r_n*(r_rsh0+r_vc1*abs(v(1,2))/r_n+r_vc2*abs(v(1,2))*abs(v(1,2))/r_n/r_n))*(1+(0)*(temp+(0)-(27))+(0)*(temp+(0)-(27))**2)/m}
+Rnoise_rb noise_rb 0 {(r_temp*r_n*(r_rsh0+r_vc1*abs(0)/r_n+r_vc2*abs(0)*abs(0)/r_n/r_n))*(1+(0)*(temp+(0)-(27))+(0)*(temp+(0)-(27))**2)/m}
+Vnoise_rb noise_rb 0 0
+Fnoise_rb 1 2 Vnoise_rb 1
+.ends tm6k
+
+.subckt tm9k 1 2 r_length=1u r_width=1u dtemp=0 par=1 s=1 m=1
+.param r_rsh0={(0.040000000000000001)}
+.param r_dw=0
+.param r_dl=0
+.param r_vc1=0
+.param r_vc2=0
+.param r_tc1=3.7e-3
+.param r_tc2=0
+.param r_tnom=25
+.param r_l={s*(r_length-2*r_dl)}
+.param r_w={r_width-2*r_dw}
+.param r_n={r_l/r_w}
+.param r_temp={1+r_tc1*(temp+dtemp-r_tnom)+r_tc2*(temp+dtemp-r_tnom)*(temp+dtemp-r_tnom)}
+rb 1 2 R={(r_temp*r_n*(r_rsh0+r_vc1*abs(v(1,2))/r_n+r_vc2*abs(v(1,2))*abs(v(1,2))/r_n/r_n))*(1+(0)*(temp+(0)-(27))+(0)*(temp+(0)-(27))**2)/m}
+Rnoise_rb noise_rb 0 {(r_temp*r_n*(r_rsh0+r_vc1*abs(0)/r_n+r_vc2*abs(0)*abs(0)/r_n/r_n))*(1+(0)*(temp+(0)-(27))+(0)*(temp+(0)-(27))**2)/m}
+Vnoise_rb noise_rb 0 0
+Fnoise_rb 1 2 Vnoise_rb 1
+.ends tm9k
+
+.subckt tm11k 1 2 r_length=1u r_width=1u dtemp=0 par=1 s=1 m=1
+.param r_rsh0={(0.040000000000000001)}
+.param r_dw=0
+.param r_dl=0
+.param r_vc1=0
+.param r_vc2=0
+.param r_tc1=3.7e-3
+.param r_tc2=0
+.param r_tnom=25
+.param r_l={s*(r_length-2*r_dl)}
+.param r_w={r_width-2*r_dw}
+.param r_n={r_l/r_w}
+.param r_temp={1+r_tc1*(temp+dtemp-r_tnom)+r_tc2*(temp+dtemp-r_tnom)*(temp+dtemp-r_tnom)}
+rb 1 2 R={(r_temp*r_n*(r_rsh0+r_vc1*abs(v(1,2))/r_n+r_vc2*abs(v(1,2))*abs(v(1,2))/r_n/r_n))*(1+(0)*(temp+(0)-(27))+(0)*(temp+(0)-(27))**2)/m}
+Rnoise_rb noise_rb 0 {(r_temp*r_n*(r_rsh0+r_vc1*abs(0)/r_n+r_vc2*abs(0)*abs(0)/r_n/r_n))*(1+(0)*(temp+(0)-(27))+(0)*(temp+(0)-(27))**2)/m}
+Vnoise_rb noise_rb 0 0
+Fnoise_rb 1 2 Vnoise_rb 1
+.ends tm11k
+
+.subckt tm30k 1 2 r_length=1u r_width=1u par=1 s=1 dtemp=0 m=1
+.param r_rsh0={(0.0094999999999999998)}
+.param r_dw=0
+.param r_dl=0
+.param r_vc1=0
+.param r_vc2=0
+.param r_tc1=3.86e-3
+.param r_tc2=1.51e-6
+.param r_tnom=25
+.param r_l={s*(r_length-2*r_dl)}
+.param r_w={r_width-2*r_dw}
+.param r_n={r_l/r_w}
+.param r_temp={1+r_tc1*(temp+dtemp-r_tnom)+r_tc2*(temp+dtemp-r_tnom)*(temp+dtemp-r_tnom)}
+rb 1 2 R={(r_temp*r_n*(r_rsh0+r_vc1*abs(v(1,2))/r_n+r_vc2*abs(v(1,2))*abs(v(1,2))/r_n/r_n))*(1+(0)*(temp+(0)-(27))+(0)*(temp+(0)-(27))**2)/m}
+Rnoise_rb noise_rb 0 {(r_temp*r_n*(r_rsh0+r_vc1*abs(0)/r_n+r_vc2*abs(0)*abs(0)/r_n/r_n))*(1+(0)*(temp+(0)-(27))+(0)*(temp+(0)-(27))**2)/m}
+Vnoise_rb noise_rb 0 0
+Fnoise_rb 1 2 Vnoise_rb 1
+.ends tm30k
+
+.subckt efuse in out pblow=0 m=1
+rfuse in out {(200*(1-pblow)+900*pblow)*(1+(0)*(temp+(0)-(27))+(0)*(temp+(0)-(27))**2)/m}
+.ends efuse
+
+.subckt cap_mim_1f5_m2m3_noshield 1 2 c_length=1u c_width=1u dtemp=0 par=1 m=1
+.param c_cox={1.47e-3*(1)}
+.param c_capsw={3.79e-10*(1)}
+.param c_tnom=25
+.param c_tc1=4.0604e-05
+.param c_tc2=-6.90e-08
+.param c_area={c_length*c_width}
+.param c_peri={2*(c_length+c_width)}
+.param c_c0={(c_cox*c_area+c_capsw*c_peri)*(1+(0))}
+c_cap 1 2 {m*(c_c0)*(1+(c_tc1)*(temp+(dtemp)-(c_tnom))+(c_tc2)*(temp+(dtemp)-(c_tnom))**2)}
+.ends cap_mim_1f5_m2m3_noshield
+
+.subckt cap_mim_1f0_m2m3_noshield 1 2 c_length=1u c_width=1u dtemp=0 par=1 m=1
+.param c_cox={0.987e-3*(1)}
+.param c_capsw={3.3e-10*(1)}
+.param c_tnom=25
+.param c_tc1=1.302e-5
+.param c_tc2=-4.93e-9
+.param c_area={c_length*c_width}
+.param c_peri={2*(c_length+c_width)}
+.param c_c0={(c_cox*c_area+c_capsw*c_peri)*(1+(0))}
+c_cap 1 2 {m*(c_c0)*(1+(c_tc1)*(temp+(dtemp)-(c_tnom))+(c_tc2)*(temp+(dtemp)-(c_tnom))**2)}
+.ends cap_mim_1f0_m2m3_noshield
+
+.subckt cap_mim_2f0_m2m3_noshield 1 2 c_length=1u c_width=1u dtemp=0 par=1 m=1
+.param gleak={9.51e-10/5*10000}
+.param c_cox={1.99e-3*(1)}
+.param c_capsw={2.383e-10*(1)}
+.param c_tnom=25
+.param c_tc1=1.46e-5
+.param c_tc2=-5.55e-8
+.param c_area={c_length*c_width}
+.param c_peri={2*(c_length+c_width)}
+.param c_c0={(c_cox*c_area+c_capsw*c_peri)*(1+(0))}
+c_cap 1 2 {m*(c_c0)*(1+(c_tc1)*(temp+(dtemp)-(c_tnom))+(c_tc2)*(temp+(dtemp)-(c_tnom))**2)}
+r_leak 1 2 {(1/(gleak*c_area))*(1+(c_tc1)*(temp+(dtemp)-(27))+(c_tc2)*(temp+(dtemp)-(27))**2)/m}
+.ends cap_mim_2f0_m2m3_noshield
+
+.subckt cap_mim_1f5_m3m4_noshield 1 2 c_length=1u c_width=1u dtemp=0 par=1 m=1
+.param c_cox={1.47e-3*(1)}
+.param c_capsw={3.79e-10*(1)}
+.param c_tnom=25
+.param c_tc1=4.0604e-05
+.param c_tc2=-6.90e-08
+.param c_area={c_length*c_width}
+.param c_peri={2*(c_length+c_width)}
+.param c_c0={(c_cox*c_area+c_capsw*c_peri)*(1+(0))}
+c_cap 1 2 {m*(c_c0)*(1+(c_tc1)*(temp+(dtemp)-(c_tnom))+(c_tc2)*(temp+(dtemp)-(c_tnom))**2)}
+.ends cap_mim_1f5_m3m4_noshield
+
+.subckt cap_mim_1f0_m3m4_noshield 1 2 c_length=1u c_width=1u dtemp=0 par=1 m=1
+.param c_cox={0.987e-3*(1)}
+.param c_capsw={3.3e-10*(1)}
+.param c_tnom=25
+.param c_tc1=1.302e-5
+.param c_tc2=-4.93e-9
+.param c_area={c_length*c_width}
+.param c_peri={2*(c_length+c_width)}
+.param c_c0={(c_cox*c_area+c_capsw*c_peri)*(1+(0))}
+c_cap 1 2 {m*(c_c0)*(1+(c_tc1)*(temp+(dtemp)-(c_tnom))+(c_tc2)*(temp+(dtemp)-(c_tnom))**2)}
+.ends cap_mim_1f0_m3m4_noshield
+
+.subckt cap_mim_2f0_m3m4_noshield 1 2 c_length=1u c_width=1u dtemp=0 par=1 m=1
+.param gleak={9.51e-10/5*10000}
+.param c_cox={1.99e-3*(1)}
+.param c_capsw={2.383e-10*(1)}
+.param c_tnom=25
+.param c_tc1=1.46e-5
+.param c_tc2=-5.55e-8
+.param c_area={c_length*c_width}
+.param c_peri={2*(c_length+c_width)}
+.param c_c0={(c_cox*c_area+c_capsw*c_peri)*(1+(0))}
+c_cap 1 2 {m*(c_c0)*(1+(c_tc1)*(temp+(dtemp)-(c_tnom))+(c_tc2)*(temp+(dtemp)-(c_tnom))**2)}
+r_leak 1 2 {(1/(gleak*c_area))*(1+(c_tc1)*(temp+(dtemp)-(27))+(c_tc2)*(temp+(dtemp)-(27))**2)/m}
+.ends cap_mim_2f0_m3m4_noshield
+
+.subckt cap_mim_1f5_m4m5_noshield 1 2 c_length=1u c_width=1u dtemp=0 par=1 m=1
+.param c_cox={1.47e-3*(1)}
+.param c_capsw={3.79e-10*(1)}
+.param c_tnom=25
+.param c_tc1=4.0604e-05
+.param c_tc2=-6.90e-08
+.param c_area={c_length*c_width}
+.param c_peri={2*(c_length+c_width)}
+.param c_c0={(c_cox*c_area+c_capsw*c_peri)*(1+(0))}
+c_cap 1 2 {m*(c_c0)*(1+(c_tc1)*(temp+(dtemp)-(c_tnom))+(c_tc2)*(temp+(dtemp)-(c_tnom))**2)}
+.ends cap_mim_1f5_m4m5_noshield
+
+.subckt cap_mim_1f0_m4m5_noshield 1 2 c_length=1u c_width=1u dtemp=0 par=1 m=1
+.param c_cox={0.987e-3*(1)}
+.param c_capsw={3.3e-10*(1)}
+.param c_tnom=25
+.param c_tc1=1.302e-5
+.param c_tc2=-4.93e-9
+.param c_area={c_length*c_width}
+.param c_peri={2*(c_length+c_width)}
+.param c_c0={(c_cox*c_area+c_capsw*c_peri)*(1+(0))}
+c_cap 1 2 {m*(c_c0)*(1+(c_tc1)*(temp+(dtemp)-(c_tnom))+(c_tc2)*(temp+(dtemp)-(c_tnom))**2)}
+.ends cap_mim_1f0_m4m5_noshield
+
+.subckt cap_mim_2f0_m4m5_noshield 1 2 c_length=1u c_width=1u dtemp=0 par=1 m=1
+.param gleak={9.51e-10/5*10000}
+.param c_cox={1.99e-3*(1)}
+.param c_capsw={2.383e-10*(1)}
+.param c_tnom=25
+.param c_tc1=1.46e-5
+.param c_tc2=-5.55e-8
+.param c_area={c_length*c_width}
+.param c_peri={2*(c_length+c_width)}
+.param c_c0={(c_cox*c_area+c_capsw*c_peri)*(1+(0))}
+c_cap 1 2 {m*(c_c0)*(1+(c_tc1)*(temp+(dtemp)-(c_tnom))+(c_tc2)*(temp+(dtemp)-(c_tnom))**2)}
+r_leak 1 2 {(1/(gleak*c_area))*(1+(c_tc1)*(temp+(dtemp)-(27))+(c_tc2)*(temp+(dtemp)-(27))**2)/m}
+.ends cap_mim_2f0_m4m5_noshield
+
+.subckt cap_mim_1f5_m5m6_noshield 1 2 c_length=1u c_width=1u dtemp=0 par=1 m=1
+.param c_cox={1.47e-3*(1)}
+.param c_capsw={3.79e-10*(1)}
+.param c_tnom=25
+.param c_tc1=4.0604e-05
+.param c_tc2=-6.90e-08
+.param c_area={c_length*c_width}
+.param c_peri={2*(c_length+c_width)}
+.param c_c0={(c_cox*c_area+c_capsw*c_peri)*(1+(0))}
+c_cap 1 2 {m*(c_c0)*(1+(c_tc1)*(temp+(dtemp)-(c_tnom))+(c_tc2)*(temp+(dtemp)-(c_tnom))**2)}
+.ends cap_mim_1f5_m5m6_noshield
+
+.subckt cap_mim_1f0_m5m6_noshield 1 2 c_length=1u c_width=1u dtemp=0 par=1 m=1
+.param c_cox={0.987e-3*(1)}
+.param c_capsw={3.3e-10*(1)}
+.param c_tnom=25
+.param c_tc1=1.302e-5
+.param c_tc2=-4.93e-9
+.param c_area={c_length*c_width}
+.param c_peri={2*(c_length+c_width)}
+.param c_c0={(c_cox*c_area+c_capsw*c_peri)*(1+(0))}
+c_cap 1 2 {m*(c_c0)*(1+(c_tc1)*(temp+(dtemp)-(c_tnom))+(c_tc2)*(temp+(dtemp)-(c_tnom))**2)}
+.ends cap_mim_1f0_m5m6_noshield
+
+.subckt cap_mim_2f0_m5m6_noshield 1 2 c_length=1u c_width=1u dtemp=0 par=1 m=1
+.param gleak={9.51e-10/5*10000}
+.param c_cox={1.99e-3*(1)}
+.param c_capsw={2.383e-10*(1)}
+.param c_tnom=25
+.param c_tc1=1.46e-5
+.param c_tc2=-5.55e-8
+.param c_area={c_length*c_width}
+.param c_peri={2*(c_length+c_width)}
+.param c_c0={(c_cox*c_area+c_capsw*c_peri)*(1+(0))}
+c_cap 1 2 {m*(c_c0)*(1+(c_tc1)*(temp+(dtemp)-(c_tnom))+(c_tc2)*(temp+(dtemp)-(c_tnom))**2)}
+r_leak 1 2 {(1/(gleak*c_area))*(1+(c_tc1)*(temp+(dtemp)-(27))+(c_tc2)*(temp+(dtemp)-(27))**2)/m}
+.ends cap_mim_2f0_m5m6_noshield
+
+.subckt cap_mim_1f5ff 1 2 c_length=1u c_width=1u dtemp=0 par=1 m=1
+.param c_cox={1.47e-3*(1)}
+.param c_capsw={3.79e-10*(1)}
+.param c_tnom=25
+.param c_tc1=4.0604e-05
+.param c_tc2=-6.90e-08
+.param c_area={c_length*c_width}
+.param c_peri={2*(c_length+c_width)}
+.param c_c0={(c_cox*c_area+c_capsw*c_peri)*(1+(0))}
+c_cap 1 2 {m*(c_c0)*(1+(c_tc1)*(temp+(dtemp)-(c_tnom))+(c_tc2)*(temp+(dtemp)-(c_tnom))**2)}
+.ends cap_mim_1f5ff
+
+.subckt cap_mim_1f0ff 1 2 c_length=1u c_width=1u dtemp=0 par=1 m=1
+.param c_cox={0.987e-3*(1)}
+.param c_capsw={3.3e-10*(1)}
+.param c_tnom=25
+.param c_tc1=1.302e-5
+.param c_tc2=-4.93e-9
+.param c_area={c_length*c_width}
+.param c_peri={2*(c_length+c_width)}
+.param c_c0={(c_cox*c_area+c_capsw*c_peri)*(1+(0))}
+c_cap 1 2 {m*(c_c0)*(1+(c_tc1)*(temp+(dtemp)-(c_tnom))+(c_tc2)*(temp+(dtemp)-(c_tnom))**2)}
+.ends cap_mim_1f0ff
+
+.subckt cap_mim_2f0ff 1 2 c_length=1u c_width=1u dtemp=0 par=1 m=1
+.param gleak={9.51e-10/5*10000}
+.param c_cox={1.99e-3*(1)}
+.param c_capsw={2.383e-10*(1)}
+.param c_tnom=25
+.param c_tc1=1.46e-5
+.param c_tc2=-5.55e-8
+.param c_area={c_length*c_width}
+.param c_peri={2*(c_length+c_width)}
+.param c_c0={(c_cox*c_area+c_capsw*c_peri)*(1+(0))}
+c_cap 1 2 {m*(c_c0)*(1+(c_tc1)*(temp+(dtemp)-(c_tnom))+(c_tc2)*(temp+(dtemp)-(c_tnom))**2)}
+r_leak 1 2 {(1/(gleak*c_area))*(1+(c_tc1)*(temp+(dtemp)-(27))+(c_tc2)*(temp+(dtemp)-(27))**2)/m}
+.ends cap_mim_2f0ff
+
+.subckt gf180_internal_nplus_u_m1_np_junction a k area=1 pj=0 m=1 dtemp=0 perim=-1 d_gmin=1p
+.param tk={temp+dtemp+273.15} dt={temp+dtemp-(25)} tr={tk/298.14999999999998}
+.param vt={8.617333262145e-5*tk} pp={if(perim<0,pj,perim)}
+.param nv={1*vt} tv={30*vt}
+.param jsb={1e-14*area*m*exp((tr-1)*1.1100000000000001/nv+(3)/1*ln(tr))}
+.param jss={0*pp*m*exp((tr-1)*1.1100000000000001/vt+(3)*ln(tr))}
+.param vb={1000000-(0)*dt} cb={0.001*area*m} isum={max(jsb+jss,1e-100)}
+.param b0={vb-nv*ln(1+cb/isum)}
+.param b1={vb-nv*ln(max(cb/isum+1-b0/vt,1))}
+.param b2={vb-nv*ln(max(cb/isum+1-b1/vt,1))}
+.param b3={vb-nv*ln(max(cb/isum+1-b2/vt,1))}
+.param b4={vb-nv*ln(max(cb/isum+1-b3/vt,1))}
+.param b5={vb-nv*ln(max(cb/isum+1-b4/vt,1))}
+.param knee={if(cb<isum*vb/vt,vb,b5)}
+.func safeexp(y) {exp(min(y,80))}
+.func jcurr(y) {if(y>=-3*nv,safeexp(y/nv)-1,if(y>=-knee,-(1-(3*nv/(max(-y,3*nv)*exp(1)))**3),-safeexp(-(knee+y)/nv)))}
+.func jhi(z,lim) {z/(1+sqrt(abs(z)/max(lim,1e-300)))}
+.param ikf={0*area*m} ikr={0*area*m}
+.func jun(y) {jsb*jcurr(y)-0*area*m*exp((tr-1)*1.1100000000000001/tv+(3)/30*ln(tr))*(safeexp(-y/tv)-1)}
+.func jbottom(y) {if(y>=-3*nv,if(ikf>0&jun(y)>1e-18,jhi(jun(y),ikf),jun(y)),if(ikr>0&jun(y)<-1e-18,jhi(jun(y),ikr),jun(y)))}
+.func jsidetun(y) {0*pp*m*exp((tr-1)*1.1100000000000001/tv+(3)/30*ln(tr))*(safeexp(-y/tv)-1)}
+.func jswcurr(y) {if(y>=-knee,jcurr(y),-safeexp(-knee/nv))}
+Bcurrent a k I={jbottom(V(a,k))+jss*jswcurr(V(a,k))-jsidetun(V(a,k))+d_gmin*V(a,k)}
+.param qb={0.00096796999999999996*area*m*(1+(0.00094379999999999996)*(temp+dtemp-27))}
+.param qs={1.5663000000000001e-10*pp*m*(1+(0.00060473999999999999)*(temp+dtemp-27))}
+.param pb0={0.70172000000000001-(0.0018129000000000001)*(temp+dtemp-27)} ps0={0.80620000000000003-(5.0000000000000002e-05)*(temp+dtemp-27)}
+.func qlow(y,p,c,g) {p*c*(1-(1-min(y,0.5*p)/p)**(1-g))/(1-g)}
+.func qhi(y,p,g) {((1-0.5*(1+g))*(y-0.5*p)+g/(2*p)*(y*y-(0.5*p)**2))/0.5**(1+g)}
+.func qj(y,p,c,g,cross) {if(y<0.5*p,qlow(y,p,c,g),c*(cross+qhi(y,p,g)))}
+Ccharge a k Q={qj(x,pb0,qb,0.32071,qlow(0.5*pb0,pb0,1,0.32071))+qj(x,ps0,qs,0.10000000000000001,qlow(0.5*pb0,pb0,1,0.32071))}
+.ends gf180_internal_nplus_u_m1_np_junction
+
+.subckt gf180_internal_nplus_u_m1 1 2 3 lr=1u wr=1u dtemp=0 m=1
+.param r_rsh0={(48)}
+.param r_dw=-5e-8
+.param r_dl=0
+.param r_vc1=0
+.param r_vc2=0
+.param r_tc1=1.36e-3
+.param r_tc2=6.5e-7
+.param r_tnom=25
+.param r_l={lr-2*r_dl}
+.param r_w={wr-2*r_dw}
+.param r_n={r_l/r_w}
+.param r_temp={1+r_tc1*(temp+dtemp-r_tnom)+r_tc2*(temp+dtemp-r_tnom)*(temp+dtemp-r_tnom)}
+Xd1 3 1 gf180_internal_nplus_u_m1_np_junction m={m} area={r_w*r_l} pj={2*(r_w+r_l)}
+rb 1 2 R={(r_temp*r_n*(r_rsh0+r_vc1*abs(v(1,2))/r_n+r_vc2*abs(v(1,2))*abs(v(1,2))/r_n/r_n))*(1+(0)*(temp+(0)-(27))+(0)*(temp+(0)-(27))**2)/m}
+.ends gf180_internal_nplus_u_m1
+
+.subckt nfet_03v3_dss d g s b w=10u l=0.28u nf=1 m=1 par=1 s_sab=0.48u d_sab=1.78u as=0 ad=0 ps=0 pd=0 nrd=0 nrs=0 dtemp=0 sa=0 sb=0 sd=0
+Xdr d d1 b gf180_internal_nplus_u_m1 wr={w} lr={if(d_sab==0,1e-15,d_sab)}
+Xsr s s1 b gf180_internal_nplus_u_m1 wr={w} lr={if(s_sab==0,1e-15,s_sab)}
+Xcore d1 g s1 b nfet_03v3 l={l} w={w} nf={nf} m={m} sa={sa} sb={sb} sd={sd}
++ ad={if(ad<0,floor((nf+1)/2)*w/nf*0.18u,ad)} as={if(as<0,floor((nf+2)/2)*w/nf*0.18u,as)} pd={if(pd<0,2*floor((nf+1)/2)*(w/nf+0.18u),pd)} ps={if(ps<0,2*floor((nf+2)/2)*(w/nf+0.18u),ps)} nrd={if(nrd<0,0.18u/w,nrd)} nrs={if(nrs<0,0.18u/w,nrs)}
+.ends nfet_03v3_dss
+
+.subckt gf180_internal_pplus_u_m1_pn_junction a k area=1 pj=0 m=1 dtemp=0 perim=-1 d_gmin=1p
+.param tk={temp+dtemp+273.15} dt={temp+dtemp-(25)} tr={tk/298.14999999999998}
+.param vt={8.617333262145e-5*tk} pp={if(perim<0,pj,perim)}
+.param nv={1*vt} tv={30*vt}
+.param jsb={1e-14*area*m*exp((tr-1)*1.1100000000000001/nv+(3)/1*ln(tr))}
+.param jss={0*pp*m*exp((tr-1)*1.1100000000000001/vt+(3)*ln(tr))}
+.param vb={1000000-(0)*dt} cb={0.001*area*m} isum={max(jsb+jss,1e-100)}
+.param b0={vb-nv*ln(1+cb/isum)}
+.param b1={vb-nv*ln(max(cb/isum+1-b0/vt,1))}
+.param b2={vb-nv*ln(max(cb/isum+1-b1/vt,1))}
+.param b3={vb-nv*ln(max(cb/isum+1-b2/vt,1))}
+.param b4={vb-nv*ln(max(cb/isum+1-b3/vt,1))}
+.param b5={vb-nv*ln(max(cb/isum+1-b4/vt,1))}
+.param knee={if(cb<isum*vb/vt,vb,b5)}
+.func safeexp(y) {exp(min(y,80))}
+.func jcurr(y) {if(y>=-3*nv,safeexp(y/nv)-1,if(y>=-knee,-(1-(3*nv/(max(-y,3*nv)*exp(1)))**3),-safeexp(-(knee+y)/nv)))}
+.func jhi(z,lim) {z/(1+sqrt(abs(z)/max(lim,1e-300)))}
+.param ikf={0*area*m} ikr={0*area*m}
+.func jun(y) {jsb*jcurr(y)-0*area*m*exp((tr-1)*1.1100000000000001/tv+(3)/30*ln(tr))*(safeexp(-y/tv)-1)}
+.func jbottom(y) {if(y>=-3*nv,if(ikf>0&jun(y)>1e-18,jhi(jun(y),ikf),jun(y)),if(ikr>0&jun(y)<-1e-18,jhi(jun(y),ikr),jun(y)))}
+.func jsidetun(y) {0*pp*m*exp((tr-1)*1.1100000000000001/tv+(3)/30*ln(tr))*(safeexp(-y/tv)-1)}
+.func jswcurr(y) {if(y>=-knee,jcurr(y),-safeexp(-knee/nv))}
+Bcurrent a k I={jbottom(V(a,k))+jss*jswcurr(V(a,k))-jsidetun(V(a,k))+d_gmin*V(a,k)}
+.param qb={0.00094344000000000003*area*m*(1+(0.00099186999999999995)*(temp+dtemp-27))}
+.param qs={1.5078e-10*pp*m*(1+(0.00063482999999999996)*(temp+dtemp-27))}
+.param pb0={0.69938999999999996-(0.0016906)*(temp+dtemp-27)} ps0={0.80220000000000002-(0.0058422999999999999)*(temp+dtemp-27)}
+.func qlow(y,p,c,g) {p*c*(1-(1-min(y,0.5*p)/p)**(1-g))/(1-g)}
+.func qhi(y,p,g) {((1-0.5*(1+g))*(y-0.5*p)+g/(2*p)*(y*y-(0.5*p)**2))/0.5**(1+g)}
+.func qj(y,p,c,g,cross) {if(y<0.5*p,qlow(y,p,c,g),c*(cross+qhi(y,p,g)))}
+Ccharge a k Q={qj(x,pb0,qb,0.32084000000000001,qlow(0.5*pb0,pb0,1,0.32084000000000001))+qj(x,ps0,qs,0.050000000000000003,qlow(0.5*pb0,pb0,1,0.32084000000000001))}
+.ends gf180_internal_pplus_u_m1_pn_junction
+
+.subckt gf180_internal_pplus_u_m1 1 2 3 lr=1u wr=1u dtemp=0 par=1 m=1
+.param r_rsh0={(219)}
+.param r_dw=2.75e-8
+.param r_dl=0
+.param r_vc1=0
+.param r_vc2=0
+.param r_tc1=1.375e-3
+.param r_tc2=1e-6
+.param r_tnom=25
+.param r_l={lr-2*r_dl}
+.param r_w={wr-2*r_dw}
+.param r_n={r_l/r_w}
+.param r_temp={1+r_tc1*(temp+dtemp-r_tnom)+r_tc2*(temp+dtemp-r_tnom)*(temp+dtemp-r_tnom)}
+Xd1 1 3 gf180_internal_pplus_u_m1_pn_junction m={m} area={r_w*r_l} pj={2*(r_w+r_l)}
+rb 1 2 R={(r_temp*r_n*(r_rsh0+r_vc1*abs(v(1,2))/r_n+r_vc2*abs(v(1,2))*abs(v(1,2))/r_n/r_n))*(1+(0)*(temp+(0)-(27))+(0)*(temp+(0)-(27))**2)/m}
+.ends gf180_internal_pplus_u_m1
+
+.subckt pfet_03v3_dss d g s b w=10u l=0.28u nf=1 m=1 par=1 s_sab=0.48u d_sab=1.78u as=0 ad=0 ps=0 pd=0 nrd=0 nrs=0 dtemp=0 sa=0 sb=0 sd=0
+Xdr d d1 b gf180_internal_pplus_u_m1 wr={w} lr={if(d_sab==0,1e-15,d_sab)}
+Xsr s s1 b gf180_internal_pplus_u_m1 wr={w} lr={if(s_sab==0,1e-15,s_sab)}
+Xcore d1 g s1 b pfet_03v3 l={l} w={w} nf={nf} m={m} sa={sa} sb={sb} sd={sd}
++ ad={if(ad<0,floor((nf+1)/2)*w/nf*0.18u,ad)} as={if(as<0,floor((nf+2)/2)*w/nf*0.18u,as)} pd={if(pd<0,2*floor((nf+1)/2)*(w/nf+0.18u),pd)} ps={if(ps<0,2*floor((nf+2)/2)*(w/nf+0.18u),ps)} nrd={if(nrd<0,0.18u/w,nrd)} nrs={if(nrs<0,0.18u/w,nrs)}
+.ends pfet_03v3_dss
+
+.subckt gf180_internal_nplus_u_m2_np_junction a k area=1 pj=0 m=1 dtemp=0 perim=-1 d_gmin=1p
+.param tk={temp+dtemp+273.15} dt={temp+dtemp-(25)} tr={tk/298.14999999999998}
+.param vt={8.617333262145e-5*tk} pp={if(perim<0,pj,perim)}
+.param nv={1*vt} tv={30*vt}
+.param jsb={1e-14*area*m*exp((tr-1)*1.1100000000000001/nv+(3)/1*ln(tr))}
+.param jss={0*pp*m*exp((tr-1)*1.1100000000000001/vt+(3)*ln(tr))}
+.param vb={1000000-(0)*dt} cb={0.001*area*m} isum={max(jsb+jss,1e-100)}
+.param b0={vb-nv*ln(1+cb/isum)}
+.param b1={vb-nv*ln(max(cb/isum+1-b0/vt,1))}
+.param b2={vb-nv*ln(max(cb/isum+1-b1/vt,1))}
+.param b3={vb-nv*ln(max(cb/isum+1-b2/vt,1))}
+.param b4={vb-nv*ln(max(cb/isum+1-b3/vt,1))}
+.param b5={vb-nv*ln(max(cb/isum+1-b4/vt,1))}
+.param knee={if(cb<isum*vb/vt,vb,b5)}
+.func safeexp(y) {exp(min(y,80))}
+.func jcurr(y) {if(y>=-3*nv,safeexp(y/nv)-1,if(y>=-knee,-(1-(3*nv/(max(-y,3*nv)*exp(1)))**3),-safeexp(-(knee+y)/nv)))}
+.func jhi(z,lim) {z/(1+sqrt(abs(z)/max(lim,1e-300)))}
+.param ikf={0*area*m} ikr={0*area*m}
+.func jun(y) {jsb*jcurr(y)-0*area*m*exp((tr-1)*1.1100000000000001/tv+(3)/30*ln(tr))*(safeexp(-y/tv)-1)}
+.func jbottom(y) {if(y>=-3*nv,if(ikf>0&jun(y)>1e-18,jhi(jun(y),ikf),jun(y)),if(ikr>0&jun(y)<-1e-18,jhi(jun(y),ikr),jun(y)))}
+.func jsidetun(y) {0*pp*m*exp((tr-1)*1.1100000000000001/tv+(3)/30*ln(tr))*(safeexp(-y/tv)-1)}
+.func jswcurr(y) {if(y>=-knee,jcurr(y),-safeexp(-knee/nv))}
+Bcurrent a k I={jbottom(V(a,k))+jss*jswcurr(V(a,k))-jsidetun(V(a,k))+d_gmin*V(a,k)}
+.param qb={0.00096796999999999996*area*m*(1+(0.00094379999999999996)*(temp+dtemp-27))}
+.param qs={1.5663000000000001e-10*pp*m*(1+(0.00060473999999999999)*(temp+dtemp-27))}
+.param pb0={0.70172000000000001-(0.0018129000000000001)*(temp+dtemp-27)} ps0={0.80620000000000003-(5.0000000000000002e-05)*(temp+dtemp-27)}
+.func qlow(y,p,c,g) {p*c*(1-(1-min(y,0.5*p)/p)**(1-g))/(1-g)}
+.func qhi(y,p,g) {((1-0.5*(1+g))*(y-0.5*p)+g/(2*p)*(y*y-(0.5*p)**2))/0.5**(1+g)}
+.func qj(y,p,c,g,cross) {if(y<0.5*p,qlow(y,p,c,g),c*(cross+qhi(y,p,g)))}
+Ccharge a k Q={qj(x,pb0,qb,0.32071,qlow(0.5*pb0,pb0,1,0.32071))+qj(x,ps0,qs,0.10000000000000001,qlow(0.5*pb0,pb0,1,0.32071))}
+.ends gf180_internal_nplus_u_m2_np_junction
+
+.subckt gf180_internal_nplus_u_m2 1 2 3 lr=1u wr=1u dtemp=0 m=1
+.param r_rsh0={(48)}
+.param r_dw=-5e-8
+.param r_dl=0
+.param r_vc1=0
+.param r_vc2=0
+.param r_tc1=1.36e-3
+.param r_tc2=6.5e-7
+.param r_tnom=25
+.param r_l={lr-2*r_dl}
+.param r_w={wr-2*r_dw}
+.param r_n={r_l/r_w}
+.param r_temp={1+r_tc1*(temp+dtemp-r_tnom)+r_tc2*(temp+dtemp-r_tnom)*(temp+dtemp-r_tnom)}
+Xd1 3 1 gf180_internal_nplus_u_m2_np_junction m={m} area={r_w*r_l} pj={2*(r_w+r_l)}
+rb 1 2 R={(r_temp*r_n*(r_rsh0+r_vc1*abs(v(1,2))/r_n+r_vc2*abs(v(1,2))*abs(v(1,2))/r_n/r_n))*(1+(0)*(temp+(0)-(27))+(0)*(temp+(0)-(27))**2)/m}
+.ends gf180_internal_nplus_u_m2
+
+.subckt nfet_06v0_dss d g s b w=10u l=0.6u nf=1 m=1 par=1 s_sab=0.28u d_sab=3.78u as=0 ad=0 ps=0 pd=0 nrd=0 nrs=0 dtemp=0 sa=0 sb=0 sd=0
+Xdr d d1 b gf180_internal_nplus_u_m2 wr={w} lr={if(d_sab==0,1e-15,d_sab)}
+Xsr s s1 b gf180_internal_nplus_u_m2 wr={w} lr={if(s_sab==0,1e-15,s_sab)}
+Xcore d1 g s1 b nfet_06v0 l={l} w={w} nf={nf} m={m} sa=0 sb=0 sd=0
++ ad={if(ad<0,floor((nf+1)/2)*w/nf*0.18u,ad)} as={if(as<0,floor((nf+2)/2)*w/nf*0.18u,as)} pd={if(pd<0,2*floor((nf+1)/2)*(w/nf+0.18u),pd)} ps={if(ps<0,2*floor((nf+2)/2)*(w/nf+0.18u),ps)} nrd={if(nrd<0,0.18u/w,nrd)} nrs={if(nrs<0,0.18u/w,nrs)}
+.ends nfet_06v0_dss
+
+.subckt gf180_internal_pplus_u_m2_pn_junction a k area=1 pj=0 m=1 dtemp=0 perim=-1 d_gmin=1p
+.param tk={temp+dtemp+273.15} dt={temp+dtemp-(25)} tr={tk/298.14999999999998}
+.param vt={8.617333262145e-5*tk} pp={if(perim<0,pj,perim)}
+.param nv={1*vt} tv={30*vt}
+.param jsb={1e-14*area*m*exp((tr-1)*1.1100000000000001/nv+(3)/1*ln(tr))}
+.param jss={0*pp*m*exp((tr-1)*1.1100000000000001/vt+(3)*ln(tr))}
+.param vb={1000000-(0)*dt} cb={0.001*area*m} isum={max(jsb+jss,1e-100)}
+.param b0={vb-nv*ln(1+cb/isum)}
+.param b1={vb-nv*ln(max(cb/isum+1-b0/vt,1))}
+.param b2={vb-nv*ln(max(cb/isum+1-b1/vt,1))}
+.param b3={vb-nv*ln(max(cb/isum+1-b2/vt,1))}
+.param b4={vb-nv*ln(max(cb/isum+1-b3/vt,1))}
+.param b5={vb-nv*ln(max(cb/isum+1-b4/vt,1))}
+.param knee={if(cb<isum*vb/vt,vb,b5)}
+.func safeexp(y) {exp(min(y,80))}
+.func jcurr(y) {if(y>=-3*nv,safeexp(y/nv)-1,if(y>=-knee,-(1-(3*nv/(max(-y,3*nv)*exp(1)))**3),-safeexp(-(knee+y)/nv)))}
+.func jhi(z,lim) {z/(1+sqrt(abs(z)/max(lim,1e-300)))}
+.param ikf={0*area*m} ikr={0*area*m}
+.func jun(y) {jsb*jcurr(y)-0*area*m*exp((tr-1)*1.1100000000000001/tv+(3)/30*ln(tr))*(safeexp(-y/tv)-1)}
+.func jbottom(y) {if(y>=-3*nv,if(ikf>0&jun(y)>1e-18,jhi(jun(y),ikf),jun(y)),if(ikr>0&jun(y)<-1e-18,jhi(jun(y),ikr),jun(y)))}
+.func jsidetun(y) {0*pp*m*exp((tr-1)*1.1100000000000001/tv+(3)/30*ln(tr))*(safeexp(-y/tv)-1)}
+.func jswcurr(y) {if(y>=-knee,jcurr(y),-safeexp(-knee/nv))}
+Bcurrent a k I={jbottom(V(a,k))+jss*jswcurr(V(a,k))-jsidetun(V(a,k))+d_gmin*V(a,k)}
+.param qb={0.00094344000000000003*area*m*(1+(0.00099186999999999995)*(temp+dtemp-27))}
+.param qs={1.5078e-10*pp*m*(1+(0.00063482999999999996)*(temp+dtemp-27))}
+.param pb0={0.69938999999999996-(0.0016906)*(temp+dtemp-27)} ps0={0.80220000000000002-(0.0058422999999999999)*(temp+dtemp-27)}
+.func qlow(y,p,c,g) {p*c*(1-(1-min(y,0.5*p)/p)**(1-g))/(1-g)}
+.func qhi(y,p,g) {((1-0.5*(1+g))*(y-0.5*p)+g/(2*p)*(y*y-(0.5*p)**2))/0.5**(1+g)}
+.func qj(y,p,c,g,cross) {if(y<0.5*p,qlow(y,p,c,g),c*(cross+qhi(y,p,g)))}
+Ccharge a k Q={qj(x,pb0,qb,0.32084000000000001,qlow(0.5*pb0,pb0,1,0.32084000000000001))+qj(x,ps0,qs,0.050000000000000003,qlow(0.5*pb0,pb0,1,0.32084000000000001))}
+.ends gf180_internal_pplus_u_m2_pn_junction
+
+.subckt gf180_internal_pplus_u_m2 1 2 3 lr=1u wr=1u dtemp=0 par=1 m=1
+.param r_rsh0={(219)}
+.param r_dw=2.75e-8
+.param r_dl=0
+.param r_vc1=0
+.param r_vc2=0
+.param r_tc1=1.375e-3
+.param r_tc2=1e-6
+.param r_tnom=25
+.param r_l={lr-2*r_dl}
+.param r_w={wr-2*r_dw}
+.param r_n={r_l/r_w}
+.param r_temp={1+r_tc1*(temp+dtemp-r_tnom)+r_tc2*(temp+dtemp-r_tnom)*(temp+dtemp-r_tnom)}
+Xd1 1 3 gf180_internal_pplus_u_m2_pn_junction m={m} area={r_w*r_l} pj={2*(r_w+r_l)}
+rb 1 2 R={(r_temp*r_n*(r_rsh0+r_vc1*abs(v(1,2))/r_n+r_vc2*abs(v(1,2))*abs(v(1,2))/r_n/r_n))*(1+(0)*(temp+(0)-(27))+(0)*(temp+(0)-(27))**2)/m}
+.ends gf180_internal_pplus_u_m2
+
+.subckt pfet_06v0_dss d g s b w=10u l=0.5u nf=1 m=1 par=1 s_sab=0.28u d_sab=2.78u as=0 ad=0 ps=0 pd=0 nrd=0 nrs=0 dtemp=0 sa=0 sb=0 sd=0
+Xdr d d1 b gf180_internal_pplus_u_m2 wr={w} lr={if(d_sab==0,1e-15,d_sab)}
+Xsr s s1 b gf180_internal_pplus_u_m2 wr={w} lr={if(s_sab==0,1e-15,s_sab)}
+Xcore d1 g s1 b pfet_06v0 l={l} w={w} nf={nf} m={m} sa=0 sb=0 sd=0
++ ad={if(ad<0,floor((nf+1)/2)*w/nf*0.18u,ad)} as={if(as<0,floor((nf+2)/2)*w/nf*0.18u,as)} pd={if(pd<0,2*floor((nf+1)/2)*(w/nf+0.18u),pd)} ps={if(ps<0,2*floor((nf+2)/2)*(w/nf+0.18u),ps)} nrd={if(nrd<0,0.18u/w,nrd)} nrs={if(nrs<0,0.18u/w,nrs)}
+.ends pfet_06v0_dss

@@ -1,0 +1,10 @@
+* does LTspice shot noise include gmin current?
+V1 e 0 0.2
+D1 e s dn
+V2 s 0 0
+F1 0 o V2 1
+R1 o 0 1 noiseless
+.model dn D(is=1e-18 n=1)
+.options gmin=1e-9
+.noise V(o) V1 dec 1 1 10
+.end

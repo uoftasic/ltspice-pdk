@@ -1,0 +1,73 @@
+bin A = sky130_fd_pr__nfet_01v8__model.62  L[1.5e-07,1.8e-07) W[1.0e-06,1.26e-6)
+bin B = sky130_fd_pr__nfet_01v8__model.61  L[1.8e-07,2.5e-07) W[1.0e-06,1.26e-6)
+
+===== level=54 =====
+distinct log notes:
+  Warning: Drain conductance reset to 1e3 mho.
+  Warning: Nfactor = -0.0953878 is negative.
+  Warning: Nfactor = -0.589618 is negative.
+  Warning: Source conductance reset to 1e3 mho.
+     L(um)       auto Id      ref A Id      ref B Id  -> picked
+      0.15  1.846280e-04  1.846280e-04  1.753374e-04  -> bin A (L 0.15-0.18)
+       0.2  1.352637e-04  1.337764e-04  1.352637e-04  -> bin B (L 0.18-0.25)
+      0.18  1.492185e-04  1.492185e-04  1.492185e-04  -> A==B?!
+   0.17999  1.492274e-04  1.492274e-04  1.492262e-04  -> bin A (L 0.15-0.18)
+      0.24  1.144796e-04  1.126224e-04  1.144796e-04  -> bin B (L 0.18-0.25)
+   0.18001  1.492107e-04  1.492095e-04  1.492107e-04  -> bin B (L 0.18-0.25)
+  subckt-wrapped L=0.16u (microns passed): 1.705633e-04 -> bin A (L 0.15-0.18)
+  subckt-wrapped L=0.22u (microns passed): 1.238829e-04 -> bin B (L 0.18-0.25)
+--- out-of-range L=0.3u:
+  C:\Users\Roshan\Documents\sky130-ltspice\out\bintest\bin_outside_L54.net(4): Node or model name expected.
+  Note: A model "nch" is defined, but length (3e-07) and/or width (1e-06) don't match.
+  M9 d g 0 0 nch l=0.3u w=1u
+            ^^^^^^^^^^^^^^^^
+
+===== level=14 =====
+distinct log notes:
+  Warning: Drain conductance reset to 1e3 mho.
+  Warning: Nfactor = -0.0953878 is negative.
+  Warning: Nfactor = -0.589618 is negative.
+  Warning: Source conductance reset to 1e3 mho.
+     L(um)       auto Id      ref A Id      ref B Id  -> picked
+      0.15  1.846280e-04  1.846280e-04  1.753374e-04  -> bin A (L 0.15-0.18)
+       0.2  1.352637e-04  1.337764e-04  1.352637e-04  -> bin B (L 0.18-0.25)
+      0.18  1.492185e-04  1.492185e-04  1.492185e-04  -> A==B?!
+   0.17999  1.492274e-04  1.492274e-04  1.492262e-04  -> bin A (L 0.15-0.18)
+      0.24  1.144796e-04  1.126224e-04  1.144796e-04  -> bin B (L 0.18-0.25)
+   0.18001  1.492107e-04  1.492095e-04  1.492107e-04  -> bin B (L 0.18-0.25)
+  subckt-wrapped L=0.16u (microns passed): 1.705633e-04 -> bin A (L 0.15-0.18)
+  subckt-wrapped L=0.22u (microns passed): 1.238829e-04 -> bin B (L 0.18-0.25)
+--- out-of-range L=0.3u:
+  C:\Users\Roshan\Documents\sky130-ltspice\out\bintest\bin_outside_L14.net(4): Node or model name expected.
+  Note: A model "nch" is defined, but length (3e-07) and/or width (1e-06) don't match.
+  M9 d g 0 0 nch l=0.3u w=1u
+            ^^^^^^^^^^^^^^^^
+
+===== ngspice-47 (docker) on the identical baked cards =====
+     auto1: LTspice 1.846280e-04  ngspice 1.846281e-04  rel.err 7.43e-07
+     auto2: LTspice 1.352637e-04  ngspice 1.352638e-04  rel.err 5.98e-07
+     auto3: LTspice 1.492185e-04  ngspice 1.492185e-04  rel.err 3.16e-07
+     auto4: LTspice 1.492274e-04  ngspice 1.492263e-04  rel.err 7.39e-06
+     auto5: LTspice 1.144796e-04  ngspice 1.144797e-04  rel.err 5.19e-07
+     auto6: LTspice 1.492107e-04  ngspice 1.492108e-04  rel.err 4.00e-07
+     refa1: LTspice 1.846280e-04  ngspice 1.846281e-04  rel.err 7.43e-07
+    refa16: LTspice 1.705633e-04  ngspice 1.705634e-04  rel.err 6.48e-07
+     refa2: LTspice 1.337764e-04  ngspice 1.337765e-04  rel.err 7.70e-07
+    refa22: LTspice 1.219946e-04  ngspice 1.219946e-04  rel.err 2.48e-07
+     refa3: LTspice 1.492185e-04  ngspice 1.492185e-04  rel.err 3.16e-07
+     refa4: LTspice 1.492274e-04  ngspice 1.492275e-04  rel.err 6.55e-07
+     refa5: LTspice 1.126224e-04  ngspice 1.126225e-04  rel.err 8.10e-07
+     refa6: LTspice 1.492095e-04  ngspice 1.492096e-04  rel.err 6.47e-07
+     refb1: LTspice 1.753374e-04  ngspice 1.753375e-04  rel.err 8.51e-07
+    refb16: LTspice 1.661513e-04  ngspice 1.661514e-04  rel.err 3.74e-07
+     refb2: LTspice 1.352637e-04  ngspice 1.352638e-04  rel.err 5.98e-07
+    refb22: LTspice 1.238829e-04  ngspice 1.238830e-04  rel.err 8.15e-07
+     refb3: LTspice 1.492185e-04  ngspice 1.492185e-04  rel.err 3.16e-07
+     refb4: LTspice 1.492262e-04  ngspice 1.492263e-04  rel.err 8.05e-07
+     refb5: LTspice 1.144796e-04  ngspice 1.144797e-04  rel.err 5.19e-07
+     refb6: LTspice 1.492107e-04  ngspice 1.492108e-04  rel.err 4.00e-07
+     sub16: LTspice 1.705633e-04  ngspice 1.705634e-04  rel.err 6.48e-07
+     sub22: LTspice 1.238829e-04  ngspice 1.238830e-04  rel.err 8.15e-07
+  worst relative difference: 7.39e-06
+
+level=54 and level=14 give identical currents: True

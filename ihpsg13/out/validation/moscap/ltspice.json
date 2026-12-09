@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "rows": [
+    {
+      "temperature_c": -33,
+      "pre_layout": 0,
+      "cases": 10,
+      "c_error_relative": 0.010175810440749888,
+      "leakage_factor": 1.033705294504504
+    },
+    {
+      "temperature_c": 19,
+      "pre_layout": 1,
+      "cases": 10,
+      "c_error_relative": 0.0008104215522702907,
+      "leakage_factor": 1.007086523683112
+    },
+    {
+      "temperature_c": 113,
+      "pre_layout": 1,
+      "cases": 10,
+      "c_error_relative": 0.0003127586525401016,
+      "leakage_factor": 1.0075249500582524
+    }
+  ]
+}

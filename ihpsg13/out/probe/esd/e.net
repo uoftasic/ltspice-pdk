@@ -1,0 +1,8 @@
+* diode validation
+.lib "C:/Users/Roshan/Documents/ihp-ltspice/out/validation/diodes/lib/ihp_sg13g2.lib" tt
+.options gmin=1e-12 reltol=1e-11 abstol=1e-18 vntol=1e-10
+.temp 27
+VA a 0 0
+X1 0 a 0 diodevdd_4kv m=2
+.dc VA -12 1.0 0.02
+.end

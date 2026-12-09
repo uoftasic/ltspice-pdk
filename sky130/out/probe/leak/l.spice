@@ -1,0 +1,34 @@
+* hd__nand2_1 tt 27 C (ng)
+.lib /tmp/sky130A/libs.tech/ngspice/sky130.lib.spice tt
+.include sky130_fd_sc_hd.cells
+.temp 27
+.options reltol=1e-4 abstol=1e-15 vntol=1e-7
+Vdd vdd 0 1.8
+X1 a b 0 0 vdd vdd y sky130_fd_sc_hd__nand2_1
+Va a 0 0
+Vb b 0 0
+.save i(vdd)
+.control
+alter va dc=0
+alter vb dc=0
+op
+let lk = i(vdd)
+echo LEAK 0 $&lk
+alter va dc=1.8
+alter vb dc=0
+op
+let lk = i(vdd)
+echo LEAK 1 $&lk
+alter va dc=1.8
+alter vb dc=1.8
+op
+let lk = i(vdd)
+echo LEAK 2 $&lk
+alter va dc=0
+alter vb dc=1.8
+op
+let lk = i(vdd)
+echo LEAK 3 $&lk
+quit
+.endc
+.end

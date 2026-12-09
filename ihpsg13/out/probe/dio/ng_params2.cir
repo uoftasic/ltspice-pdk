@@ -1,0 +1,12 @@
+* params probe
+.lib /foss/pdks/ihp-sg13g2/libs.tech/ngspice/models/cornerDIO.lib dio_tt
+V1 a 0 -0.6
+V2 b 0 -0.6
+V3 c 0 -0.6
+V4 d 0 -0.6
+X1 0 a 0 isolbox l=3u w=3u
+X2 0 b 0 isolbox l=30u w=30u
+X3 0 c dpwdnw l=30u w=30u
+X4 0 d dpwdnw l=30u w=30u aw=100p
+.op
+.end

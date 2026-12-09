@@ -1,0 +1,33 @@
+{
+  "device": "sg13_lv_nmos",
+  "pdk_commit": "e73adb4045731ddec21634146d536380057f6a26",
+  "opt_evaluations": 39,
+  "training_geometries": 21,
+  "held_out_geometries": 42,
+  "held_out_geometries_over_3_pct": 42,
+  "held_out_current_relative_p95": 0.36700880682961606,
+  "held_out_current_relative_max": 1.5785147382983986,
+  "model_card": [
+    ".model fit nmos level=54 version=4.6.1",
+    "+ toxe=2.25n",
+    "+ vth0=0.283785604965",
+    "+ nfactor=2.11293657445",
+    "+ voff=-0.159118136952",
+    "+ dvt0=2.3279664652",
+    "+ dvt1=1.20718519934",
+    "+ k3=12",
+    "+ w0=9.00478607124e-07",
+    "+ eta0=0.252326689235",
+    "+ dsub=1.14324900683",
+    "+ u0=0.0794162004499",
+    "+ ua=2.87514692913e-09",
+    "+ ub=1.0000000067e-21",
+    "+ vsat=84716.0133042",
+    "+ lint=3.49999999777e-08",
+    "+ wint=-3.04734817104e-09",
+    "+ rdsw=600",
+    "+ pclm=0.030000000001",
+    "+ pdiblc1=0.00100000000156",
+    "+ pdiblc2=0.026336216527"
+  ]
+}

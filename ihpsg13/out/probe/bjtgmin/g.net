@@ -1,0 +1,9 @@
+* gmin bjt
+.options gmin=1e-15 reltol=1e-9 abstol=1e-20
+VB b 0 0.5
+VC c 0 0
+VE e 0 0
+Q1 c b e q
+.model q pnp is=1e-30
+.op
+.end

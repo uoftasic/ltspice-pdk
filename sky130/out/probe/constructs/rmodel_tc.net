@@ -1,0 +1,8 @@
+* rmodel_tc
+.temp 80
+R1 n 0 rm l=10u w=1u
+.model rm r rsh=100 tc1=0.01 tnom=30
+I1 0 n 1
+.meas op v find V(n)
+.op
+.end

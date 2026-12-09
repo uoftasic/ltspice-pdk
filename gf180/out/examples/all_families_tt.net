@@ -1,0 +1,15 @@
+* GF180D examples from each enabled family
+.lib "../gf180_ltspice.lib" tt
+Vd d 0 0.5
+Vg g 0 1.2
+Vb b 0 0.65
+Xcore d g 0 0 nfet_03v3 l=0.28u w=1u nf=1
+Xd d 0 diode_nd2ps_03v3 area=4p pj=8u
+Xr d 0 0 ppolyf_u_1k r_length=10u r_width=1u
+Xmim 0 d cap_mim_2f0_m4m5_noshield c_length=10u c_width=10u
+Xdss d g 0 0 nfet_03v3_dss l=0.28u w=1u
+Xq g b 0 0 npn_05p00x05p00
+Xmc 0 g cap_nmos_03v3 c_length=10u c_width=10u
+Xhv d g 0 0 nfet_10v0_asym l=0.6u w=25u
+.op
+.end

@@ -1,0 +1,92 @@
+LTspice 24.1.9 for Windows
+Circuit: C:\Users\Roshan\Documents\sky130-ltspice\out\bintest\bin_auto_L54.net
+Start Time: Mon Dec  7 13:06:15 2026
+solver = Alternate
+Maximum thread count: 22
+tnom = 27
+temp = 27
+method = modified trap
+trtol = 1000
+CompressTranOnly = false
+Compress1stOrder = false
+Compress2ndOrder = false
+Warning: Source conductance reset to 1e3 mho.
+Warning: Drain conductance reset to 1e3 mho.
+Warning: Source conductance reset to 1e3 mho.
+Warning: Drain conductance reset to 1e3 mho.
+Warning: Source conductance reset to 1e3 mho.
+Warning: Drain conductance reset to 1e3 mho.
+Warning: Source conductance reset to 1e3 mho.
+Warning: Drain conductance reset to 1e3 mho.
+Warning: Source conductance reset to 1e3 mho.
+Warning: Drain conductance reset to 1e3 mho.
+Warning: Source conductance reset to 1e3 mho.
+Warning: Drain conductance reset to 1e3 mho.
+Warning: Source conductance reset to 1e3 mho.
+Warning: Drain conductance reset to 1e3 mho.
+Warning: Source conductance reset to 1e3 mho.
+Warning: Drain conductance reset to 1e3 mho.
+Warning: Source conductance reset to 1e3 mho.
+Warning: Drain conductance reset to 1e3 mho.
+Warning: Source conductance reset to 1e3 mho.
+Warning: Drain conductance reset to 1e3 mho.
+Warning: Source conductance reset to 1e3 mho.
+Warning: Drain conductance reset to 1e3 mho.
+Warning: Source conductance reset to 1e3 mho.
+Warning: Drain conductance reset to 1e3 mho.
+Warning: Source conductance reset to 1e3 mho.
+Warning: Drain conductance reset to 1e3 mho.
+Warning: Nfactor = -0.589618 is negative.
+Warning: Source conductance reset to 1e3 mho.
+Warning: Drain conductance reset to 1e3 mho.
+Warning: Source conductance reset to 1e3 mho.
+Warning: Drain conductance reset to 1e3 mho.
+Warning: Source conductance reset to 1e3 mho.
+Warning: Drain conductance reset to 1e3 mho.
+Warning: Nfactor = -0.0953878 is negative.
+Warning: Source conductance reset to 1e3 mho.
+Warning: Drain conductance reset to 1e3 mho.
+Warning: Source conductance reset to 1e3 mho.
+Warning: Drain conductance reset to 1e3 mho.
+Warning: Source conductance reset to 1e3 mho.
+Warning: Drain conductance reset to 1e3 mho.
+Warning: Source conductance reset to 1e3 mho.
+Warning: Drain conductance reset to 1e3 mho.
+Warning: Source conductance reset to 1e3 mho.
+Warning: Drain conductance reset to 1e3 mho.
+Warning: Source conductance reset to 1e3 mho.
+Warning: Drain conductance reset to 1e3 mho.
+Warning: Source conductance reset to 1e3 mho.
+Warning: Drain conductance reset to 1e3 mho.
+Warning: Source conductance reset to 1e3 mho.
+Warning: Drain conductance reset to 1e3 mho.
+Direct Newton iteration for .op point succeeded.
+Total elapsed time: 0.490 seconds.
+
+Files loaded:
+C:\Users\Roshan\Documents\sky130-ltspice\out\bintest\bin_auto_L54.net
+
+i_auto1: I(Vauto1)=0.000184627962881 at 1.2
+i_refa1: I(VrefA1)=0.000184627962881 at 1.2
+i_refb1: I(VrefB1)=0.000175337350811 at 1.2
+i_auto2: I(Vauto2)=0.00013526371913 at 1.2
+i_refa2: I(VrefA2)=0.000133776396979 at 1.2
+i_refb2: I(VrefB2)=0.00013526371913 at 1.2
+i_auto3: I(Vauto3)=0.000149218452862 at 1.2
+i_refa3: I(VrefA3)=0.000149218452862 at 1.2
+i_refb3: I(VrefB3)=0.000149218452862 at 1.2
+i_auto4: I(Vauto4)=0.000149227402289 at 1.2
+i_refa4: I(VrefA4)=0.000149227402289 at 1.2
+i_refb4: I(VrefB4)=0.000149226179929 at 1.2
+i_auto5: I(Vauto5)=0.000114479640615 at 1.2
+i_refa5: I(VrefA5)=0.000112622408778 at 1.2
+i_refb5: I(VrefB5)=0.000114479640615 at 1.2
+i_auto6: I(Vauto6)=0.000149210740346 at 1.2
+i_refa6: I(VrefA6)=0.000149209503434 at 1.2
+i_refb6: I(VrefB6)=0.000149210740346 at 1.2
+i_sub16: I(Vsub16)=0.00017056328943 at 1.2
+i_sub22: I(Vsub22)=0.000123882899061 at 1.2
+i_refa16: I(VrefA16)=0.00017056328943 at 1.2
+i_refb16: I(VrefB16)=0.000166151337908 at 1.2
+i_refa22: I(VrefA22)=0.000121994569781 at 1.2
+i_refb22: I(VrefB22)=0.000123882899061 at 1.2

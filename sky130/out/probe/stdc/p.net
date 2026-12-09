@@ -1,0 +1,16 @@
+* probe node names and $G_ globals
+.subckt cellx A Y VDD VSS
+R1 A a_1_2# 1k
+R2 a_1_2# x/B 1k
+R3 x/B Y 1k
+R4 Y VSS 3k
+.ends
+.subckt wrap A Y
+X1 A Y $G_VPWR $G_VGND cellx
+R9 $G_VPWR Y 1meg
+.ends
+V1 in 0 1
+Vp $G_VPWR 0 2
+X1 in out wrap
+.op
+.end

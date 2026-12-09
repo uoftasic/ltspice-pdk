@@ -1,0 +1,8 @@
+* hbt validation
+.lib "C:/Users/Roshan/Documents/ihp-ltspice/out/ihp_sg13g2.lib" tt
+.temp 125
+.options reltol=1e-7 abstol=1e-16 vntol=1e-10 gmin=1e-15
+VC c 0 -0.5
+X1 c 0 0 pnpMPA
+.op
+.end

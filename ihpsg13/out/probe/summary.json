@@ -1,0 +1,603 @@
+{
+ "ltspice": "C:\\Program Files\\ADI\\LTspice\\LTspice.exe",
+ "m_levels": {
+  "1": {
+   "completed": true,
+   "diag": [],
+   "id": 0.000500000023749,
+   "meas": {
+    "id": -0.000500000023749
+   }
+  },
+  "102": {
+   "completed": false,
+   "diag": [
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\m_level102.net(5): Invalid level parameter.",
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\m_level102.net(4): Node or model name expected."
+   ],
+   "id": NaN,
+   "meas": {}
+  },
+  "103": {
+   "completed": false,
+   "diag": [
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\m_level103.net(5): Invalid level parameter.",
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\m_level103.net(4): Node or model name expected."
+   ],
+   "id": NaN,
+   "meas": {}
+  },
+  "1031": {
+   "completed": false,
+   "diag": [
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\m_level1031.net(5): Invalid level parameter.",
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\m_level1031.net(4): Node or model name expected."
+   ],
+   "id": NaN,
+   "meas": {}
+  },
+  "12": {
+   "completed": true,
+   "diag": [
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\m_level12.net(5): Ignoring unknown model parameter. This may or may not be a problem."
+   ],
+   "id": 0.000293564691674,
+   "meas": {
+    "id": -0.000293564691674
+   }
+  },
+  "14": {
+   "completed": true,
+   "diag": [
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\m_level14.net(5): Ignoring unknown model parameter. This may or may not be a problem.",
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\m_level14.net(5): Ignoring unknown model parameter. This may or may not be a problem.",
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\m_level14.net(5): Ignoring unknown model parameter. This may or may not be a problem."
+   ],
+   "id": 0.00277607771568,
+   "meas": {
+    "id": -0.00277607771568
+   }
+  },
+  "2": {
+   "completed": true,
+   "diag": [],
+   "id": 0.000500000023749,
+   "meas": {
+    "id": -0.000500000023749
+   }
+  },
+  "3": {
+   "completed": true,
+   "diag": [],
+   "id": 0.000500000023749,
+   "meas": {
+    "id": -0.000500000023749
+   }
+  },
+  "4": {
+   "completed": true,
+   "diag": [
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\m_level4.net(5): Ignoring unknown model parameter. This may or may not be a problem.",
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\m_level4.net(5): Ignoring unknown model parameter. This may or may not be a problem."
+   ],
+   "id": 3.05799352854e-12,
+   "meas": {
+    "id": -3.05799352854e-12
+   }
+  },
+  "44": {
+   "completed": true,
+   "diag": [
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\m_level44.net(5): Ignoring unknown model parameter. This may or may not be a problem."
+   ],
+   "id": 0.000293564691674,
+   "meas": {
+    "id": -0.000293564691674
+   }
+  },
+  "49": {
+   "completed": true,
+   "diag": [
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\m_level49.net(5): Ignoring unknown model parameter. This may or may not be a problem.",
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\m_level49.net(5): Ignoring unknown model parameter. This may or may not be a problem.",
+    "Warning: Pd = 0 is less than W.",
+    "Warning: Ps = 0 is less than W."
+   ],
+   "id": 0.000843577494379,
+   "meas": {
+    "id": -0.000843577494379
+   }
+  },
+  "5": {
+   "completed": true,
+   "diag": [
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\m_level5.net(5): Ignoring unknown model parameter. This may or may not be a problem.",
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\m_level5.net(5): Ignoring unknown model parameter. This may or may not be a problem."
+   ],
+   "id": 1237.125,
+   "meas": {
+    "id": -1237.125
+   }
+  },
+  "54": {
+   "completed": true,
+   "diag": [
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\m_level54.net(5): Ignoring unknown model parameter. This may or may not be a problem.",
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\m_level54.net(5): Ignoring unknown model parameter. This may or may not be a problem.",
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\m_level54.net(5): Ignoring unknown model parameter. This may or may not be a problem."
+   ],
+   "id": 0.00277607771568,
+   "meas": {
+    "id": -0.00277607771568
+   }
+  },
+  "55": {
+   "completed": true,
+   "diag": [
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\m_level55.net(5): Ignoring unknown model parameter. This may or may not be a problem."
+   ],
+   "id": 0.000293564691674,
+   "meas": {
+    "id": -0.000293564691674
+   }
+  },
+  "6": {
+   "completed": true,
+   "diag": [
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\m_level6.net(5): Ignoring unknown model parameter. This may or may not be a problem."
+   ],
+   "id": 0.00194239336997,
+   "meas": {
+    "id": -0.00194239336997
+   }
+  },
+  "60": {
+   "completed": false,
+   "diag": [
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\m_level60.net(5): Invalid level parameter.",
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\m_level60.net(4): Node or model name expected."
+   ],
+   "id": NaN,
+   "meas": {}
+  },
+  "61": {
+   "completed": false,
+   "diag": [
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\m_level61.net(5): Invalid level parameter.",
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\m_level61.net(4): Node or model name expected."
+   ],
+   "id": NaN,
+   "meas": {}
+  },
+  "64": {
+   "completed": false,
+   "diag": [
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\m_level64.net(5): Invalid level parameter.",
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\m_level64.net(4): Node or model name expected."
+   ],
+   "id": NaN,
+   "meas": {}
+  },
+  "68": {
+   "completed": false,
+   "diag": [
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\m_level68.net(5): Invalid level parameter.",
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\m_level68.net(4): Node or model name expected."
+   ],
+   "id": NaN,
+   "meas": {}
+  },
+  "69": {
+   "completed": false,
+   "diag": [
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\m_level69.net(5): Invalid level parameter.",
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\m_level69.net(4): Node or model name expected."
+   ],
+   "id": NaN,
+   "meas": {}
+  },
+  "7": {
+   "completed": true,
+   "diag": [
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\m_level7.net(5): Ignoring unknown model parameter. This may or may not be a problem.",
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\m_level7.net(5): Ignoring unknown model parameter. This may or may not be a problem.",
+    "Warning: Pd = 0 is less than W.",
+    "Warning: Ps = 0 is less than W."
+   ],
+   "id": 0.000843577494379,
+   "meas": {
+    "id": -0.000843577494379
+   }
+  },
+  "70": {
+   "completed": false,
+   "diag": [
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\m_level70.net(5): Invalid level parameter.",
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\m_level70.net(4): Node or model name expected."
+   ],
+   "id": NaN,
+   "meas": {}
+  },
+  "73": {
+   "completed": true,
+   "diag": [
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\m_level73.net(5): Ignoring unknown model parameter. This may or may not be a problem.",
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\m_level73.net(5): Ignoring unknown model parameter. This may or may not be a problem."
+   ],
+   "id": NaN,
+   "meas": {}
+  },
+  "77": {
+   "completed": false,
+   "diag": [
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\m_level77.net(5): Invalid level parameter.",
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\m_level77.net(4): Node or model name expected."
+   ],
+   "id": NaN,
+   "meas": {}
+  },
+  "8": {
+   "completed": true,
+   "diag": [
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\m_level8.net(5): Ignoring unknown model parameter. This may or may not be a problem.",
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\m_level8.net(5): Ignoring unknown model parameter. This may or may not be a problem.",
+    "Warning: Pd = 0 is less than W.",
+    "Warning: Ps = 0 is less than W."
+   ],
+   "id": 0.000843577494379,
+   "meas": {
+    "id": -0.000843577494379
+   }
+  },
+  "9": {
+   "completed": true,
+   "diag": [
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\m_level9.net(5): Ignoring unknown model parameter. This may or may not be a problem.",
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\m_level9.net(5): Ignoring unknown model parameter. This may or may not be a problem.",
+    "M1: Warning: Pd = 0 is less than W.",
+    "M1: Warning: Ps = 0 is less than W."
+   ],
+   "id": 0.000881951185875,
+   "meas": {
+    "id": -0.000881951185875
+   }
+  },
+  "hisimhv_l73": {
+   "completed": true,
+   "diag": [],
+   "meas": {}
+  },
+  "nmos_psp_name": {
+   "completed": false,
+   "diag": [
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\m_nmos_psp_name.net(5): Invalid level parameter.",
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\m_nmos_psp_name.net(4): Node or model name expected."
+   ],
+   "meas": {}
+  },
+  "psp103va": {
+   "completed": false,
+   "diag": [
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\m_psp103va.net(5): Expected model definition here."
+   ],
+   "meas": {}
+  }
+ },
+ "q_levels": {
+  "1": {
+   "beta": 100.0,
+   "completed": true,
+   "diag": [
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\q_level1.net(5): Ignoring unknown model parameter. This may or may not be a problem.",
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\q_level1.net(5): Ignoring unknown model parameter. This may or may not be a problem."
+   ],
+   "ic": 0.000391864276025,
+   "meas": {
+    "ib": -3.91864341509e-06,
+    "ic": -0.000391864276025
+   }
+  },
+  "10": {
+   "beta": NaN,
+   "completed": false,
+   "diag": [
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\q_level10.net(5): Invalid level parameter."
+   ],
+   "ic": NaN,
+   "meas": {}
+  },
+  "11": {
+   "beta": NaN,
+   "completed": false,
+   "diag": [
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\q_level11.net(5): Invalid level parameter."
+   ],
+   "ic": NaN,
+   "meas": {}
+  },
+  "12": {
+   "beta": NaN,
+   "completed": false,
+   "diag": [
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\q_level12.net(5): Invalid level parameter."
+   ],
+   "ic": NaN,
+   "meas": {}
+  },
+  "2": {
+   "beta": 153.526,
+   "completed": true,
+   "diag": [
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\q_level2.net(5): Ignoring unknown model parameter. This may or may not be a problem.",
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\q_level2.net(5): Ignoring unknown model parameter. This may or may not be a problem."
+   ],
+   "ic": 0.00026609087945,
+   "meas": {
+    "ib": -1.73319256191e-06,
+    "ic": -0.00026609087945
+   }
+  },
+  "23": {
+   "beta": NaN,
+   "completed": false,
+   "diag": [
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\q_level23.net(5): Invalid level parameter."
+   ],
+   "ic": NaN,
+   "meas": {}
+  },
+  "3": {
+   "beta": NaN,
+   "completed": false,
+   "diag": [
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\q_level3.net(5): Invalid level parameter."
+   ],
+   "ic": NaN,
+   "meas": {}
+  },
+  "4": {
+   "beta": 999.997,
+   "completed": true,
+   "diag": [],
+   "ic": 0.000391262816265,
+   "meas": {
+    "ib": -3.91263824895e-07,
+    "ic": -0.000391262816265
+   }
+  },
+  "5": {
+   "beta": NaN,
+   "completed": false,
+   "diag": [
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\q_level5.net(5): Invalid level parameter."
+   ],
+   "ic": NaN,
+   "meas": {}
+  },
+  "500": {
+   "beta": NaN,
+   "completed": false,
+   "diag": [
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\q_level500.net(5): Invalid level parameter."
+   ],
+   "ic": NaN,
+   "meas": {}
+  },
+  "502": {
+   "beta": NaN,
+   "completed": false,
+   "diag": [
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\q_level502.net(5): Invalid level parameter."
+   ],
+   "ic": NaN,
+   "meas": {}
+  },
+  "503": {
+   "beta": NaN,
+   "completed": false,
+   "diag": [
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\q_level503.net(5): Invalid level parameter."
+   ],
+   "ic": NaN,
+   "meas": {}
+  },
+  "504": {
+   "beta": 153.526,
+   "completed": true,
+   "diag": [
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\q_level504.net(5): Ignoring unknown model parameter. This may or may not be a problem.",
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\q_level504.net(5): Ignoring unknown model parameter. This may or may not be a problem."
+   ],
+   "ic": 0.00026609087945,
+   "meas": {
+    "ib": -1.73319256191e-06,
+    "ic": -0.00026609087945
+   }
+  },
+  "505": {
+   "beta": NaN,
+   "completed": false,
+   "diag": [
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\q_level505.net(5): Invalid level parameter."
+   ],
+   "ic": NaN,
+   "meas": {}
+  },
+  "6": {
+   "beta": 153.526,
+   "completed": true,
+   "diag": [
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\q_level6.net(5): Ignoring unknown model parameter. This may or may not be a problem.",
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\q_level6.net(5): Ignoring unknown model parameter. This may or may not be a problem."
+   ],
+   "ic": 0.00026609087945,
+   "meas": {
+    "ib": -1.73319256191e-06,
+    "ic": -0.00026609087945
+   }
+  },
+  "600": {
+   "beta": NaN,
+   "completed": false,
+   "diag": [
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\q_level600.net(5): Invalid level parameter."
+   ],
+   "ic": NaN,
+   "meas": {}
+  },
+  "7": {
+   "beta": NaN,
+   "completed": false,
+   "diag": [
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\q_level7.net(5): Invalid level parameter."
+   ],
+   "ic": NaN,
+   "meas": {}
+  },
+  "701": {
+   "beta": NaN,
+   "completed": false,
+   "diag": [
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\q_level701.net(5): Invalid level parameter."
+   ],
+   "ic": NaN,
+   "meas": {}
+  },
+  "77": {
+   "beta": NaN,
+   "completed": false,
+   "diag": [
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\q_level77.net(5): Invalid level parameter."
+   ],
+   "ic": NaN,
+   "meas": {}
+  },
+  "8": {
+   "beta": NaN,
+   "completed": false,
+   "diag": [
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\q_level8.net(5): Invalid level parameter."
+   ],
+   "ic": NaN,
+   "meas": {}
+  },
+  "9": {
+   "beta": 999.997,
+   "completed": true,
+   "diag": [],
+   "ic": 0.000391262816265,
+   "meas": {
+    "ib": -3.91263824895e-07,
+    "ic": -0.000391262816265
+   }
+  }
+ },
+ "vbic": {
+  "five_node": {
+   "completed": false,
+   "diag": [],
+   "meas": {}
+  },
+  "inst_dtemp0": {
+   "completed": true,
+   "diag": [],
+   "meas": {
+    "ic": -9.08718066057e-05
+   }
+  },
+  "inst_dtemp50": {
+   "completed": false,
+   "diag": [
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\vbic_dtemp50.net(4): Unknown parameter"
+   ],
+   "meas": {}
+  },
+  "param_probe": {
+   "completed": true,
+   "diag": [
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\vbic_param_probe.net(5): Ignoring unknown model parameter. This may or may not be a problem.",
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\vbic_param_probe.net(6): Ignoring unknown model parameter. This may or may not be a problem.",
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\vbic_param_probe.net(7): Ignoring unknown model parameter. This may or may not be a problem.",
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\vbic_param_probe.net(80): Ignoring unknown model parameter. This may or may not be a problem.",
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\vbic_param_probe.net(81): Ignoring unknown model parameter. This may or may not be a problem.",
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\vbic_param_probe.net(93): Ignoring unknown model parameter. This may or may not be a problem."
+   ],
+   "meas": {
+    "ic": -0.00205455021933
+   },
+   "n_params": 89,
+   "unknown_params": [
+    "tnom",
+    "vbc_max",
+    "vbe_max",
+    "xrb",
+    "xre"
+   ]
+  },
+  "selfheat_rth0": {
+   "completed": true,
+   "diag": [],
+   "meas": {
+    "ic": -0.00894812587649
+   }
+  },
+  "selfheat_rth1e4": {
+   "completed": true,
+   "diag": [],
+   "meas": {
+    "ic": -0.00894812587649
+   }
+  }
+ },
+ "verilog_a": {
+  "hdl": {
+   "completed": false,
+   "diag": [
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\va_hdl.net(2): Expected device instantiation or directive here."
+   ],
+   "meas": {}
+  },
+  "model_type_r3": {
+   "completed": false,
+   "diag": [
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\va_model_type_r3.net(4): Syntax error (unexpected input)."
+   ],
+   "meas": {}
+  },
+  "n_element_r3": {
+   "completed": false,
+   "diag": [
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\va_n_element_r3.net(3): Expected device instantiation or directive here.",
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\va_n_element_r3.net(4): Syntax error (unexpected input)."
+   ],
+   "meas": {}
+  },
+  "osdi_control": {
+   "completed": false,
+   "diag": [
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\va_osdi_control.net(2): Expected device instantiation or directive here.",
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\va_osdi_control.net(3): Expected nodes here.",
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\va_osdi_control.net(4): Expected device instantiation or directive here.",
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\va_osdi_control.net(6): Expected device instantiation or directive here.",
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\va_osdi_control.net(7): Expected model definition here."
+   ],
+   "meas": {}
+  },
+  "verilog_include": {
+   "completed": false,
+   "diag": [
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\probe_res.va(1): Expected device instantiation or directive here.",
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\probe_res.va(2): Expected node name here.",
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\probe_res.va(2): Expected device instantiation or directive here.",
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\probe_res.va(3): Expected node name here.",
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\probe_res.va(3): Expected device instantiation or directive here.",
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\probe_res.va(4): Expected 2 node names here.",
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\probe_res.va(5): Expected nodes here.",
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\probe_res.va(6): Expected node name here.",
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\probe_res.va(6): Expected device instantiation or directive here.",
+    "C:\\Users\\Roshan\\Documents\\ihp-ltspice\\out\\probe\\probe_res.va(7): Expected 2 node names here."
+   ],
+   "meas": {}
+  }
+ }
+}

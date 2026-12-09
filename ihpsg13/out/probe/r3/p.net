@@ -1,0 +1,15 @@
+* probes
+.param a0=-2 b0=3
+.param a={(a0>0)*a0} b={(b0>0)*b0}
+V1 x 0 {a}
+R1 x 0 1
+V2 y 0 {b}
+R2 y 0 1
+V3 n1 0 1
+B1 n1 n2 V={I(B1)*10}
+R3 n2 0 10
+V4 n3 0 1
+B2 n3 n4 V={I(B2)*0}
+R4 n4 0 10
+.op
+.end

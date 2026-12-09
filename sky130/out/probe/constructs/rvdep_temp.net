@@ -1,0 +1,7 @@
+* rvdep_temp
+.temp 80
+V1 a 0 2
+R1 a 0 R={100*(1+0.1*abs(v(a,0)))*(1+0.01*(temp-30))}
+.meas op i find I(V1)
+.op
+.end

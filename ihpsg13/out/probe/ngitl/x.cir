@@ -1,0 +1,16 @@
+* hbt validation
+.lib /foss/pdks/ihp-sg13g2/libs.tech/ngspice/models/cornerHBT.lib hbt_typ
+.temp 27
+.options reltol=1e-7 abstol=1e-15 vntol=1e-10 gmin=1e-15
+VB b 0 0
+VCB0 c0x b 0
+VC0 c0x c0 0
+VI0 b b0 0
+X0 c0 b0 0 0 npn13G2v Nx=1 le=2.5u selft=0
+VCB5 c5x b 0.5
+VC5 c5x c5 0
+VI5 b b5 0
+X5 c5 b5 0 0 npn13G2v Nx=1 le=2.5u selft=0
+.dc VB 0.3 1.05 0.005
+.options itl1=1000 itl2=1000
+.end

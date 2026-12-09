@@ -1,0 +1,54 @@
+Version 4
+SymbolType CELL
+LINE Normal -64 -64 -42 -64
+LINE Normal -64 -32 -42 -32
+LINE Normal -64 32 -16 32
+LINE Normal -64 0 8 0
+LINE Normal -46 -72 -40 -72
+LINE Normal -46 -24 -40 -24
+LINE Normal 8 -24 22 -24
+LINE Normal 8 -24 8 24
+LINE Normal 8 24 22 24
+LINE Normal -64 64 0 64
+LINE Normal -4 -48 0 -48
+LINE Normal 0 -48 0 -16
+LINE Normal 0 -16 8 -16
+LINE Normal -16 8 -16 32
+LINE Normal -16 8 8 8
+LINE Normal 0 16 8 16
+LINE Normal 0 16 0 64
+LINE Normal 54 0 64 0
+CIRCLE Normal 46 -4 54 4
+ARC Normal -129 -93 -39 -3 -46 -24 -46 -72
+ARC Normal -2 -24 46 24 22 24 22 -24
+ARC Normal -88 -72 1 17 -4 -48 -40 -72
+ARC Normal -88 -113 1 -24 -40 -24 -4 -48
+TEXT -60 -70 Left 1 A1
+TEXT -60 -38 Left 1 A2
+TEXT -60 -6 Left 1 B1
+TEXT -60 26 Left 1 C1
+TEXT -60 58 Left 1 D1
+TEXT 60 -6 Right 1 Y
+WINDOW 0 13 -31 Left 1
+WINDOW 3 -17 -71 Left 1
+SYMATTR Value sky130_fd_sc_hd__o2111ai_1_g
+SYMATTR Prefix X
+SYMATTR Description sky130_fd_sc_hd o2111ai (global supplies), drive strengths: 1 2 4 (edit the Value). Needs .lib "sky130_ltspice.lib" <corner> and .include "stdcells/sky130_fd_sc_hd_global.lib"; VGND=VNB=0, VPWR=VPB=$G_VPWR
+PIN -64 -64 NONE 0
+PINATTR PinName A1
+PINATTR SpiceOrder 1
+PIN -64 -32 NONE 0
+PINATTR PinName A2
+PINATTR SpiceOrder 2
+PIN -64 0 NONE 0
+PINATTR PinName B1
+PINATTR SpiceOrder 3
+PIN -64 32 NONE 0
+PINATTR PinName C1
+PINATTR SpiceOrder 4
+PIN -64 64 NONE 0
+PINATTR PinName D1
+PINATTR SpiceOrder 5
+PIN 64 0 NONE 0
+PINATTR PinName Y
+PINATTR SpiceOrder 6

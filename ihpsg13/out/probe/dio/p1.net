@@ -1,0 +1,20 @@
+* param temp probe
+.subckt tp out area=2
+.param k={area*(temp+273.15)}
+.param x0={1}
+.param x1={if(x0>0.5, x0*k, 0)}
+.param x2={x1+log(x1)}
+R1 out 0 1
+I1 0 out {x2}
+.ends
+X1 a tp area=3
+.subckt qc a b c0=1p
+C1 a b Q={c0*x + 1p*x*x}
+.ends
+X2 n 0 qc c0=2p
+V2 n 0 sin(0 1 1meg) ac 1
+.step temp list 0 50
+.ac list 1meg
+.meas ac ic find i(V2) at 1meg
+.meas ac va find v(a) at 1meg
+.end

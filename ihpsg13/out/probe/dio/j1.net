@@ -1,0 +1,10 @@
+* single junction
+.lib "C:/Users/Roshan/Documents/ihp-ltspice/out/ihp_sg13g2.lib" tt
+VA a 0 0
+X1 a 0 sg13dj_dio_dcorner area=4
+VB b 0 0
+.param pp=0
+X2 b 0 sg13dj_dio_darea area=0.6084
+.dc VA -1 1 0.5
+.save I(VA) I(x1:Bd) V(x1:zd) I(x1:Vnd) V(x1:hd)
+.end

@@ -1,0 +1,7 @@
+* cqv
+V1 a 0 SIN(1 0.1 1Meg)
+C1 a 0 Q={1p*(v(a)-v(0))}
+.tran 0 2u 0 1n
+.meas tran ipk max I(V1)
+.op
+.end

@@ -1,0 +1,6 @@
+* dstar
+R1 n 0 {2**3}
+I1 0 n 1
+.meas op v find V(n)
+.op
+.end

@@ -1,0 +1,7 @@
+* .lib section test
+.lib libsec.lib ff
+R1 a 0 {cval}
+I1 0 a 1
+.meas op va find V(a)
+.op
+.end

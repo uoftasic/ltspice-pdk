@@ -1,0 +1,9 @@
+* leak
+.temp 175
+.options gmin=1e-20 reltol=1e-9 abstol=1e-22
+VC c 0 0.5
+Q1 c 0 0 q
+.model q npn is=1e-16 br=1 eg=1.17 xti=2.54
+.temp 175
+.op
+.end

@@ -1,0 +1,61 @@
+Version 4
+SymbolType CELL
+LINE Normal -48 -40 64 -40
+LINE Normal -48 40 64 40
+LINE Normal -48 -40 -48 40
+LINE Normal 64 -40 64 40
+LINE Normal -64 -32 -48 -32
+LINE Normal -64 -16 -48 -16
+LINE Normal -64 0 -48 0
+LINE Normal -64 16 -48 16
+LINE Normal -64 32 -48 32
+LINE Normal 64 -32 80 -32
+LINE Normal -16 -64 -16 -40
+LINE Normal 16 -64 16 -40
+LINE Normal -16 64 -16 40
+LINE Normal 16 64 16 40
+TEXT -44 -30 Left 1 CLK
+TEXT -44 -14 Left 1 D
+TEXT -44 2 Left 1 SI
+TEXT -44 18 Left 1 SE
+TEXT -44 34 Left 1 SETN
+TEXT 60 -30 Right 1 Q
+TEXT -16 -72 Center 0 VDD
+TEXT 16 -72 Center 0 VNW
+TEXT -16 72 Center 0 VSS
+TEXT 16 72 Center 0 VPW
+WINDOW 0 68 -45 Left 1
+WINDOW 3 0 88 Center 1
+PIN -64 -16 NONE 0
+PINATTR PinName D
+PINATTR SpiceOrder 1
+PIN -64 16 NONE 0
+PINATTR PinName SE
+PINATTR SpiceOrder 2
+PIN -64 32 NONE 0
+PINATTR PinName SETN
+PINATTR SpiceOrder 3
+PIN -64 0 NONE 0
+PINATTR PinName SI
+PINATTR SpiceOrder 4
+PIN -64 -32 NONE 0
+PINATTR PinName CLK
+PINATTR SpiceOrder 5
+PIN 80 -32 NONE 0
+PINATTR PinName Q
+PINATTR SpiceOrder 6
+PIN -16 -64 NONE 0
+PINATTR PinName VDD
+PINATTR SpiceOrder 7
+PIN 16 -64 NONE 0
+PINATTR PinName VNW
+PINATTR SpiceOrder 8
+PIN 16 64 NONE 0
+PINATTR PinName VPW
+PINATTR SpiceOrder 9
+PIN -16 64 NONE 0
+PINATTR PinName VSS
+PINATTR SpiceOrder 10
+SYMATTR Value gf180mcu_fd_sc_mcu9t5v0__sdffsnq_1
+SYMATTR Prefix X
+SYMATTR Description GF180D 5 V sdffsnq. Include stdcells/gf180mcu_fd_sc_mcu9t5v0.lib

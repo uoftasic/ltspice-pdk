@@ -1,0 +1,17 @@
+* exact-edge check ngspice
+.lib /tmp/sky130A/libs.tech/ngspice/sky130.lib.spice tt
+VD d 0 1.8
+VG g 0 1.2
+VDP dp 0 -1.8
+VGP gp 0 -1.2
+V1 dp d1 0
+X1 d1 gp 0 0 sky130_fd_pr__pfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.690476 nrs=0.690476
+V2 d d2 0
+X2 d2 g 0 0 sky130_fd_pr__nfet_01v8 L=0.15 W=0.54 nf=1 ad=0.1566 as=0.1566 pd=1.66 ps=1.66 nrd=0.537037 nrs=0.537037
+V3 d d3 0
+X3 d3 g 0 0 sky130_fd_pr__nfet_01v8 L=99.99 W=99.99 nf=1 ad=28.9971 as=28.9971 pd=200.56 ps=200.56 nrd=0.0029003 nrs=0.0029003
+.control
+op
+print i(v1) i(v2) i(v3)
+.endc
+.end

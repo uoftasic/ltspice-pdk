@@ -1,0 +1,7 @@
+* gp
+.model qp pnp(level=1 tnom=27 is=3.32e-19 nf=1.015 ise=2e-22 ne=1 bf=1.1 ikf=0.0006 vaf=100 nr=1 isc=2.666e-22 nc=1 br=0.00015 ikr=5.332e-06 var=150 rb=700 irb=2e-15 rbm=315.0 re=10.0 rc=75.01875468867216 cje=1.72e-15 vje=0.46 mje=0.126 cjc=6.46505e-15 vjc=0.58 mjc=0.3 xtb=2.44 xti=2.54 eg=1.17)
+VB b 0 -0.9
+VC c 0 0
+Q1 c b 0 qp 1
+.dc VC -0.3 0 0.01
+.end

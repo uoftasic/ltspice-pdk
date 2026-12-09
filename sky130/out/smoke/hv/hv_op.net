@@ -1,0 +1,17 @@
+* HV composites operating point smoke test
+.lib "../../sky130_ltspice.lib" tt
+VG g 0 3
+VGP gp 0 -3
+VD d 0 10
+VDP dp 0 -10
+X1 d g 0 0 sky130_fd_pr__nfet_g5v0d16v0 w=20 l=0.7 ad=10 as=5 pd=44 ps=22
+X2 dp gp 0 0 sky130_fd_pr__pfet_g5v0d16v0 w=20 l=0.66
+X3 d g 0 0 sky130_fd_pr__nfet_20v0
+X4 d g 0 0 sky130_fd_pr__nfet_20v0_nvt
+X5 d g 0 0 sky130_fd_pr__nfet_20v0_zvt
+X6 d g 0 0 0 sky130_fd_pr__nfet_20v0_iso
+X7 d g 0 0 0 sky130_fd_pr__nfet_20v0_reverse_iso
+X8 dp gp 0 0 sky130_fd_pr__pfet_20v0
+X9 d g 0 0 sky130_fd_pr__nfet_20v0 m=2
+.op
+.end

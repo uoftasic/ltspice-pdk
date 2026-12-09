@@ -1,0 +1,1012 @@
+{
+  "moscap": [
+    {
+      "device": "cap_nmos_03v3",
+      "temperature": -40,
+      "ramp_error_fs": 0.00013292401731099284
+    },
+    {
+      "device": "cap_pmos_03v3",
+      "temperature": -40,
+      "ramp_error_fs": 0.00013370525635169003
+    },
+    {
+      "device": "cap_nmos_06v0",
+      "temperature": -40,
+      "ramp_error_fs": 0.00042273324292207553
+    },
+    {
+      "device": "cap_pmos_06v0",
+      "temperature": -40,
+      "ramp_error_fs": 0.00043915884858359704
+    },
+    {
+      "device": "cap_nmos_03v3_b",
+      "temperature": -40,
+      "ramp_error_fs": 5.98519529565149e-06
+    },
+    {
+      "device": "cap_pmos_03v3_b",
+      "temperature": -40,
+      "ramp_error_fs": 8.261302593188486e-06
+    },
+    {
+      "device": "cap_nmos_06v0_b",
+      "temperature": -40,
+      "ramp_error_fs": 1.0144019905848718e-05
+    },
+    {
+      "device": "cap_pmos_06v0_b",
+      "temperature": -40,
+      "ramp_error_fs": 1.9387142001192495e-05
+    },
+    {
+      "device": "cap_nmos_03v3",
+      "temperature": 27,
+      "ramp_error_fs": 0.00013292401731099284
+    },
+    {
+      "device": "cap_pmos_03v3",
+      "temperature": 27,
+      "ramp_error_fs": 0.00013370525635169003
+    },
+    {
+      "device": "cap_nmos_06v0",
+      "temperature": 27,
+      "ramp_error_fs": 0.00042273324292207553
+    },
+    {
+      "device": "cap_pmos_06v0",
+      "temperature": 27,
+      "ramp_error_fs": 0.00043915884858359704
+    },
+    {
+      "device": "cap_nmos_03v3_b",
+      "temperature": 27,
+      "ramp_error_fs": 5.98519529565149e-06
+    },
+    {
+      "device": "cap_pmos_03v3_b",
+      "temperature": 27,
+      "ramp_error_fs": 8.261302593188486e-06
+    },
+    {
+      "device": "cap_nmos_06v0_b",
+      "temperature": 27,
+      "ramp_error_fs": 1.0144019905848718e-05
+    },
+    {
+      "device": "cap_pmos_06v0_b",
+      "temperature": 27,
+      "ramp_error_fs": 1.9387142001192495e-05
+    },
+    {
+      "device": "cap_nmos_03v3",
+      "temperature": 125,
+      "ramp_error_fs": 0.00013292401731099284
+    },
+    {
+      "device": "cap_pmos_03v3",
+      "temperature": 125,
+      "ramp_error_fs": 0.00013370525635169003
+    },
+    {
+      "device": "cap_nmos_06v0",
+      "temperature": 125,
+      "ramp_error_fs": 0.00042273324292207553
+    },
+    {
+      "device": "cap_pmos_06v0",
+      "temperature": 125,
+      "ramp_error_fs": 0.00043915884858359704
+    },
+    {
+      "device": "cap_nmos_03v3_b",
+      "temperature": 125,
+      "ramp_error_fs": 5.98519529565149e-06
+    },
+    {
+      "device": "cap_pmos_03v3_b",
+      "temperature": 125,
+      "ramp_error_fs": 8.261302593188486e-06
+    },
+    {
+      "device": "cap_nmos_06v0_b",
+      "temperature": 125,
+      "ramp_error_fs": 1.0144019905848718e-05
+    },
+    {
+      "device": "cap_pmos_06v0_b",
+      "temperature": 125,
+      "ramp_error_fs": 1.9387142001192495e-05
+    }
+  ],
+  "ldmos": [
+    {
+      "name": "nfet_10v0_asym",
+      "l_um": 0.6,
+      "w_um": 12,
+      "nf": 1,
+      "corner": "tt",
+      "ngspice_f": 5.460741647811118e-14,
+      "ltspice_f": 5.460741647834118e-14,
+      "relative": 4.211887328865511e-12
+    },
+    {
+      "name": "nfet_10v0_asym",
+      "l_um": 0.6,
+      "w_um": 12,
+      "nf": 4,
+      "corner": "tt",
+      "ngspice_f": 5.480368184815019e-14,
+      "ltspice_f": 5.4803681848238513e-14,
+      "relative": 1.6115863746757665e-12
+    },
+    {
+      "name": "nfet_10v0_asym",
+      "l_um": 0.6,
+      "w_um": 25,
+      "nf": 1,
+      "corner": "tt",
+      "ngspice_f": 6.433635384527457e-14,
+      "ltspice_f": 6.433635384545454e-14,
+      "relative": 2.79739014731189e-12
+    },
+    {
+      "name": "nfet_10v0_asym",
+      "l_um": 0.6,
+      "w_um": 25,
+      "nf": 4,
+      "corner": "tt",
+      "ngspice_f": 6.455755407794284e-14,
+      "ltspice_f": 6.4557554078043e-14,
+      "relative": 1.5513874705652588e-12
+    },
+    {
+      "name": "nfet_10v0_asym",
+      "l_um": 2,
+      "w_um": 12,
+      "nf": 1,
+      "corner": "tt",
+      "ngspice_f": 5.4889239548201744e-14,
+      "ltspice_f": 5.488923954823846e-14,
+      "relative": 6.689242240341745e-13
+    },
+    {
+      "name": "nfet_10v0_asym",
+      "l_um": 2,
+      "w_um": 12,
+      "nf": 4,
+      "corner": "tt",
+      "ngspice_f": 5.49174728532624e-14,
+      "ltspice_f": 5.4917472853278575e-14,
+      "relative": 2.945292847664376e-13
+    },
+    {
+      "name": "nfet_10v0_asym",
+      "l_um": 2,
+      "w_um": 25,
+      "nf": 1,
+      "corner": "tt",
+      "ngspice_f": 6.477657882155361e-14,
+      "ltspice_f": 6.477657882158062e-14,
+      "relative": 4.169809194334913e-13
+    },
+    {
+      "name": "nfet_10v0_asym",
+      "l_um": 2,
+      "w_um": 25,
+      "nf": 4,
+      "corner": "tt",
+      "ngspice_f": 6.480023571327831e-14,
+      "ltspice_f": 6.480023571329659e-14,
+      "relative": 2.820410952365621e-13
+    },
+    {
+      "name": "pfet_10v0_asym",
+      "l_um": 0.6,
+      "w_um": 12,
+      "nf": 1,
+      "corner": "tt",
+      "ngspice_f": 5.388939471430307e-14,
+      "ltspice_f": 5.3889394714362434e-14,
+      "relative": 1.1016363534615037e-12
+    },
+    {
+      "name": "pfet_10v0_asym",
+      "l_um": 0.6,
+      "w_um": 12,
+      "nf": 4,
+      "corner": "tt",
+      "ngspice_f": 5.388505989139634e-14,
+      "ltspice_f": 5.388505989146829e-14,
+      "relative": 1.3351402912264994e-12
+    },
+    {
+      "name": "pfet_10v0_asym",
+      "l_um": 0.6,
+      "w_um": 25,
+      "nf": 1,
+      "corner": "tt",
+      "ngspice_f": 6.290277789404178e-14,
+      "ltspice_f": 6.290277789410047e-14,
+      "relative": 9.33047049961884e-13
+    },
+    {
+      "name": "pfet_10v0_asym",
+      "l_um": 0.6,
+      "w_um": 25,
+      "nf": 4,
+      "corner": "tt",
+      "ngspice_f": 6.290113732725474e-14,
+      "ltspice_f": 6.290113732731708e-14,
+      "relative": 9.91062273641499e-13
+    },
+    {
+      "name": "pfet_10v0_asym",
+      "l_um": 2,
+      "w_um": 12,
+      "nf": 1,
+      "corner": "tt",
+      "ngspice_f": 5.390528996839082e-14,
+      "ltspice_f": 5.3905289968396664e-14,
+      "relative": 1.0841016882209542e-13
+    },
+    {
+      "name": "pfet_10v0_asym",
+      "l_um": 2,
+      "w_um": 12,
+      "nf": 4,
+      "corner": "tt",
+      "ngspice_f": 5.3904927340505933e-14,
+      "ltspice_f": 5.3904927340513216e-14,
+      "relative": 1.35103862231308e-13
+    },
+    {
+      "name": "pfet_10v0_asym",
+      "l_um": 2,
+      "w_um": 25,
+      "nf": 1,
+      "corner": "tt",
+      "ngspice_f": 6.292220877496047e-14,
+      "ltspice_f": 6.292220877496604e-14,
+      "relative": 8.846165218304442e-14
+    },
+    {
+      "name": "pfet_10v0_asym",
+      "l_um": 2,
+      "w_um": 25,
+      "nf": 4,
+      "corner": "tt",
+      "ngspice_f": 6.29220678466023e-14,
+      "ltspice_f": 6.29220678466083e-14,
+      "relative": 9.528203831914321e-14
+    },
+    {
+      "name": "nfet_10v0_asym",
+      "l_um": 0.6,
+      "w_um": 12,
+      "nf": 1,
+      "corner": "ss",
+      "ngspice_f": 6.564810699539161e-14,
+      "ltspice_f": 6.564810699546229e-14,
+      "relative": 1.076678983489416e-12
+    },
+    {
+      "name": "nfet_10v0_asym",
+      "l_um": 0.6,
+      "w_um": 12,
+      "nf": 4,
+      "corner": "ss",
+      "ngspice_f": 6.570427116929085e-14,
+      "ltspice_f": 6.570427116930841e-14,
+      "relative": 2.674028608553243e-13
+    },
+    {
+      "name": "nfet_10v0_asym",
+      "l_um": 0.6,
+      "w_um": 25,
+      "nf": 1,
+      "corner": "ss",
+      "ngspice_f": 7.727186501064057e-14,
+      "ltspice_f": 7.727186501070171e-14,
+      "relative": 7.912307486020968e-13
+    },
+    {
+      "name": "nfet_10v0_asym",
+      "l_um": 0.6,
+      "w_um": 25,
+      "nf": 4,
+      "corner": "ss",
+      "ngspice_f": 7.734643693946549e-14,
+      "ltspice_f": 7.734643693949173e-14,
+      "relative": 3.3926151209536345e-13
+    },
+    {
+      "name": "nfet_10v0_asym",
+      "l_um": 2,
+      "w_um": 12,
+      "nf": 1,
+      "corner": "ss",
+      "ngspice_f": 6.571841571182441e-14,
+      "ltspice_f": 6.571841571183837e-14,
+      "relative": 2.124166023722225e-13
+    },
+    {
+      "name": "nfet_10v0_asym",
+      "l_um": 2,
+      "w_um": 12,
+      "nf": 4,
+      "corner": "ss",
+      "ngspice_f": 6.572193603792445e-14,
+      "ltspice_f": 6.572193603792886e-14,
+      "relative": 6.721684319659276e-14
+    },
+    {
+      "name": "nfet_10v0_asym",
+      "l_um": 2,
+      "w_um": 25,
+      "nf": 1,
+      "corner": "ss",
+      "ngspice_f": 7.73934636968867e-14,
+      "ltspice_f": 7.739346369689762e-14,
+      "relative": 1.410692118783927e-13
+    },
+    {
+      "name": "nfet_10v0_asym",
+      "l_um": 2,
+      "w_um": 25,
+      "nf": 4,
+      "corner": "ss",
+      "ngspice_f": 7.739650038967867e-14,
+      "ltspice_f": 7.73965003896849e-14,
+      "relative": 8.039814189341766e-14
+    },
+    {
+      "name": "pfet_10v0_asym",
+      "l_um": 0.6,
+      "w_um": 12,
+      "nf": 1,
+      "corner": "ss",
+      "ngspice_f": 6.449292309194849e-14,
+      "ltspice_f": 6.449292309195745e-14,
+      "relative": 1.3895260834330943e-13
+    },
+    {
+      "name": "pfet_10v0_asym",
+      "l_um": 0.6,
+      "w_um": 12,
+      "nf": 4,
+      "corner": "ss",
+      "ngspice_f": 6.447039259535385e-14,
+      "ltspice_f": 6.447039259536782e-14,
+      "relative": 2.1672435657358622e-13
+    },
+    {
+      "name": "pfet_10v0_asym",
+      "l_um": 0.6,
+      "w_um": 25,
+      "nf": 1,
+      "corner": "ss",
+      "ngspice_f": 7.511188574120614e-14,
+      "ltspice_f": 7.511188574121488e-14,
+      "relative": 1.1645147276993558e-13
+    },
+    {
+      "name": "pfet_10v0_asym",
+      "l_um": 0.6,
+      "w_um": 25,
+      "nf": 4,
+      "corner": "ss",
+      "ngspice_f": 7.50901309792679e-14,
+      "ltspice_f": 7.50901309792781e-14,
+      "relative": 1.358153681408943e-13
+    },
+    {
+      "name": "pfet_10v0_asym",
+      "l_um": 2,
+      "w_um": 12,
+      "nf": 1,
+      "corner": "ss",
+      "ngspice_f": 6.44949901129964e-14,
+      "ltspice_f": 6.449499011299778e-14,
+      "relative": 2.1527178944542625e-14
+    },
+    {
+      "name": "pfet_10v0_asym",
+      "l_um": 2,
+      "w_um": 12,
+      "nf": 4,
+      "corner": "ss",
+      "ngspice_f": 6.4473608756715e-14,
+      "ltspice_f": 6.447360875671675e-14,
+      "relative": 2.7211547283349558e-14
+    },
+    {
+      "name": "pfet_10v0_asym",
+      "l_um": 2,
+      "w_um": 25,
+      "nf": 1,
+      "corner": "ss",
+      "ngspice_f": 7.511448248028661e-14,
+      "ltspice_f": 7.51144824802879e-14,
+      "relative": 1.713945107268186e-14
+    },
+    {
+      "name": "pfet_10v0_asym",
+      "l_um": 2,
+      "w_um": 25,
+      "nf": 4,
+      "corner": "ss",
+      "ngspice_f": 7.509315537421454e-14,
+      "ltspice_f": 7.509315537421594e-14,
+      "relative": 1.8657052839113986e-14
+    },
+    {
+      "name": "nfet_10v0_asym",
+      "l_um": 0.6,
+      "w_um": 12,
+      "nf": 1,
+      "corner": "ff",
+      "ngspice_f": 4.342200911279286e-14,
+      "ltspice_f": 4.342200911323022e-14,
+      "relative": 1.0072390187661758e-11
+    },
+    {
+      "name": "nfet_10v0_asym",
+      "l_um": 0.6,
+      "w_um": 12,
+      "nf": 4,
+      "corner": "ff",
+      "ngspice_f": 4.373466688768779e-14,
+      "ltspice_f": 4.37346668879245e-14,
+      "relative": 5.412382796286396e-12
+    },
+    {
+      "name": "nfet_10v0_asym",
+      "l_um": 0.6,
+      "w_um": 25,
+      "nf": 1,
+      "corner": "ff",
+      "ngspice_f": 5.123353585116803e-14,
+      "ltspice_f": 5.1233535851486554e-14,
+      "relative": 6.217082143067772e-12
+    },
+    {
+      "name": "nfet_10v0_asym",
+      "l_um": 0.6,
+      "w_um": 25,
+      "nf": 4,
+      "corner": "ff",
+      "ngspice_f": 5.1565041737090916e-14,
+      "ltspice_f": 5.15650417373058e-14,
+      "relative": 4.167275024770039e-12
+    },
+    {
+      "name": "nfet_10v0_asym",
+      "l_um": 2,
+      "w_um": 12,
+      "nf": 1,
+      "corner": "ff",
+      "ngspice_f": 4.4053215079857425e-14,
+      "ltspice_f": 4.405321507991579e-14,
+      "relative": 1.324831459090414e-12
+    },
+    {
+      "name": "nfet_10v0_asym",
+      "l_um": 2,
+      "w_um": 12,
+      "nf": 4,
+      "corner": "ff",
+      "ngspice_f": 4.410172600613735e-14,
+      "ltspice_f": 4.41017260061693e-14,
+      "relative": 7.24364194122117e-13
+    },
+    {
+      "name": "nfet_10v0_asym",
+      "l_um": 2,
+      "w_um": 25,
+      "nf": 1,
+      "corner": "ff",
+      "ngspice_f": 5.2153256594861894e-14,
+      "ltspice_f": 5.2153256594903294e-14,
+      "relative": 7.938031679900377e-13
+    },
+    {
+      "name": "nfet_10v0_asym",
+      "l_um": 2,
+      "w_um": 25,
+      "nf": 4,
+      "corner": "ff",
+      "ngspice_f": 5.219308217501193e-14,
+      "ltspice_f": 5.219308217504277e-14,
+      "relative": 5.909079262095451e-13
+    },
+    {
+      "name": "pfet_10v0_asym",
+      "l_um": 0.6,
+      "w_um": 12,
+      "nf": 1,
+      "corner": "ff",
+      "ngspice_f": 4.324956124155835e-14,
+      "ltspice_f": 4.3249561241737844e-14,
+      "relative": 4.150198285893656e-12
+    },
+    {
+      "name": "pfet_10v0_asym",
+      "l_um": 0.6,
+      "w_um": 12,
+      "nf": 4,
+      "corner": "ff",
+      "ngspice_f": 4.326439679257649e-14,
+      "ltspice_f": 4.3264396792763066e-14,
+      "relative": 4.312438962459899e-12
+    },
+    {
+      "name": "pfet_10v0_asym",
+      "l_um": 0.6,
+      "w_um": 25,
+      "nf": 1,
+      "corner": "ff",
+      "ngspice_f": 5.064907492043158e-14,
+      "ltspice_f": 5.064907492060534e-14,
+      "relative": 3.4306185986727267e-12
+    },
+    {
+      "name": "pfet_10v0_asym",
+      "l_um": 0.6,
+      "w_um": 25,
+      "nf": 4,
+      "corner": "ff",
+      "ngspice_f": 5.066714348190342e-14,
+      "ltspice_f": 5.066714348207703e-14,
+      "relative": 3.4265304118249485e-12
+    },
+    {
+      "name": "pfet_10v0_asym",
+      "l_um": 2,
+      "w_um": 12,
+      "nf": 1,
+      "corner": "ff",
+      "ngspice_f": 4.3313350372442245e-14,
+      "ltspice_f": 4.331335037245819e-14,
+      "relative": 3.6819160657898467e-13
+    },
+    {
+      "name": "pfet_10v0_asym",
+      "l_um": 2,
+      "w_um": 12,
+      "nf": 4,
+      "corner": "ff",
+      "ngspice_f": 4.3331008836903214e-14,
+      "ltspice_f": 4.333100883692183e-14,
+      "relative": 4.2964883262446583e-13
+    },
+    {
+      "name": "pfet_10v0_asym",
+      "l_um": 2,
+      "w_um": 25,
+      "nf": 1,
+      "corner": "ff",
+      "ngspice_f": 5.072809373035643e-14,
+      "ltspice_f": 5.072809373037133e-14,
+      "relative": 2.9372293895006136e-13
+    },
+    {
+      "name": "pfet_10v0_asym",
+      "l_um": 2,
+      "w_um": 25,
+      "nf": 4,
+      "corner": "ff",
+      "ngspice_f": 5.074626039165041e-14,
+      "ltspice_f": 5.07462603916662e-14,
+      "relative": 3.1115277770303977e-13
+    },
+    {
+      "name": "nfet_10v0_asym",
+      "l_um": 0.6,
+      "w_um": 12,
+      "nf": 1,
+      "corner": "sf",
+      "ngspice_f": 6.2380073409803e-14,
+      "ltspice_f": 6.238007340991011e-14,
+      "relative": 1.7170287306916837e-12
+    },
+    {
+      "name": "nfet_10v0_asym",
+      "l_um": 0.6,
+      "w_um": 12,
+      "nf": 4,
+      "corner": "sf",
+      "ngspice_f": 6.247187514797924e-14,
+      "ltspice_f": 6.247187514800787e-14,
+      "relative": 4.582251526923478e-13
+    },
+    {
+      "name": "nfet_10v0_asym",
+      "l_um": 0.6,
+      "w_um": 25,
+      "nf": 1,
+      "corner": "sf",
+      "ngspice_f": 7.345879414818322e-14,
+      "ltspice_f": 7.345879414827369e-14,
+      "relative": 1.23161400274939e-12
+    },
+    {
+      "name": "nfet_10v0_asym",
+      "l_um": 0.6,
+      "w_um": 25,
+      "nf": 4,
+      "corner": "sf",
+      "ngspice_f": 7.357134750905323e-14,
+      "ltspice_f": 7.357134750909469e-14,
+      "relative": 5.635689787157189e-13
+    },
+    {
+      "name": "nfet_10v0_asym",
+      "l_um": 2,
+      "w_um": 12,
+      "nf": 1,
+      "corner": "sf",
+      "ngspice_f": 6.247750342393183e-14,
+      "ltspice_f": 6.247750342395823e-14,
+      "relative": 4.2242613738891394e-13
+    },
+    {
+      "name": "nfet_10v0_asym",
+      "l_um": 2,
+      "w_um": 12,
+      "nf": 4,
+      "corner": "sf",
+      "ngspice_f": 6.24965920139818e-14,
+      "ltspice_f": 6.249659201399162e-14,
+      "relative": 1.571244164160867e-13
+    },
+    {
+      "name": "nfet_10v0_asym",
+      "l_um": 2,
+      "w_um": 25,
+      "nf": 1,
+      "corner": "sf",
+      "ngspice_f": 7.36249397203182e-14,
+      "ltspice_f": 7.362493972033828e-14,
+      "relative": 2.727505554447914e-13
+    },
+    {
+      "name": "nfet_10v0_asym",
+      "l_um": 2,
+      "w_um": 25,
+      "nf": 4,
+      "corner": "sf",
+      "ngspice_f": 7.364206472760878e-14,
+      "ltspice_f": 7.364206472762121e-14,
+      "relative": 1.688226411395301e-13
+    },
+    {
+      "name": "pfet_10v0_asym",
+      "l_um": 0.6,
+      "w_um": 12,
+      "nf": 1,
+      "corner": "sf",
+      "ngspice_f": 4.642415353000639e-14,
+      "ltspice_f": 4.642415353015228e-14,
+      "relative": 3.1426548501502582e-12
+    },
+    {
+      "name": "pfet_10v0_asym",
+      "l_um": 0.6,
+      "w_um": 12,
+      "nf": 4,
+      "corner": "sf",
+      "ngspice_f": 4.642390245761797e-14,
+      "ltspice_f": 4.642390245776368e-14,
+      "relative": 3.1387295727283864e-12
+    },
+    {
+      "name": "pfet_10v0_asym",
+      "l_um": 0.6,
+      "w_um": 25,
+      "nf": 1,
+      "corner": "sf",
+      "ngspice_f": 5.4295835769746034e-14,
+      "ltspice_f": 5.429583576988886e-14,
+      "relative": 2.6305516441701066e-12
+    },
+    {
+      "name": "pfet_10v0_asym",
+      "l_um": 0.6,
+      "w_um": 25,
+      "nf": 4,
+      "corner": "sf",
+      "ngspice_f": 5.42974006906143e-14,
+      "ltspice_f": 5.429740069075387e-14,
+      "relative": 2.5705020951964123e-12
+    },
+    {
+      "name": "pfet_10v0_asym",
+      "l_um": 2,
+      "w_um": 12,
+      "nf": 1,
+      "corner": "sf",
+      "ngspice_f": 4.647809809357979e-14,
+      "ltspice_f": 4.6478098093589766e-14,
+      "relative": 2.1467127826845378e-13
+    },
+    {
+      "name": "pfet_10v0_asym",
+      "l_um": 2,
+      "w_um": 12,
+      "nf": 4,
+      "corner": "sf",
+      "ngspice_f": 4.64775002719936e-14,
+      "ltspice_f": 4.6477500272005466e-14,
+      "relative": 2.5527336765297823e-13
+    },
+    {
+      "name": "pfet_10v0_asym",
+      "l_um": 2,
+      "w_um": 25,
+      "nf": 1,
+      "corner": "sf",
+      "ngspice_f": 5.436353591922187e-14,
+      "ltspice_f": 5.4363535919231235e-14,
+      "relative": 1.7227276534586942e-13
+    },
+    {
+      "name": "pfet_10v0_asym",
+      "l_um": 2,
+      "w_um": 25,
+      "nf": 4,
+      "corner": "sf",
+      "ngspice_f": 5.436329340179632e-14,
+      "ltspice_f": 5.436329340180628e-14,
+      "relative": 1.8318573883864426e-13
+    },
+    {
+      "name": "nfet_10v0_asym",
+      "l_um": 0.6,
+      "w_um": 12,
+      "nf": 1,
+      "corner": "fs",
+      "ngspice_f": 4.673772107806407e-14,
+      "ltspice_f": 4.673772107844064e-14,
+      "relative": 8.0571031926724e-12
+    },
+    {
+      "name": "nfet_10v0_asym",
+      "l_um": 0.6,
+      "w_um": 12,
+      "nf": 4,
+      "corner": "fs",
+      "ngspice_f": 4.701974712900565e-14,
+      "ltspice_f": 4.7019747129200604e-14,
+      "relative": 4.146256425790838e-12
+    },
+    {
+      "name": "nfet_10v0_asym",
+      "l_um": 0.6,
+      "w_um": 25,
+      "nf": 1,
+      "corner": "fs",
+      "ngspice_f": 5.509935010828328e-14,
+      "ltspice_f": 5.509935010856082e-14,
+      "relative": 5.037086618499946e-12
+    },
+    {
+      "name": "nfet_10v0_asym",
+      "l_um": 0.6,
+      "w_um": 25,
+      "nf": 4,
+      "corner": "fs",
+      "ngspice_f": 5.540973412866543e-14,
+      "ltspice_f": 5.540973412884548e-14,
+      "relative": 3.2495359655901355e-12
+    },
+    {
+      "name": "nfet_10v0_asym",
+      "l_um": 2,
+      "w_um": 12,
+      "nf": 1,
+      "corner": "fs",
+      "ngspice_f": 4.730507134592723e-14,
+      "ltspice_f": 4.730507134596925e-14,
+      "relative": 8.882321928748034e-13
+    },
+    {
+      "name": "nfet_10v0_asym",
+      "l_um": 2,
+      "w_um": 12,
+      "nf": 4,
+      "corner": "fs",
+      "ngspice_f": 4.733853680986133e-14,
+      "ltspice_f": 4.733853680988212e-14,
+      "relative": 4.3913614520619566e-13
+    },
+    {
+      "name": "nfet_10v0_asym",
+      "l_um": 2,
+      "w_um": 25,
+      "nf": 1,
+      "corner": "fs",
+      "ngspice_f": 5.593450410860276e-14,
+      "ltspice_f": 5.5934504108633055e-14,
+      "relative": 5.415665919138432e-13
+    },
+    {
+      "name": "nfet_10v0_asym",
+      "l_um": 2,
+      "w_um": 25,
+      "nf": 4,
+      "corner": "fs",
+      "ngspice_f": 5.5961494796422785e-14,
+      "ltspice_f": 5.596149479644436e-14,
+      "relative": 3.855673183516244e-13
+    },
+    {
+      "name": "pfet_10v0_asym",
+      "l_um": 0.6,
+      "w_um": 12,
+      "nf": 1,
+      "corner": "fs",
+      "ngspice_f": 6.132861195074749e-14,
+      "ltspice_f": 6.132861195076387e-14,
+      "relative": 2.671357260260036e-13
+    },
+    {
+      "name": "pfet_10v0_asym",
+      "l_um": 0.6,
+      "w_um": 12,
+      "nf": 4,
+      "corner": "fs",
+      "ngspice_f": 6.13264129181188e-14,
+      "ltspice_f": 6.132641291814414e-14,
+      "relative": 4.1327255185754824e-13
+    },
+    {
+      "name": "pfet_10v0_asym",
+      "l_um": 0.6,
+      "w_um": 25,
+      "nf": 1,
+      "corner": "fs",
+      "ngspice_f": 7.147623159633494e-14,
+      "ltspice_f": 7.147623159635073e-14,
+      "relative": 2.209103575588255e-13
+    },
+    {
+      "name": "pfet_10v0_asym",
+      "l_um": 0.6,
+      "w_um": 25,
+      "nf": 4,
+      "corner": "fs",
+      "ngspice_f": 7.147536199598054e-14,
+      "ltspice_f": 7.147536199599923e-14,
+      "relative": 2.615285531700882e-13
+    },
+    {
+      "name": "pfet_10v0_asym",
+      "l_um": 2,
+      "w_um": 12,
+      "nf": 1,
+      "corner": "fs",
+      "ngspice_f": 6.133190467473785e-14,
+      "ltspice_f": 6.133190467474074e-14,
+      "relative": 4.712696225656784e-14
+    },
+    {
+      "name": "pfet_10v0_asym",
+      "l_um": 2,
+      "w_um": 12,
+      "nf": 4,
+      "corner": "fs",
+      "ngspice_f": 6.133173146278887e-14,
+      "ltspice_f": 6.133173146279257e-14,
+      "relative": 6.029798662899089e-14
+    },
+    {
+      "name": "pfet_10v0_asym",
+      "l_um": 2,
+      "w_um": 25,
+      "nf": 1,
+      "corner": "fs",
+      "ngspice_f": 7.148019979808612e-14,
+      "ltspice_f": 7.148019979808883e-14,
+      "relative": 3.7964100850665775e-14
+    },
+    {
+      "name": "pfet_10v0_asym",
+      "l_um": 2,
+      "w_um": 25,
+      "nf": 4,
+      "corner": "fs",
+      "ngspice_f": 7.148013532042979e-14,
+      "ltspice_f": 7.148013532043277e-14,
+      "relative": 4.1672259918948206e-14
+    }
+  ],
+  "multiplicity": [
+    {
+      "name": "nfet_03v3_dss",
+      "m": 1,
+      "ngspice_a": -0.0002148375370569994,
+      "ltspice_a": -0.00021491874328697313,
+      "relative": 0.00037798901945228534
+    },
+    {
+      "name": "nfet_03v3_dss",
+      "m": 3,
+      "ngspice_a": -0.0006038795056136602,
+      "ltspice_a": -0.0006040943938512156,
+      "relative": 0.0003558462169321137
+    },
+    {
+      "name": "pfet_03v3_dss",
+      "m": 1,
+      "ngspice_a": 6.017929744279267e-05,
+      "ltspice_a": 6.020196159076614e-05,
+      "relative": 0.00037661037826205605
+    },
+    {
+      "name": "pfet_03v3_dss",
+      "m": 3,
+      "ngspice_a": 0.00017019245823952488,
+      "ltspice_a": 0.0001702530340310309,
+      "relative": 0.00035592523977043863
+    },
+    {
+      "name": "nfet_06v0_dss",
+      "m": 1,
+      "ngspice_a": -8.015471911669439e-05,
+      "ltspice_a": -8.029928058008655e-05,
+      "relative": 0.001803530284744586
+    },
+    {
+      "name": "nfet_06v0_dss",
+      "m": 3,
+      "ngspice_a": -0.00023041801771535482,
+      "ltspice_a": -0.0002308166499628462,
+      "relative": 0.0017300393929428738
+    },
+    {
+      "name": "pfet_06v0_dss",
+      "m": 1,
+      "ngspice_a": 1.559655484589307e-05,
+      "ltspice_a": 1.559655483505033e-05,
+      "relative": 6.952009668756724e-10
+    },
+    {
+      "name": "pfet_06v0_dss",
+      "m": 3,
+      "ngspice_a": 4.5854954929406286e-05,
+      "ltspice_a": 4.585495489892824e-05,
+      "relative": 6.646620408905089e-10
+    },
+    {
+      "name": "nfet_10v0_asym",
+      "m": 1,
+      "ngspice_a": -0.00021451400062414794,
+      "ltspice_a": -0.00021451400061971818,
+      "relative": 2.0650176250918695e-11
+    },
+    {
+      "name": "nfet_10v0_asym",
+      "m": 3,
+      "ngspice_a": -0.0004965837305375878,
+      "ltspice_a": -0.0004965837305325088,
+      "relative": 1.0227771802974738e-11
+    },
+    {
+      "name": "pfet_10v0_asym",
+      "m": 1,
+      "ngspice_a": 5.5995380924056494e-05,
+      "ltspice_a": 5.599538089058489e-05,
+      "relative": 5.97756531219049e-10
+    },
+    {
+      "name": "pfet_10v0_asym",
+      "m": 3,
+      "ngspice_a": 0.00013708162183495354,
+      "ltspice_a": 0.00013708162176985332,
+      "relative": 4.749011125201068e-10
+    }
+  ]
+}

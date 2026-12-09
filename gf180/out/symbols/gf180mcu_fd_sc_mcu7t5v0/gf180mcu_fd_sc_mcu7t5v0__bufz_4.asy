@@ -1,0 +1,43 @@
+Version 4
+SymbolType CELL
+RECTANGLE Normal 0 0 144 96
+WINDOW 0 144 -16 Left 1
+WINDOW 3 0 128 Left 1
+LINE Normal -16 32 0 32
+TEXT 8 32 Left 1 EN
+LINE Normal -16 64 0 64
+TEXT 8 64 Left 1 I
+LINE Normal 160 32 144 32
+TEXT 136 32 Right 1 Z
+LINE Normal 48 -16 48 0
+TEXT 48 -24 Center 0 VDD
+LINE Normal 96 -16 96 0
+TEXT 96 -24 Center 0 VNW
+LINE Normal 48 112 48 96
+TEXT 48 120 Center 0 VSS
+LINE Normal 96 112 96 96
+TEXT 96 120 Center 0 VPW
+PIN -16 32 NONE 0
+PINATTR PinName EN
+PINATTR SpiceOrder 1
+PIN -16 64 NONE 0
+PINATTR PinName I
+PINATTR SpiceOrder 2
+PIN 160 32 NONE 0
+PINATTR PinName Z
+PINATTR SpiceOrder 3
+PIN 48 -16 NONE 0
+PINATTR PinName VDD
+PINATTR SpiceOrder 4
+PIN 96 -16 NONE 0
+PINATTR PinName VNW
+PINATTR SpiceOrder 5
+PIN 96 112 NONE 0
+PINATTR PinName VPW
+PINATTR SpiceOrder 6
+PIN 48 112 NONE 0
+PINATTR PinName VSS
+PINATTR SpiceOrder 7
+SYMATTR Value gf180mcu_fd_sc_mcu7t5v0__bufz_4
+SYMATTR Prefix X
+SYMATTR Description GF180D 5 V bufz. Include stdcells/gf180mcu_fd_sc_mcu7t5v0.lib

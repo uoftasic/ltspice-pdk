@@ -1,0 +1,114 @@
+[
+ {
+  "SH_effect_dvbe_V": 9.896657004571097e-05,
+  "SH_effect_ic": 0.2372153402673398,
+  "SH_effect_out_fs": 0.2949645029088868,
+  "case": "npn13G2_nx1_T27",
+  "ic_range": [
+   1.09733904e-09,
+   0.00292070112
+  ],
+  "lt_vs_ng_noSH_dvbe_V": 1.302773000588786e-09,
+  "lt_vs_ng_noSH_ib": 7.451781358636111e-07,
+  "lt_vs_ng_noSH_ic": 4.517390649549924e-06,
+  "lt_vs_ng_noSH_out_fs": 1.1074879007500296e-08
+ },
+ {
+  "SH_effect_dvbe_V": 8.599505467010715e-05,
+  "SH_effect_ic": 0.20384766707891422,
+  "SH_effect_out_fs": 0.49574090060909004,
+  "case": "npn13G2_nx1_T125",
+  "ic_range": [
+   2.0624084e-09,
+   0.00295279705
+  ],
+  "lt_vs_ng_noSH_dvbe_V": 2.1305068820254291e-10,
+  "lt_vs_ng_noSH_ib": 3.308982614580458e-07,
+  "lt_vs_ng_noSH_ic": 1.0752938914837529e-06,
+  "lt_vs_ng_noSH_out_fs": 8.506156112765181e-07
+ },
+ {
+  "SH_effect_dvbe_V": 0.00012458803040860111,
+  "SH_effect_ic": 0.3212948385955543,
+  "SH_effect_out_fs": 0.4128902342826951,
+  "case": "npn13G2_nx10_T27",
+  "ic_range": [
+   1.13652944e-09,
+   0.0291965378
+  ],
+  "lt_vs_ng_noSH_dvbe_V": 1.2994890719042473e-09,
+  "lt_vs_ng_noSH_ib": 2.2927671603500954e-06,
+  "lt_vs_ng_noSH_ic": 4.515699698171005e-06,
+  "lt_vs_ng_noSH_out_fs": 1.2607068062683132e-08
+ },
+ {
+  "SH_effect_dvbe_V": 0.00010826146018660943,
+  "SH_effect_ic": 0.27264222001947225,
+  "SH_effect_out_fs": 0.7427373144152328,
+  "case": "npn13G2_nx10_T125",
+  "ic_range": [
+   2.02128692e-08,
+   0.0295071574
+  ],
+  "lt_vs_ng_noSH_dvbe_V": 1.9510948412460039e-10,
+  "lt_vs_ng_noSH_ib": 2.690758001966387e-07,
+  "lt_vs_ng_noSH_ic": 1.0777415109242128e-06,
+  "lt_vs_ng_noSH_out_fs": 3.2241422443588686e-08
+ },
+ {
+  "SH_effect_dvbe_V": 4.298922946177619e-05,
+  "SH_effect_ic": 0.17564260084069105,
+  "SH_effect_out_fs": 0.3442284208076915,
+  "case": "npn13G2l_nx1_T27",
+  "ic_range": [
+   1.0279374e-09,
+   0.00284539427
+  ],
+  "lt_vs_ng_noSH_dvbe_V": 2.1404833461247108e-10,
+  "lt_vs_ng_noSH_ib": 1.0970854469327662e-06,
+  "lt_vs_ng_noSH_ic": 5.5658196136398885e-06,
+  "lt_vs_ng_noSH_out_fs": 7.735523326517872e-08
+ },
+ {
+  "SH_effect_dvbe_V": 3.443887267728929e-05,
+  "SH_effect_ic": 0.25777353489986465,
+  "SH_effect_out_fs": 0.5950629025232461,
+  "case": "npn13G2l_nx1_T125",
+  "ic_range": [
+   3.70445275e-09,
+   0.0028494227
+  ],
+  "lt_vs_ng_noSH_dvbe_V": 1.070477040343576e-10,
+  "lt_vs_ng_noSH_ib": 2.230705928862875e-07,
+  "lt_vs_ng_noSH_ic": 1.3831130660779678e-06,
+  "lt_vs_ng_noSH_out_fs": 1.4398634436049872e-08
+ },
+ {
+  "SH_effect_dvbe_V": 4.545423077584321e-05,
+  "SH_effect_ic": 0.10530799176220018,
+  "SH_effect_out_fs": 0.340037440240293,
+  "case": "npn13G2v_nx1_T27",
+  "ic_range": [
+   1.11937748e-09,
+   0.00293006879
+  ],
+  "lt_vs_ng_noSH_dvbe_V": 2.195492676548838e-10,
+  "lt_vs_ng_noSH_ib": 1.666658115850872e-06,
+  "lt_vs_ng_noSH_ic": 0.00010916591992038427,
+  "lt_vs_ng_noSH_out_fs": 6.781567993179624e-08
+ },
+ {
+  "SH_effect_dvbe_V": 3.934072615130457e-05,
+  "SH_effect_ic": 0.09573403876059583,
+  "SH_effect_out_fs": 0.21146680196880074,
+  "case": "npn13G2v_nx1_T125",
+  "ic_range": [
+   4.63835289e-09,
+   0.00296173413
+  ],
+  "lt_vs_ng_noSH_dvbe_V": 1.3750978133941771e-10,
+  "lt_vs_ng_noSH_ib": 5.779928669014112e-07,
+  "lt_vs_ng_noSH_ic": 0.00014490220093876793,
+  "lt_vs_ng_noSH_out_fs": 1.2082862917227965e-07
+ }
+]

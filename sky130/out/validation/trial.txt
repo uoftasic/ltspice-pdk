@@ -1,0 +1,13 @@
+running 4 ngspice decks in docker ...
+running 8 LTspice decks ...
+Traceback (most recent call last):
+  File "C:\Users\Roshan\Documents\sky130-ltspice\tools\validate.py", line 638, in <module>
+    main()
+  File "C:\Users\Roshan\Documents\sky130-ltspice\tools\validate.py", line 464, in main
+    report(args, geo, results, warnings)
+  File "C:\Users\Roshan\Documents\sky130-ltspice\tools\validate.py", line 590, in report
+    print("\n".join(md[:60]))
+  File "C:\Users\Roshan\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u0394' in position 145: character maps to <undefined>

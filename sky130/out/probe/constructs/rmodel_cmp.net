@@ -1,0 +1,11 @@
+* LTspice R model params, same as ngspice test
+R3 n3 0 rm3 l=10u w=1u
+.model rm3 r rsh=100 tc1r=0.1 tnom=30
+I3 0 n3 1
+R4 n4 0 rm4 l=10u w=1u
+.model rm4 r rsh=100 dw=0.1u tnom=30
+I4 0 n4 1
+.meas op v3 find V(n3)
+.meas op v4 find V(n4)
+.op
+.end

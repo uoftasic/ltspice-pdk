@@ -1,0 +1,17 @@
+* Smoke test: both sky130 libraries together, one of every device family
+.lib "../sky130_ltspice.lib" tt
+.lib "../sky130_passives.lib" typical
+VDD vdd 0 1.8
+VIN in 0 PULSE(0 1.8 1n 100p 100p 5n 10n)
+XP out in vdd vdd sky130_fd_pr__pfet_01v8 l=0.15 w=2 nf=2
+XN out in 0 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1
+XR out o2 0 sky130_fd_pr__res_xhigh_po_0p35 l=10
+XRG o2 o3 sky130_fd_pr__res_generic_m1 w=0.5 l=50
+XRN o3 o4 0 sky130_fd_pr__res_generic_nd w=1 l=10
+XC o4 0 sky130_fd_pr__cap_mim_m3_1 w=10 l=10
+XV o4 0 0 sky130_fd_pr__cap_var_lvt w=5 l=0.5
+XD 0 o4 sky130_fd_pr__diode_pw2nd_05v5 area=10 pj=14
+XVPP o4 0 0 sky130_fd_pr__cap_vpp_08p6x07p8_m1m2m3_shieldl1
+.tran 20n
+.meas tran vmax MAX V(o4)
+.end

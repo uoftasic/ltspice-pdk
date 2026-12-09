@@ -1,0 +1,11 @@
+* capacitor dc behaviour
+V1 a 0 1
+R1 a b 1k
+C1 b 0 1p
+V2 c 0 1
+C2 c 0 1p
+V3 d 0 1
+C3 d e 1p
+R3 e 0 1k
+.op
+.end

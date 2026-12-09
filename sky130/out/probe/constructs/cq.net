@@ -1,0 +1,7 @@
+* cq
+V1 a 0 SIN(1 0.1 1Meg)
+C1 a 0 Q={1p*x+0.5p*x*x}
+.tran 0 2u 0 1n
+.meas tran ipk max I(V1)
+.op
+.end

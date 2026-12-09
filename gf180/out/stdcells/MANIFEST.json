@@ -1,0 +1,6305 @@
+{
+  "cells": {
+    "gf180mcu_fd_sc_mcu7t5v0__addf_1": {
+      "drawing": "sky130_fd_sc_hd__fah.asy",
+      "pins": [
+        "A",
+        "B",
+        "CI",
+        "CO",
+        "S",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__addf_2": {
+      "drawing": "sky130_fd_sc_hd__fah.asy",
+      "pins": [
+        "A",
+        "B",
+        "CI",
+        "CO",
+        "S",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__addf_4": {
+      "drawing": "sky130_fd_sc_hd__fah.asy",
+      "pins": [
+        "A",
+        "B",
+        "CI",
+        "CO",
+        "S",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__addh_1": {
+      "drawing": "sky130_fd_sc_hd__ha.asy",
+      "pins": [
+        "A",
+        "B",
+        "CO",
+        "S",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__addh_2": {
+      "drawing": "sky130_fd_sc_hd__ha.asy",
+      "pins": [
+        "A",
+        "B",
+        "CO",
+        "S",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__addh_4": {
+      "drawing": "sky130_fd_sc_hd__ha.asy",
+      "pins": [
+        "A",
+        "B",
+        "CO",
+        "S",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__and2_1": {
+      "drawing": "sky130_fd_sc_hd__and2.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__and2_2": {
+      "drawing": "sky130_fd_sc_hd__and2.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__and2_4": {
+      "drawing": "sky130_fd_sc_hd__and2.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__and3_1": {
+      "drawing": "sky130_fd_sc_hd__and3.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__and3_2": {
+      "drawing": "sky130_fd_sc_hd__and3.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__and3_4": {
+      "drawing": "sky130_fd_sc_hd__and3.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__and4_1": {
+      "drawing": "sky130_fd_sc_hd__and4.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__and4_2": {
+      "drawing": "sky130_fd_sc_hd__and4.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__and4_4": {
+      "drawing": "sky130_fd_sc_hd__and4.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__antenna": {
+      "drawing": null,
+      "pins": [
+        "I",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__aoi211_1": {
+      "drawing": "sky130_fd_sc_hd__a211oi.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "B",
+        "C",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__aoi211_2": {
+      "drawing": "sky130_fd_sc_hd__a211oi.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "B",
+        "C",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__aoi211_4": {
+      "drawing": "sky130_fd_sc_hd__a211oi.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "B",
+        "C",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__aoi21_1": {
+      "drawing": "sky130_fd_sc_hd__a21oi.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "B",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__aoi21_2": {
+      "drawing": "sky130_fd_sc_hd__a21oi.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "B",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__aoi21_4": {
+      "drawing": "sky130_fd_sc_hd__a21oi.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "B",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__aoi221_1": {
+      "drawing": "sky130_fd_sc_hd__a221oi.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__aoi221_2": {
+      "drawing": "sky130_fd_sc_hd__a221oi.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__aoi221_4": {
+      "drawing": "sky130_fd_sc_hd__a221oi.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__aoi222_1": {
+      "drawing": "sky130_fd_sc_hd__a222oi.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__aoi222_2": {
+      "drawing": "sky130_fd_sc_hd__a222oi.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__aoi222_4": {
+      "drawing": "sky130_fd_sc_hd__a222oi.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__aoi22_1": {
+      "drawing": "sky130_fd_sc_hd__a22oi.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__aoi22_2": {
+      "drawing": "sky130_fd_sc_hd__a22oi.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__aoi22_4": {
+      "drawing": "sky130_fd_sc_hd__a22oi.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__buf_1": {
+      "drawing": "sky130_fd_sc_hd__buf.asy",
+      "pins": [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__buf_12": {
+      "drawing": "sky130_fd_sc_hd__buf.asy",
+      "pins": [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__buf_16": {
+      "drawing": "sky130_fd_sc_hd__buf.asy",
+      "pins": [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__buf_2": {
+      "drawing": "sky130_fd_sc_hd__buf.asy",
+      "pins": [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__buf_20": {
+      "drawing": "sky130_fd_sc_hd__buf.asy",
+      "pins": [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__buf_3": {
+      "drawing": "sky130_fd_sc_hd__buf.asy",
+      "pins": [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__buf_4": {
+      "drawing": "sky130_fd_sc_hd__buf.asy",
+      "pins": [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__buf_8": {
+      "drawing": "sky130_fd_sc_hd__buf.asy",
+      "pins": [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__bufz_1": {
+      "drawing": null,
+      "pins": [
+        "EN",
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__bufz_12": {
+      "drawing": null,
+      "pins": [
+        "EN",
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__bufz_16": {
+      "drawing": null,
+      "pins": [
+        "EN",
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__bufz_2": {
+      "drawing": null,
+      "pins": [
+        "EN",
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__bufz_3": {
+      "drawing": null,
+      "pins": [
+        "EN",
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__bufz_4": {
+      "drawing": null,
+      "pins": [
+        "EN",
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__bufz_8": {
+      "drawing": null,
+      "pins": [
+        "EN",
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__clkbuf_1": {
+      "drawing": "sky130_fd_sc_hd__clkbuf.asy",
+      "pins": [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__clkbuf_12": {
+      "drawing": "sky130_fd_sc_hd__clkbuf.asy",
+      "pins": [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__clkbuf_16": {
+      "drawing": "sky130_fd_sc_hd__clkbuf.asy",
+      "pins": [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__clkbuf_2": {
+      "drawing": "sky130_fd_sc_hd__clkbuf.asy",
+      "pins": [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__clkbuf_20": {
+      "drawing": "sky130_fd_sc_hd__clkbuf.asy",
+      "pins": [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__clkbuf_3": {
+      "drawing": "sky130_fd_sc_hd__clkbuf.asy",
+      "pins": [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__clkbuf_4": {
+      "drawing": "sky130_fd_sc_hd__clkbuf.asy",
+      "pins": [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__clkbuf_8": {
+      "drawing": "sky130_fd_sc_hd__clkbuf.asy",
+      "pins": [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__clkinv_1": {
+      "drawing": "sky130_fd_sc_hd__clkinv.asy",
+      "pins": [
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__clkinv_12": {
+      "drawing": "sky130_fd_sc_hd__clkinv.asy",
+      "pins": [
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__clkinv_16": {
+      "drawing": "sky130_fd_sc_hd__clkinv.asy",
+      "pins": [
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__clkinv_2": {
+      "drawing": "sky130_fd_sc_hd__clkinv.asy",
+      "pins": [
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__clkinv_20": {
+      "drawing": "sky130_fd_sc_hd__clkinv.asy",
+      "pins": [
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__clkinv_3": {
+      "drawing": "sky130_fd_sc_hd__clkinv.asy",
+      "pins": [
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__clkinv_4": {
+      "drawing": "sky130_fd_sc_hd__clkinv.asy",
+      "pins": [
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__clkinv_8": {
+      "drawing": "sky130_fd_sc_hd__clkinv.asy",
+      "pins": [
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__dffnq_1": {
+      "drawing": null,
+      "pins": [
+        "D",
+        "CLKN",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__dffnq_2": {
+      "drawing": null,
+      "pins": [
+        "D",
+        "CLKN",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__dffnq_4": {
+      "drawing": null,
+      "pins": [
+        "D",
+        "CLKN",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__dffnrnq_1": {
+      "drawing": "sky130_fd_sc_hd__dfrtn.asy",
+      "pins": [
+        "D",
+        "RN",
+        "CLKN",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__dffnrnq_2": {
+      "drawing": "sky130_fd_sc_hd__dfrtn.asy",
+      "pins": [
+        "D",
+        "RN",
+        "CLKN",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__dffnrnq_4": {
+      "drawing": "sky130_fd_sc_hd__dfrtn.asy",
+      "pins": [
+        "D",
+        "RN",
+        "CLKN",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__dffnrsnq_1": {
+      "drawing": null,
+      "pins": [
+        "D",
+        "RN",
+        "SETN",
+        "CLKN",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__dffnrsnq_2": {
+      "drawing": null,
+      "pins": [
+        "D",
+        "RN",
+        "SETN",
+        "CLKN",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__dffnrsnq_4": {
+      "drawing": null,
+      "pins": [
+        "D",
+        "RN",
+        "SETN",
+        "CLKN",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__dffnsnq_1": {
+      "drawing": null,
+      "pins": [
+        "D",
+        "SETN",
+        "CLKN",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__dffnsnq_2": {
+      "drawing": null,
+      "pins": [
+        "D",
+        "SETN",
+        "CLKN",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__dffnsnq_4": {
+      "drawing": null,
+      "pins": [
+        "D",
+        "SETN",
+        "CLKN",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__dffq_1": {
+      "drawing": "sky130_fd_sc_hd__dfxtp.asy",
+      "pins": [
+        "D",
+        "CLK",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__dffq_2": {
+      "drawing": "sky130_fd_sc_hd__dfxtp.asy",
+      "pins": [
+        "D",
+        "CLK",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__dffq_4": {
+      "drawing": "sky130_fd_sc_hd__dfxtp.asy",
+      "pins": [
+        "D",
+        "CLK",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1": {
+      "drawing": "sky130_fd_sc_hd__dfrtp.asy",
+      "pins": [
+        "D",
+        "RN",
+        "CLK",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__dffrnq_2": {
+      "drawing": "sky130_fd_sc_hd__dfrtp.asy",
+      "pins": [
+        "D",
+        "RN",
+        "CLK",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__dffrnq_4": {
+      "drawing": "sky130_fd_sc_hd__dfrtp.asy",
+      "pins": [
+        "D",
+        "RN",
+        "CLK",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__dffrsnq_1": {
+      "drawing": null,
+      "pins": [
+        "D",
+        "RN",
+        "SETN",
+        "CLK",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__dffrsnq_2": {
+      "drawing": null,
+      "pins": [
+        "D",
+        "RN",
+        "SETN",
+        "CLK",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__dffrsnq_4": {
+      "drawing": null,
+      "pins": [
+        "D",
+        "RN",
+        "SETN",
+        "CLK",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__dffsnq_1": {
+      "drawing": "sky130_fd_sc_hd__dfstp.asy",
+      "pins": [
+        "D",
+        "SETN",
+        "CLK",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__dffsnq_2": {
+      "drawing": "sky130_fd_sc_hd__dfstp.asy",
+      "pins": [
+        "D",
+        "SETN",
+        "CLK",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__dffsnq_4": {
+      "drawing": "sky130_fd_sc_hd__dfstp.asy",
+      "pins": [
+        "D",
+        "SETN",
+        "CLK",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__dlya_1": {
+      "drawing": null,
+      "pins": [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__dlya_2": {
+      "drawing": null,
+      "pins": [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__dlya_4": {
+      "drawing": null,
+      "pins": [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__dlyb_1": {
+      "drawing": null,
+      "pins": [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__dlyb_2": {
+      "drawing": null,
+      "pins": [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__dlyb_4": {
+      "drawing": null,
+      "pins": [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__dlyc_1": {
+      "drawing": null,
+      "pins": [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__dlyc_2": {
+      "drawing": null,
+      "pins": [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__dlyc_4": {
+      "drawing": null,
+      "pins": [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__dlyd_1": {
+      "drawing": null,
+      "pins": [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__dlyd_2": {
+      "drawing": null,
+      "pins": [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__dlyd_4": {
+      "drawing": null,
+      "pins": [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__endcap": {
+      "drawing": null,
+      "pins": [
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__fill_1": {
+      "drawing": null,
+      "pins": [
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__fill_16": {
+      "drawing": null,
+      "pins": [
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__fill_2": {
+      "drawing": null,
+      "pins": [
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__fill_32": {
+      "drawing": null,
+      "pins": [
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__fill_4": {
+      "drawing": null,
+      "pins": [
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__fill_64": {
+      "drawing": null,
+      "pins": [
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__fill_8": {
+      "drawing": null,
+      "pins": [
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__fillcap_16": {
+      "drawing": null,
+      "pins": [
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__fillcap_32": {
+      "drawing": null,
+      "pins": [
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__fillcap_4": {
+      "drawing": null,
+      "pins": [
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__fillcap_64": {
+      "drawing": null,
+      "pins": [
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__fillcap_8": {
+      "drawing": null,
+      "pins": [
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__filltie": {
+      "drawing": null,
+      "pins": [
+        "VDD",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__hold": {
+      "drawing": null,
+      "pins": [
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__icgtn_1": {
+      "drawing": null,
+      "pins": [
+        "CLKN",
+        "E",
+        "TE",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__icgtn_2": {
+      "drawing": null,
+      "pins": [
+        "CLKN",
+        "E",
+        "TE",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__icgtn_4": {
+      "drawing": null,
+      "pins": [
+        "CLKN",
+        "E",
+        "TE",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__icgtp_1": {
+      "drawing": null,
+      "pins": [
+        "CLK",
+        "E",
+        "TE",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__icgtp_2": {
+      "drawing": null,
+      "pins": [
+        "CLK",
+        "E",
+        "TE",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__icgtp_4": {
+      "drawing": null,
+      "pins": [
+        "CLK",
+        "E",
+        "TE",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__inv_1": {
+      "drawing": "sky130_fd_sc_hd__inv.asy",
+      "pins": [
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__inv_12": {
+      "drawing": "sky130_fd_sc_hd__inv.asy",
+      "pins": [
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__inv_16": {
+      "drawing": "sky130_fd_sc_hd__inv.asy",
+      "pins": [
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__inv_2": {
+      "drawing": "sky130_fd_sc_hd__inv.asy",
+      "pins": [
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__inv_20": {
+      "drawing": "sky130_fd_sc_hd__inv.asy",
+      "pins": [
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__inv_3": {
+      "drawing": "sky130_fd_sc_hd__inv.asy",
+      "pins": [
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__inv_4": {
+      "drawing": "sky130_fd_sc_hd__inv.asy",
+      "pins": [
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__inv_8": {
+      "drawing": "sky130_fd_sc_hd__inv.asy",
+      "pins": [
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__invz_1": {
+      "drawing": null,
+      "pins": [
+        "EN",
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__invz_12": {
+      "drawing": null,
+      "pins": [
+        "EN",
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__invz_16": {
+      "drawing": null,
+      "pins": [
+        "EN",
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__invz_2": {
+      "drawing": null,
+      "pins": [
+        "EN",
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__invz_3": {
+      "drawing": null,
+      "pins": [
+        "EN",
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__invz_4": {
+      "drawing": null,
+      "pins": [
+        "EN",
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__invz_8": {
+      "drawing": null,
+      "pins": [
+        "EN",
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__latq_1": {
+      "drawing": "sky130_fd_sc_hd__dlxtp.asy",
+      "pins": [
+        "D",
+        "E",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__latq_2": {
+      "drawing": "sky130_fd_sc_hd__dlxtp.asy",
+      "pins": [
+        "D",
+        "E",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__latq_4": {
+      "drawing": "sky130_fd_sc_hd__dlxtp.asy",
+      "pins": [
+        "D",
+        "E",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__latrnq_1": {
+      "drawing": "sky130_fd_sc_hd__dlrtp.asy",
+      "pins": [
+        "D",
+        "E",
+        "RN",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__latrnq_2": {
+      "drawing": "sky130_fd_sc_hd__dlrtp.asy",
+      "pins": [
+        "D",
+        "E",
+        "RN",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__latrnq_4": {
+      "drawing": "sky130_fd_sc_hd__dlrtp.asy",
+      "pins": [
+        "D",
+        "E",
+        "RN",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__latrsnq_1": {
+      "drawing": null,
+      "pins": [
+        "D",
+        "E",
+        "RN",
+        "SETN",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__latrsnq_2": {
+      "drawing": null,
+      "pins": [
+        "D",
+        "E",
+        "RN",
+        "SETN",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__latrsnq_4": {
+      "drawing": null,
+      "pins": [
+        "D",
+        "E",
+        "RN",
+        "SETN",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__latsnq_1": {
+      "drawing": null,
+      "pins": [
+        "D",
+        "E",
+        "SETN",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__latsnq_2": {
+      "drawing": null,
+      "pins": [
+        "D",
+        "E",
+        "SETN",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__latsnq_4": {
+      "drawing": null,
+      "pins": [
+        "D",
+        "E",
+        "SETN",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__mux2_1": {
+      "drawing": "sky130_fd_sc_hd__mux2.asy",
+      "pins": [
+        "I0",
+        "I1",
+        "S",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__mux2_2": {
+      "drawing": "sky130_fd_sc_hd__mux2.asy",
+      "pins": [
+        "I0",
+        "I1",
+        "S",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__mux2_4": {
+      "drawing": "sky130_fd_sc_hd__mux2.asy",
+      "pins": [
+        "I0",
+        "I1",
+        "S",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__mux4_1": {
+      "drawing": "sky130_fd_sc_hd__mux4.asy",
+      "pins": [
+        "I0",
+        "I1",
+        "I2",
+        "I3",
+        "S0",
+        "S1",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__mux4_2": {
+      "drawing": "sky130_fd_sc_hd__mux4.asy",
+      "pins": [
+        "I0",
+        "I1",
+        "I2",
+        "I3",
+        "S0",
+        "S1",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__mux4_4": {
+      "drawing": "sky130_fd_sc_hd__mux4.asy",
+      "pins": [
+        "I0",
+        "I1",
+        "I2",
+        "I3",
+        "S0",
+        "S1",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__nand2_1": {
+      "drawing": "sky130_fd_sc_hd__nand2.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__nand2_2": {
+      "drawing": "sky130_fd_sc_hd__nand2.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__nand2_4": {
+      "drawing": "sky130_fd_sc_hd__nand2.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__nand3_1": {
+      "drawing": "sky130_fd_sc_hd__nand3.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__nand3_2": {
+      "drawing": "sky130_fd_sc_hd__nand3.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__nand3_4": {
+      "drawing": "sky130_fd_sc_hd__nand3.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__nand4_1": {
+      "drawing": "sky130_fd_sc_hd__nand4.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__nand4_2": {
+      "drawing": "sky130_fd_sc_hd__nand4.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__nand4_4": {
+      "drawing": "sky130_fd_sc_hd__nand4.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__nor2_1": {
+      "drawing": "sky130_fd_sc_hd__nor2.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__nor2_2": {
+      "drawing": "sky130_fd_sc_hd__nor2.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__nor2_4": {
+      "drawing": "sky130_fd_sc_hd__nor2.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__nor3_1": {
+      "drawing": "sky130_fd_sc_hd__nor3.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__nor3_2": {
+      "drawing": "sky130_fd_sc_hd__nor3.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__nor3_4": {
+      "drawing": "sky130_fd_sc_hd__nor3.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__nor4_1": {
+      "drawing": "sky130_fd_sc_hd__nor4.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__nor4_2": {
+      "drawing": "sky130_fd_sc_hd__nor4.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__nor4_4": {
+      "drawing": "sky130_fd_sc_hd__nor4.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__oai211_1": {
+      "drawing": "sky130_fd_sc_hd__o211ai.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "B",
+        "C",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__oai211_2": {
+      "drawing": "sky130_fd_sc_hd__o211ai.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "B",
+        "C",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__oai211_4": {
+      "drawing": "sky130_fd_sc_hd__o211ai.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "B",
+        "C",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__oai21_1": {
+      "drawing": "sky130_fd_sc_hd__o21ai.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "B",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__oai21_2": {
+      "drawing": "sky130_fd_sc_hd__o21ai.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "B",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__oai21_4": {
+      "drawing": "sky130_fd_sc_hd__o21ai.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "B",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__oai221_1": {
+      "drawing": "sky130_fd_sc_hd__o221ai.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__oai221_2": {
+      "drawing": "sky130_fd_sc_hd__o221ai.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__oai221_4": {
+      "drawing": "sky130_fd_sc_hd__o221ai.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__oai222_1": {
+      "drawing": null,
+      "pins": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__oai222_2": {
+      "drawing": null,
+      "pins": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__oai222_4": {
+      "drawing": null,
+      "pins": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__oai22_1": {
+      "drawing": "sky130_fd_sc_hd__o22ai.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__oai22_2": {
+      "drawing": "sky130_fd_sc_hd__o22ai.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__oai22_4": {
+      "drawing": "sky130_fd_sc_hd__o22ai.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__oai31_1": {
+      "drawing": "sky130_fd_sc_hd__o31ai.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "B",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__oai31_2": {
+      "drawing": "sky130_fd_sc_hd__o31ai.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "B",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__oai31_4": {
+      "drawing": "sky130_fd_sc_hd__o31ai.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "B",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__oai32_1": {
+      "drawing": "sky130_fd_sc_hd__o32ai.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "B1",
+        "B2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__oai32_2": {
+      "drawing": "sky130_fd_sc_hd__o32ai.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "B1",
+        "B2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__oai32_4": {
+      "drawing": "sky130_fd_sc_hd__o32ai.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "B1",
+        "B2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__oai33_1": {
+      "drawing": null,
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "B1",
+        "B2",
+        "B3",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__oai33_2": {
+      "drawing": null,
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "B1",
+        "B2",
+        "B3",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__oai33_4": {
+      "drawing": null,
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "B1",
+        "B2",
+        "B3",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__or2_1": {
+      "drawing": "sky130_fd_sc_hd__or2.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__or2_2": {
+      "drawing": "sky130_fd_sc_hd__or2.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__or2_4": {
+      "drawing": "sky130_fd_sc_hd__or2.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__or3_1": {
+      "drawing": "sky130_fd_sc_hd__or3.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__or3_2": {
+      "drawing": "sky130_fd_sc_hd__or3.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__or3_4": {
+      "drawing": "sky130_fd_sc_hd__or3.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__or4_1": {
+      "drawing": "sky130_fd_sc_hd__or4.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__or4_2": {
+      "drawing": "sky130_fd_sc_hd__or4.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__or4_4": {
+      "drawing": "sky130_fd_sc_hd__or4.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__sdffq_1": {
+      "drawing": "sky130_fd_sc_hd__sdfxtp.asy",
+      "pins": [
+        "D",
+        "SE",
+        "SI",
+        "CLK",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__sdffq_2": {
+      "drawing": "sky130_fd_sc_hd__sdfxtp.asy",
+      "pins": [
+        "D",
+        "SE",
+        "SI",
+        "CLK",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__sdffq_4": {
+      "drawing": "sky130_fd_sc_hd__sdfxtp.asy",
+      "pins": [
+        "D",
+        "SE",
+        "SI",
+        "CLK",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__sdffrnq_1": {
+      "drawing": "sky130_fd_sc_hd__sdfrtp.asy",
+      "pins": [
+        "D",
+        "RN",
+        "SE",
+        "SI",
+        "CLK",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__sdffrnq_2": {
+      "drawing": "sky130_fd_sc_hd__sdfrtp.asy",
+      "pins": [
+        "D",
+        "RN",
+        "SE",
+        "SI",
+        "CLK",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__sdffrnq_4": {
+      "drawing": "sky130_fd_sc_hd__sdfrtp.asy",
+      "pins": [
+        "D",
+        "RN",
+        "SE",
+        "SI",
+        "CLK",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__sdffrsnq_1": {
+      "drawing": null,
+      "pins": [
+        "D",
+        "RN",
+        "SE",
+        "SETN",
+        "SI",
+        "CLK",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__sdffrsnq_2": {
+      "drawing": null,
+      "pins": [
+        "D",
+        "RN",
+        "SE",
+        "SETN",
+        "SI",
+        "CLK",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__sdffrsnq_4": {
+      "drawing": null,
+      "pins": [
+        "D",
+        "RN",
+        "SE",
+        "SETN",
+        "SI",
+        "CLK",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__sdffsnq_1": {
+      "drawing": "sky130_fd_sc_hd__sdfstp.asy",
+      "pins": [
+        "D",
+        "SE",
+        "SETN",
+        "SI",
+        "CLK",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__sdffsnq_2": {
+      "drawing": "sky130_fd_sc_hd__sdfstp.asy",
+      "pins": [
+        "D",
+        "SE",
+        "SETN",
+        "SI",
+        "CLK",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__sdffsnq_4": {
+      "drawing": "sky130_fd_sc_hd__sdfstp.asy",
+      "pins": [
+        "D",
+        "SE",
+        "SETN",
+        "SI",
+        "CLK",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__tieh": {
+      "drawing": null,
+      "pins": [
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__tiel": {
+      "drawing": null,
+      "pins": [
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__xnor2_1": {
+      "drawing": "sky130_fd_sc_hd__xnor2.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__xnor2_2": {
+      "drawing": "sky130_fd_sc_hd__xnor2.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__xnor2_4": {
+      "drawing": "sky130_fd_sc_hd__xnor2.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__xnor3_1": {
+      "drawing": null,
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__xnor3_2": {
+      "drawing": null,
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__xnor3_4": {
+      "drawing": null,
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__xor2_1": {
+      "drawing": "sky130_fd_sc_hd__xor2.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__xor2_2": {
+      "drawing": "sky130_fd_sc_hd__xor2.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__xor2_4": {
+      "drawing": "sky130_fd_sc_hd__xor2.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__xor3_1": {
+      "drawing": "sky130_fd_sc_hd__xor3.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__xor3_2": {
+      "drawing": "sky130_fd_sc_hd__xor3.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu7t5v0__xor3_4": {
+      "drawing": "sky130_fd_sc_hd__xor3.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__addf_1": {
+      "drawing": "sky130_fd_sc_hd__fah.asy",
+      "pins": [
+        "A",
+        "B",
+        "CI",
+        "CO",
+        "S",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__addf_2": {
+      "drawing": "sky130_fd_sc_hd__fah.asy",
+      "pins": [
+        "A",
+        "B",
+        "CI",
+        "CO",
+        "S",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__addf_4": {
+      "drawing": "sky130_fd_sc_hd__fah.asy",
+      "pins": [
+        "A",
+        "B",
+        "CI",
+        "CO",
+        "S",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__addh_1": {
+      "drawing": "sky130_fd_sc_hd__ha.asy",
+      "pins": [
+        "A",
+        "B",
+        "CO",
+        "S",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__addh_2": {
+      "drawing": "sky130_fd_sc_hd__ha.asy",
+      "pins": [
+        "A",
+        "B",
+        "CO",
+        "S",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__addh_4": {
+      "drawing": "sky130_fd_sc_hd__ha.asy",
+      "pins": [
+        "A",
+        "B",
+        "CO",
+        "S",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__and2_1": {
+      "drawing": "sky130_fd_sc_hd__and2.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__and2_2": {
+      "drawing": "sky130_fd_sc_hd__and2.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__and2_4": {
+      "drawing": "sky130_fd_sc_hd__and2.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__and3_1": {
+      "drawing": "sky130_fd_sc_hd__and3.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__and3_2": {
+      "drawing": "sky130_fd_sc_hd__and3.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__and3_4": {
+      "drawing": "sky130_fd_sc_hd__and3.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__and4_1": {
+      "drawing": "sky130_fd_sc_hd__and4.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__and4_2": {
+      "drawing": "sky130_fd_sc_hd__and4.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__and4_4": {
+      "drawing": "sky130_fd_sc_hd__and4.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__antenna": {
+      "drawing": null,
+      "pins": [
+        "I",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__aoi211_1": {
+      "drawing": "sky130_fd_sc_hd__a211oi.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "B",
+        "C",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__aoi211_2": {
+      "drawing": "sky130_fd_sc_hd__a211oi.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "B",
+        "C",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__aoi211_4": {
+      "drawing": "sky130_fd_sc_hd__a211oi.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "B",
+        "C",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__aoi21_1": {
+      "drawing": "sky130_fd_sc_hd__a21oi.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "B",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__aoi21_2": {
+      "drawing": "sky130_fd_sc_hd__a21oi.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "B",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__aoi21_4": {
+      "drawing": "sky130_fd_sc_hd__a21oi.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "B",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__aoi221_1": {
+      "drawing": "sky130_fd_sc_hd__a221oi.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__aoi221_2": {
+      "drawing": "sky130_fd_sc_hd__a221oi.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__aoi221_4": {
+      "drawing": "sky130_fd_sc_hd__a221oi.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__aoi222_1": {
+      "drawing": "sky130_fd_sc_hd__a222oi.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__aoi222_2": {
+      "drawing": "sky130_fd_sc_hd__a222oi.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__aoi222_4": {
+      "drawing": "sky130_fd_sc_hd__a222oi.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__aoi22_1": {
+      "drawing": "sky130_fd_sc_hd__a22oi.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__aoi22_2": {
+      "drawing": "sky130_fd_sc_hd__a22oi.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__aoi22_4": {
+      "drawing": "sky130_fd_sc_hd__a22oi.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__buf_1": {
+      "drawing": "sky130_fd_sc_hd__buf.asy",
+      "pins": [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__buf_12": {
+      "drawing": "sky130_fd_sc_hd__buf.asy",
+      "pins": [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__buf_16": {
+      "drawing": "sky130_fd_sc_hd__buf.asy",
+      "pins": [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__buf_2": {
+      "drawing": "sky130_fd_sc_hd__buf.asy",
+      "pins": [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__buf_20": {
+      "drawing": "sky130_fd_sc_hd__buf.asy",
+      "pins": [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__buf_3": {
+      "drawing": "sky130_fd_sc_hd__buf.asy",
+      "pins": [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__buf_4": {
+      "drawing": "sky130_fd_sc_hd__buf.asy",
+      "pins": [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__buf_8": {
+      "drawing": "sky130_fd_sc_hd__buf.asy",
+      "pins": [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__bufz_1": {
+      "drawing": null,
+      "pins": [
+        "EN",
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__bufz_12": {
+      "drawing": null,
+      "pins": [
+        "EN",
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__bufz_16": {
+      "drawing": null,
+      "pins": [
+        "EN",
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__bufz_2": {
+      "drawing": null,
+      "pins": [
+        "EN",
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__bufz_3": {
+      "drawing": null,
+      "pins": [
+        "EN",
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__bufz_4": {
+      "drawing": null,
+      "pins": [
+        "EN",
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__bufz_8": {
+      "drawing": null,
+      "pins": [
+        "EN",
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__clkbuf_1": {
+      "drawing": "sky130_fd_sc_hd__clkbuf.asy",
+      "pins": [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__clkbuf_12": {
+      "drawing": "sky130_fd_sc_hd__clkbuf.asy",
+      "pins": [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__clkbuf_16": {
+      "drawing": "sky130_fd_sc_hd__clkbuf.asy",
+      "pins": [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__clkbuf_2": {
+      "drawing": "sky130_fd_sc_hd__clkbuf.asy",
+      "pins": [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__clkbuf_20": {
+      "drawing": "sky130_fd_sc_hd__clkbuf.asy",
+      "pins": [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__clkbuf_3": {
+      "drawing": "sky130_fd_sc_hd__clkbuf.asy",
+      "pins": [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__clkbuf_4": {
+      "drawing": "sky130_fd_sc_hd__clkbuf.asy",
+      "pins": [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__clkbuf_8": {
+      "drawing": "sky130_fd_sc_hd__clkbuf.asy",
+      "pins": [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__clkinv_1": {
+      "drawing": "sky130_fd_sc_hd__clkinv.asy",
+      "pins": [
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__clkinv_12": {
+      "drawing": "sky130_fd_sc_hd__clkinv.asy",
+      "pins": [
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__clkinv_16": {
+      "drawing": "sky130_fd_sc_hd__clkinv.asy",
+      "pins": [
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__clkinv_2": {
+      "drawing": "sky130_fd_sc_hd__clkinv.asy",
+      "pins": [
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__clkinv_20": {
+      "drawing": "sky130_fd_sc_hd__clkinv.asy",
+      "pins": [
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__clkinv_3": {
+      "drawing": "sky130_fd_sc_hd__clkinv.asy",
+      "pins": [
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__clkinv_4": {
+      "drawing": "sky130_fd_sc_hd__clkinv.asy",
+      "pins": [
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__clkinv_8": {
+      "drawing": "sky130_fd_sc_hd__clkinv.asy",
+      "pins": [
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__dffnq_1": {
+      "drawing": null,
+      "pins": [
+        "D",
+        "CLKN",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__dffnq_2": {
+      "drawing": null,
+      "pins": [
+        "D",
+        "CLKN",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__dffnq_4": {
+      "drawing": null,
+      "pins": [
+        "D",
+        "CLKN",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__dffnrnq_1": {
+      "drawing": "sky130_fd_sc_hd__dfrtn.asy",
+      "pins": [
+        "D",
+        "RN",
+        "CLKN",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__dffnrnq_2": {
+      "drawing": "sky130_fd_sc_hd__dfrtn.asy",
+      "pins": [
+        "D",
+        "RN",
+        "CLKN",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__dffnrnq_4": {
+      "drawing": "sky130_fd_sc_hd__dfrtn.asy",
+      "pins": [
+        "D",
+        "RN",
+        "CLKN",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__dffnrsnq_1": {
+      "drawing": null,
+      "pins": [
+        "D",
+        "RN",
+        "SETN",
+        "CLKN",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__dffnrsnq_2": {
+      "drawing": null,
+      "pins": [
+        "D",
+        "RN",
+        "SETN",
+        "CLKN",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__dffnrsnq_4": {
+      "drawing": null,
+      "pins": [
+        "D",
+        "RN",
+        "SETN",
+        "CLKN",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__dffnsnq_1": {
+      "drawing": null,
+      "pins": [
+        "D",
+        "SETN",
+        "CLKN",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__dffnsnq_2": {
+      "drawing": null,
+      "pins": [
+        "D",
+        "SETN",
+        "CLKN",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__dffnsnq_4": {
+      "drawing": null,
+      "pins": [
+        "D",
+        "SETN",
+        "CLKN",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__dffq_1": {
+      "drawing": "sky130_fd_sc_hd__dfxtp.asy",
+      "pins": [
+        "D",
+        "CLK",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__dffq_2": {
+      "drawing": "sky130_fd_sc_hd__dfxtp.asy",
+      "pins": [
+        "D",
+        "CLK",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__dffq_4": {
+      "drawing": "sky130_fd_sc_hd__dfxtp.asy",
+      "pins": [
+        "D",
+        "CLK",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__dffrnq_1": {
+      "drawing": "sky130_fd_sc_hd__dfrtp.asy",
+      "pins": [
+        "D",
+        "RN",
+        "CLK",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__dffrnq_2": {
+      "drawing": "sky130_fd_sc_hd__dfrtp.asy",
+      "pins": [
+        "D",
+        "RN",
+        "CLK",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__dffrnq_4": {
+      "drawing": "sky130_fd_sc_hd__dfrtp.asy",
+      "pins": [
+        "D",
+        "RN",
+        "CLK",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__dffrsnq_1": {
+      "drawing": null,
+      "pins": [
+        "D",
+        "RN",
+        "SETN",
+        "CLK",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__dffrsnq_2": {
+      "drawing": null,
+      "pins": [
+        "D",
+        "RN",
+        "SETN",
+        "CLK",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__dffrsnq_4": {
+      "drawing": null,
+      "pins": [
+        "D",
+        "RN",
+        "SETN",
+        "CLK",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__dffsnq_1": {
+      "drawing": "sky130_fd_sc_hd__dfstp.asy",
+      "pins": [
+        "D",
+        "SETN",
+        "CLK",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__dffsnq_2": {
+      "drawing": "sky130_fd_sc_hd__dfstp.asy",
+      "pins": [
+        "D",
+        "SETN",
+        "CLK",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__dffsnq_4": {
+      "drawing": "sky130_fd_sc_hd__dfstp.asy",
+      "pins": [
+        "D",
+        "SETN",
+        "CLK",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__dlya_1": {
+      "drawing": null,
+      "pins": [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__dlya_2": {
+      "drawing": null,
+      "pins": [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__dlya_4": {
+      "drawing": null,
+      "pins": [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__dlyb_1": {
+      "drawing": null,
+      "pins": [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__dlyb_2": {
+      "drawing": null,
+      "pins": [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__dlyb_4": {
+      "drawing": null,
+      "pins": [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__dlyc_1": {
+      "drawing": null,
+      "pins": [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__dlyc_2": {
+      "drawing": null,
+      "pins": [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__dlyc_4": {
+      "drawing": null,
+      "pins": [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__dlyd_1": {
+      "drawing": null,
+      "pins": [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__dlyd_2": {
+      "drawing": null,
+      "pins": [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__dlyd_4": {
+      "drawing": null,
+      "pins": [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__endcap": {
+      "drawing": null,
+      "pins": [
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__fill_1": {
+      "drawing": null,
+      "pins": [
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__fill_16": {
+      "drawing": null,
+      "pins": [
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__fill_2": {
+      "drawing": null,
+      "pins": [
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__fill_32": {
+      "drawing": null,
+      "pins": [
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__fill_4": {
+      "drawing": null,
+      "pins": [
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__fill_64": {
+      "drawing": null,
+      "pins": [
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__fill_8": {
+      "drawing": null,
+      "pins": [
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__fillcap_16": {
+      "drawing": null,
+      "pins": [
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__fillcap_32": {
+      "drawing": null,
+      "pins": [
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__fillcap_4": {
+      "drawing": null,
+      "pins": [
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__fillcap_64": {
+      "drawing": null,
+      "pins": [
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__fillcap_8": {
+      "drawing": null,
+      "pins": [
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__filltie": {
+      "drawing": null,
+      "pins": [
+        "VDD",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__hold": {
+      "drawing": null,
+      "pins": [
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__icgtn_1": {
+      "drawing": null,
+      "pins": [
+        "CLKN",
+        "E",
+        "TE",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__icgtn_2": {
+      "drawing": null,
+      "pins": [
+        "CLKN",
+        "E",
+        "TE",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__icgtn_4": {
+      "drawing": null,
+      "pins": [
+        "CLKN",
+        "E",
+        "TE",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__icgtp_1": {
+      "drawing": null,
+      "pins": [
+        "CLK",
+        "E",
+        "TE",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__icgtp_2": {
+      "drawing": null,
+      "pins": [
+        "CLK",
+        "E",
+        "TE",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__icgtp_4": {
+      "drawing": null,
+      "pins": [
+        "CLK",
+        "E",
+        "TE",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__inv_1": {
+      "drawing": "sky130_fd_sc_hd__inv.asy",
+      "pins": [
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__inv_12": {
+      "drawing": "sky130_fd_sc_hd__inv.asy",
+      "pins": [
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__inv_16": {
+      "drawing": "sky130_fd_sc_hd__inv.asy",
+      "pins": [
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__inv_2": {
+      "drawing": "sky130_fd_sc_hd__inv.asy",
+      "pins": [
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__inv_20": {
+      "drawing": "sky130_fd_sc_hd__inv.asy",
+      "pins": [
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__inv_3": {
+      "drawing": "sky130_fd_sc_hd__inv.asy",
+      "pins": [
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__inv_4": {
+      "drawing": "sky130_fd_sc_hd__inv.asy",
+      "pins": [
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__inv_8": {
+      "drawing": "sky130_fd_sc_hd__inv.asy",
+      "pins": [
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__invz_1": {
+      "drawing": null,
+      "pins": [
+        "EN",
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__invz_12": {
+      "drawing": null,
+      "pins": [
+        "EN",
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__invz_16": {
+      "drawing": null,
+      "pins": [
+        "EN",
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__invz_2": {
+      "drawing": null,
+      "pins": [
+        "EN",
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__invz_3": {
+      "drawing": null,
+      "pins": [
+        "EN",
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__invz_4": {
+      "drawing": null,
+      "pins": [
+        "EN",
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__invz_8": {
+      "drawing": null,
+      "pins": [
+        "EN",
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__latq_1": {
+      "drawing": "sky130_fd_sc_hd__dlxtp.asy",
+      "pins": [
+        "D",
+        "E",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__latq_2": {
+      "drawing": "sky130_fd_sc_hd__dlxtp.asy",
+      "pins": [
+        "D",
+        "E",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__latq_4": {
+      "drawing": "sky130_fd_sc_hd__dlxtp.asy",
+      "pins": [
+        "D",
+        "E",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__latrnq_1": {
+      "drawing": "sky130_fd_sc_hd__dlrtp.asy",
+      "pins": [
+        "D",
+        "E",
+        "RN",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__latrnq_2": {
+      "drawing": "sky130_fd_sc_hd__dlrtp.asy",
+      "pins": [
+        "D",
+        "E",
+        "RN",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__latrnq_4": {
+      "drawing": "sky130_fd_sc_hd__dlrtp.asy",
+      "pins": [
+        "D",
+        "E",
+        "RN",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__latrsnq_1": {
+      "drawing": null,
+      "pins": [
+        "D",
+        "E",
+        "RN",
+        "SETN",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__latrsnq_2": {
+      "drawing": null,
+      "pins": [
+        "D",
+        "E",
+        "RN",
+        "SETN",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__latrsnq_4": {
+      "drawing": null,
+      "pins": [
+        "D",
+        "E",
+        "RN",
+        "SETN",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__latsnq_1": {
+      "drawing": null,
+      "pins": [
+        "D",
+        "E",
+        "SETN",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__latsnq_2": {
+      "drawing": null,
+      "pins": [
+        "D",
+        "E",
+        "SETN",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__latsnq_4": {
+      "drawing": null,
+      "pins": [
+        "D",
+        "E",
+        "SETN",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__mux2_1": {
+      "drawing": "sky130_fd_sc_hd__mux2.asy",
+      "pins": [
+        "I0",
+        "I1",
+        "S",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__mux2_2": {
+      "drawing": "sky130_fd_sc_hd__mux2.asy",
+      "pins": [
+        "I0",
+        "I1",
+        "S",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__mux2_4": {
+      "drawing": "sky130_fd_sc_hd__mux2.asy",
+      "pins": [
+        "I0",
+        "I1",
+        "S",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__mux4_1": {
+      "drawing": "sky130_fd_sc_hd__mux4.asy",
+      "pins": [
+        "I0",
+        "I1",
+        "I2",
+        "I3",
+        "S0",
+        "S1",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__mux4_2": {
+      "drawing": "sky130_fd_sc_hd__mux4.asy",
+      "pins": [
+        "I0",
+        "I1",
+        "I2",
+        "I3",
+        "S0",
+        "S1",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__mux4_4": {
+      "drawing": "sky130_fd_sc_hd__mux4.asy",
+      "pins": [
+        "I0",
+        "I1",
+        "I2",
+        "I3",
+        "S0",
+        "S1",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__nand2_1": {
+      "drawing": "sky130_fd_sc_hd__nand2.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__nand2_2": {
+      "drawing": "sky130_fd_sc_hd__nand2.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__nand2_4": {
+      "drawing": "sky130_fd_sc_hd__nand2.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__nand3_1": {
+      "drawing": "sky130_fd_sc_hd__nand3.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__nand3_2": {
+      "drawing": "sky130_fd_sc_hd__nand3.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__nand3_4": {
+      "drawing": "sky130_fd_sc_hd__nand3.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__nand4_1": {
+      "drawing": "sky130_fd_sc_hd__nand4.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__nand4_2": {
+      "drawing": "sky130_fd_sc_hd__nand4.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__nand4_4": {
+      "drawing": "sky130_fd_sc_hd__nand4.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__nor2_1": {
+      "drawing": "sky130_fd_sc_hd__nor2.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__nor2_2": {
+      "drawing": "sky130_fd_sc_hd__nor2.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__nor2_4": {
+      "drawing": "sky130_fd_sc_hd__nor2.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__nor3_1": {
+      "drawing": "sky130_fd_sc_hd__nor3.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__nor3_2": {
+      "drawing": "sky130_fd_sc_hd__nor3.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__nor3_4": {
+      "drawing": "sky130_fd_sc_hd__nor3.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__nor4_1": {
+      "drawing": "sky130_fd_sc_hd__nor4.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__nor4_2": {
+      "drawing": "sky130_fd_sc_hd__nor4.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__nor4_4": {
+      "drawing": "sky130_fd_sc_hd__nor4.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__oai211_1": {
+      "drawing": "sky130_fd_sc_hd__o211ai.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "B",
+        "C",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__oai211_2": {
+      "drawing": "sky130_fd_sc_hd__o211ai.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "B",
+        "C",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__oai211_4": {
+      "drawing": "sky130_fd_sc_hd__o211ai.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "B",
+        "C",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__oai21_1": {
+      "drawing": "sky130_fd_sc_hd__o21ai.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "B",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__oai21_2": {
+      "drawing": "sky130_fd_sc_hd__o21ai.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "B",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__oai21_4": {
+      "drawing": "sky130_fd_sc_hd__o21ai.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "B",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__oai221_1": {
+      "drawing": "sky130_fd_sc_hd__o221ai.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__oai221_2": {
+      "drawing": "sky130_fd_sc_hd__o221ai.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__oai221_4": {
+      "drawing": "sky130_fd_sc_hd__o221ai.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__oai222_1": {
+      "drawing": null,
+      "pins": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__oai222_2": {
+      "drawing": null,
+      "pins": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__oai222_4": {
+      "drawing": null,
+      "pins": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__oai22_1": {
+      "drawing": "sky130_fd_sc_hd__o22ai.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__oai22_2": {
+      "drawing": "sky130_fd_sc_hd__o22ai.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__oai22_4": {
+      "drawing": "sky130_fd_sc_hd__o22ai.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__oai31_1": {
+      "drawing": "sky130_fd_sc_hd__o31ai.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "B",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__oai31_2": {
+      "drawing": "sky130_fd_sc_hd__o31ai.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "B",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__oai31_4": {
+      "drawing": "sky130_fd_sc_hd__o31ai.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "B",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__oai32_1": {
+      "drawing": "sky130_fd_sc_hd__o32ai.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "B1",
+        "B2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__oai32_2": {
+      "drawing": "sky130_fd_sc_hd__o32ai.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "B1",
+        "B2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__oai32_4": {
+      "drawing": "sky130_fd_sc_hd__o32ai.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "B1",
+        "B2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__oai33_1": {
+      "drawing": null,
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "B1",
+        "B2",
+        "B3",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__oai33_2": {
+      "drawing": null,
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "B1",
+        "B2",
+        "B3",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__oai33_4": {
+      "drawing": null,
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "B1",
+        "B2",
+        "B3",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__or2_1": {
+      "drawing": "sky130_fd_sc_hd__or2.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__or2_2": {
+      "drawing": "sky130_fd_sc_hd__or2.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__or2_4": {
+      "drawing": "sky130_fd_sc_hd__or2.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__or3_1": {
+      "drawing": "sky130_fd_sc_hd__or3.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__or3_2": {
+      "drawing": "sky130_fd_sc_hd__or3.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__or3_4": {
+      "drawing": "sky130_fd_sc_hd__or3.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__or4_1": {
+      "drawing": "sky130_fd_sc_hd__or4.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__or4_2": {
+      "drawing": "sky130_fd_sc_hd__or4.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__or4_4": {
+      "drawing": "sky130_fd_sc_hd__or4.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__sdffq_1": {
+      "drawing": "sky130_fd_sc_hd__sdfxtp.asy",
+      "pins": [
+        "D",
+        "SE",
+        "SI",
+        "CLK",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__sdffq_2": {
+      "drawing": "sky130_fd_sc_hd__sdfxtp.asy",
+      "pins": [
+        "D",
+        "SE",
+        "SI",
+        "CLK",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__sdffq_4": {
+      "drawing": "sky130_fd_sc_hd__sdfxtp.asy",
+      "pins": [
+        "D",
+        "SE",
+        "SI",
+        "CLK",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__sdffrnq_1": {
+      "drawing": "sky130_fd_sc_hd__sdfrtp.asy",
+      "pins": [
+        "D",
+        "RN",
+        "SE",
+        "SI",
+        "CLK",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__sdffrnq_2": {
+      "drawing": "sky130_fd_sc_hd__sdfrtp.asy",
+      "pins": [
+        "D",
+        "RN",
+        "SE",
+        "SI",
+        "CLK",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__sdffrnq_4": {
+      "drawing": "sky130_fd_sc_hd__sdfrtp.asy",
+      "pins": [
+        "D",
+        "RN",
+        "SE",
+        "SI",
+        "CLK",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__sdffrsnq_1": {
+      "drawing": null,
+      "pins": [
+        "D",
+        "RN",
+        "SE",
+        "SETN",
+        "SI",
+        "CLK",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__sdffrsnq_2": {
+      "drawing": null,
+      "pins": [
+        "D",
+        "RN",
+        "SE",
+        "SETN",
+        "SI",
+        "CLK",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__sdffrsnq_4": {
+      "drawing": null,
+      "pins": [
+        "D",
+        "RN",
+        "SE",
+        "SETN",
+        "SI",
+        "CLK",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__sdffsnq_1": {
+      "drawing": "sky130_fd_sc_hd__sdfstp.asy",
+      "pins": [
+        "D",
+        "SE",
+        "SETN",
+        "SI",
+        "CLK",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__sdffsnq_2": {
+      "drawing": "sky130_fd_sc_hd__sdfstp.asy",
+      "pins": [
+        "D",
+        "SE",
+        "SETN",
+        "SI",
+        "CLK",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__sdffsnq_4": {
+      "drawing": "sky130_fd_sc_hd__sdfstp.asy",
+      "pins": [
+        "D",
+        "SE",
+        "SETN",
+        "SI",
+        "CLK",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__tieh": {
+      "drawing": null,
+      "pins": [
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__tiel": {
+      "drawing": null,
+      "pins": [
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__xnor2_1": {
+      "drawing": "sky130_fd_sc_hd__xnor2.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__xnor2_2": {
+      "drawing": "sky130_fd_sc_hd__xnor2.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__xnor2_4": {
+      "drawing": "sky130_fd_sc_hd__xnor2.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__xnor3_1": {
+      "drawing": null,
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__xnor3_2": {
+      "drawing": null,
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__xnor3_4": {
+      "drawing": null,
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__xor2_1": {
+      "drawing": "sky130_fd_sc_hd__xor2.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__xor2_2": {
+      "drawing": "sky130_fd_sc_hd__xor2.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__xor2_4": {
+      "drawing": "sky130_fd_sc_hd__xor2.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__xor3_1": {
+      "drawing": "sky130_fd_sc_hd__xor3.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__xor3_2": {
+      "drawing": "sky130_fd_sc_hd__xor3.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    },
+    "gf180mcu_fd_sc_mcu9t5v0__xor3_4": {
+      "drawing": "sky130_fd_sc_hd__xor3.asy",
+      "pins": [
+        "A1",
+        "A2",
+        "A3",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+    }
+  },
+  "drawings": {
+    "sky130_fd_sc_hd__a211oi.asy": "fb9b4f85a451c65a1b07e708f653cd0f4c628636fd6ccfaeaf68a88238201943",
+    "sky130_fd_sc_hd__a21oi.asy": "8c90764438dfaa1aa37cd1fa0d0da5de2e17e26eb3d3737c1e88714750a381bd",
+    "sky130_fd_sc_hd__a221oi.asy": "f066aaadde5789cc516a374af87ad25a4ee9e5cfe1a0e5d13ae79bdb1d82f40a",
+    "sky130_fd_sc_hd__a222oi.asy": "64914a661f4651cfadb6a2c5f9d06df6ceb122ef553375635af37217d78c9e90",
+    "sky130_fd_sc_hd__a22oi.asy": "8e2ae69f54ddae089ff7a168165352deb50e16008b45c4a45767049e3b2e554d",
+    "sky130_fd_sc_hd__and2.asy": "e66b55ac249d932bfd93f6acfc91dc443444f02b9c520aa7304cf591cf45808c",
+    "sky130_fd_sc_hd__and3.asy": "a9ac8ca6723aae5933b4d529b47c68c210fd9458a23ec849a5f168eada802fff",
+    "sky130_fd_sc_hd__and4.asy": "ec03bb89a8abb5276d0bd90dc5eba64ec59eaeaf7941edf3622f4885f5e7433c",
+    "sky130_fd_sc_hd__buf.asy": "1adf5ef7636da0856d19b06426fd93df1263fb9278b248a1bdacf7a05b653896",
+    "sky130_fd_sc_hd__clkbuf.asy": "5673438468ab20d237ca6c245c6b0b1c28b94b0346b7f2774fc9aaca05efa373",
+    "sky130_fd_sc_hd__clkinv.asy": "17babf63800090c0647bc9fbe552201895c5853e62ee6ea52361100e9af4e1d9",
+    "sky130_fd_sc_hd__dfrtn.asy": "91f4e848353453ac158c7f1e5dbbfcf54e7e68bd6ddf589614c864457f53e29b",
+    "sky130_fd_sc_hd__dfrtp.asy": "e80944b0b3b34b9b8c2a40e1254e0fa1f13fffb874951966878e0f1fd12472d6",
+    "sky130_fd_sc_hd__dfstp.asy": "ed13658171637c7a3f013b56f1b72fd60995ffa2bcc30c360af65d2401a88fe2",
+    "sky130_fd_sc_hd__dfxtp.asy": "0c8052b46cde2a9b392ada9753c748bb4d4d08331cf64990ae43784690b678f1",
+    "sky130_fd_sc_hd__dlrtp.asy": "dc05ca836e08f7e1e499e2e77de094fa98c4257bc3589518f4b397e75778f982",
+    "sky130_fd_sc_hd__dlxtp.asy": "f6cc8a57ebe2c4dca187328c69613506dcf02af2b3e8f1c385987c9bc13b5d14",
+    "sky130_fd_sc_hd__fah.asy": "fb8fb6d4e655adde927d539924a41c397b38a36d3b92d30a2c273a0323864627",
+    "sky130_fd_sc_hd__ha.asy": "0cdd81c2bce9928a3e147436bfdb9ff13a5865a7306a5aca71c5d39fcaf523f6",
+    "sky130_fd_sc_hd__inv.asy": "752e101c4249ccad619b23f9af4984b44caf65dda94f87b13ba30fc81a05c8f1",
+    "sky130_fd_sc_hd__mux2.asy": "3fa7d5e051418de8aa7b4843ea1c3c61bd93b57b7611fc9bdac23cadc8dd9cb2",
+    "sky130_fd_sc_hd__mux4.asy": "8d333ee4d9ad261da77362b342d4e28c539b83c3b192a3ee0609bc0980faad2c",
+    "sky130_fd_sc_hd__nand2.asy": "7d55412ca667db629f6c3fdbd54e049aac2f01df9447c970a93ef803df38f415",
+    "sky130_fd_sc_hd__nand3.asy": "6ea0870ec278fe7580dc8944850429709c2b8e3162b215b088ce4fcbf3f93dc5",
+    "sky130_fd_sc_hd__nand4.asy": "bef7e7819de7d7a734689a16a2374134b2ed673dc0b248b8034a5ae132c20fdb",
+    "sky130_fd_sc_hd__nor2.asy": "afa9fe4008ec9eec601ffe9de7b039d6a9086f7942a1af27dd96db3e2178f34d",
+    "sky130_fd_sc_hd__nor3.asy": "e1cf18b81d53a85c6401e75724b0716163058083d4c7dfb7bc9ac166bfd1c911",
+    "sky130_fd_sc_hd__nor4.asy": "6903a7074c9249d8eb91a453aac3e7e3bed0edaf989093efd4df441e8fc85d95",
+    "sky130_fd_sc_hd__o211ai.asy": "fa26e2b5103f85dcd93221e1760f0a6c59dc5e99b07a2b12d7530a820e2355f4",
+    "sky130_fd_sc_hd__o21ai.asy": "4c195be95a93b0e67f0a65f3316f1c9ab1a692b1d9a032f02a35aec51b107a51",
+    "sky130_fd_sc_hd__o221ai.asy": "e26094cab4b2c6f113a6861d91e5d0fb435d9de7b71e037792d084350e68f6ee",
+    "sky130_fd_sc_hd__o22ai.asy": "e30ecbaf92195a7f13046cf0c3b6a747a454ea3c81d1cf01842535858aee462d",
+    "sky130_fd_sc_hd__o31ai.asy": "921e9d56a60bddb8709831d54d4ee156217534cf5ef87efcf9d984e030ba69dc",
+    "sky130_fd_sc_hd__o32ai.asy": "cbe3f9aac76e0c7999c56a4962af2ad3016b6f4f55bae816a7897f0fb609c197",
+    "sky130_fd_sc_hd__or2.asy": "8f22c4c7ffbe6630219631747cc5d10d5beb1a9d609fce52f4306f3e270c4cea",
+    "sky130_fd_sc_hd__or3.asy": "f5e6451c1f3177c2cac62c00d83679923518ff5de96323cb16a668f01c28a8f8",
+    "sky130_fd_sc_hd__or4.asy": "25f9dda57d2c24fc67698dd998467ed8f6a3094395f0579655c898ec3db67427",
+    "sky130_fd_sc_hd__sdfrtp.asy": "7684c4b33f4a8d5fcd2abb93bf8416e75c511931e75afd8b4e541a3b14561929",
+    "sky130_fd_sc_hd__sdfstp.asy": "68120192f01294cabbe9a1c64883c3fddd247870245269a2b866c31191c9766e",
+    "sky130_fd_sc_hd__sdfxtp.asy": "10abae85be0acd071f01b36de19908135823cdeeeddb03f8aa5cf152f7560aa9",
+    "sky130_fd_sc_hd__xnor2.asy": "9f6db931d9615dc02f7466dfb2df67679deb21586678c62187e28ac6623844ff",
+    "sky130_fd_sc_hd__xor2.asy": "6b367cf29cb14c389fdcd823741ee2010a69dd1f38c9b31c39411cd4ed2af72c",
+    "sky130_fd_sc_hd__xor3.asy": "9570be21aee59df4faf85e057e69fec72df5aca03e1dad0a696e0f92b4f231fe"
+  },
+  "outputs": {
+    "stdcells/gf180mcu_fd_sc_mcu7t5v0.lib": "84d6e15b161772c9fae159b5c0459e804583c9b093b3ea131656b0b01b46be51",
+    "stdcells/gf180mcu_fd_sc_mcu9t5v0.lib": "ee7ff91693a2f7a29519ff7e274e9774d6aedce1317994de37ad8c4aed7914f5",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__addf_1.asy": "d0cb1e39960f0bb4a145fee6833b0b566f161b6b896d906f86e2652ea35024bc",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__addf_2.asy": "9c0494940a6d15e468d0d4a6b813c7b9b602ba9f16f7645d2e51dab1ebb6a738",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__addf_4.asy": "2614097cacd3b693ed8c35b0f93074bfdc4d73973cb7843b486a4aeac3d4d6d8",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__addh_1.asy": "d522ac0995bf5758b6e8423325f957054c08a51fdf52c65be731269be6d847c3",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__addh_2.asy": "f9e477ef82677ce59f28697385a0d76c8d209727c1fc5be394fd80c1f2fa0ebf",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__addh_4.asy": "163a08f5da6f0cc7f5da6f55589eb5bf06be25659c5d7b827a1953e9a1bf079a",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__and2_1.asy": "3b7a454a659193a21076ac7981f4784dfddea03dcf372040401192ac250d717c",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__and2_2.asy": "2b9cd7ca8b3b24f842af720b1de7d9c9de72ac0dd5c32d109957bc4bd0fdf2ac",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__and2_4.asy": "b05608505d03a8cc4ceaf78bd765a4b5a9d83c65a357ce6e5dc3a5c9cd3ebe82",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__and3_1.asy": "22b2bca9c268f85445bf1f058bf09c71f37d3fd4fe237ed40e773fe3e3b6a51c",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__and3_2.asy": "9989814893b212f0657b627fcce7a67de99cb535ebf8bcb457f937c957e42f8f",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__and3_4.asy": "295dbee53b8d1cbf425036635071e436512c526ccd2139b747a1129481500e42",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__and4_1.asy": "e53b51f9341a77299cfb527d21fb43b1855237b5f8165a6c7e5b8a0f12172e2b",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__and4_2.asy": "493f835fb38861528f1b492d30d029c547a32da25b81e6a8056d3a7839ff254d",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__and4_4.asy": "39966f485a9ecff3325a651f8bd9b7cfb5d6be46a81c6acb677d3a21705bb442",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__antenna.asy": "76cb972de25c3ddfeabc941097b8dfb1fb849567ef11b2fd1afd0f96b8e4f2b9",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__aoi211_1.asy": "53335898e41a0a8bc35d3a8ad3f9663c457ba73b06f091274e982d079982689f",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__aoi211_2.asy": "b143aa83efa1ab9fe79c05ecd3ee69468cabe4b2a23203e81d9af2a7e2c2837e",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__aoi211_4.asy": "9d52360277a0417076b769d78ae60c26890c6067314e5264dfc7bce22339e862",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__aoi21_1.asy": "791943ce18a3ce0333b83b93ee9f44a7c0c7638cc7aa58dd61e6fcd56ff4f2bd",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__aoi21_2.asy": "22612c403f0d347d0e97454ad624b21e8524f751d8ff0f5f6f9f6321f1f06a17",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__aoi21_4.asy": "0e11cf43125877212d98c944765cbe1b691e82295ba78048ae049f07f178190e",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__aoi221_1.asy": "fa64386a2752a19d7b230f4d02ec3f5708b87c2ff75826e30a61bc511c81c022",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__aoi221_2.asy": "b57748939bb3fd5685fe25c46b9552b70c0f52c9fb8b901231a381d88f7f883e",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__aoi221_4.asy": "a6f163bd4758c5d415ae0de1e63e8c2db2609b8e462b759d66c83a9b989908e9",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__aoi222_1.asy": "de2b488b16e1e8a2903275170bd21f9298ac498d5af8c679b205d7a6843c7d70",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__aoi222_2.asy": "05b702007a69d4e57cb1dcb262bbff377a7c3c239924ebe5e04f04c58cfb7587",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__aoi222_4.asy": "08df2a7a42fba9da7157d490559bde2e47c9bbd3960eb2c204cbd076d0591542",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__aoi22_1.asy": "72078dbec6dab914f93deca20f64447efc5b0b07cc7a0ef88c302dd86560d8b2",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__aoi22_2.asy": "7fc648e40f709afe911258e9545e48e4860524a4fdf4eaafb9c964cf4838e28d",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__aoi22_4.asy": "5884af918e29e7d95a6e0080c77a5a54b9bcbcaa45a9322dd875348b0f5a3d91",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__buf_1.asy": "591aea584df899f942d69cc5eb534fe7086a2226a2032710b77a4c18f30a2c20",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__buf_12.asy": "8aef2e28649669fba71130991e789875cd03520f4533183ab5a5cc728bace3b0",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__buf_16.asy": "c0422a250ce8f9ff059320ad34aa5ba74e471b3bb3fa0368e4e76ee28d360613",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__buf_2.asy": "e852827e46c8e9f30dad2e44549dd323cbd847945d555a65eb9e976de1bc61db",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__buf_20.asy": "7678550c1bcb5da626317863ba4a6b670c88d3c816f2fc8e59e2f9d87e182d11",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__buf_3.asy": "28e8a2be34107fb976cb93cc21a18009e8d6c6b47a3e6153352d174080e82847",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__buf_4.asy": "b2d5f589a7defa0658cdb5b961dab862f17f3e312da58162155aae0346ca1fdc",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__buf_8.asy": "444c3fe6a436882df87b29e9cd94f0652c5a815390bb1006e632db360a7715a3",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__bufz_1.asy": "9c840ca5ca2dbd52236bb924e7c076ec6c13bf580662901ba3daffd8c01a0862",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__bufz_12.asy": "5dadaba07d7d58b57b2f0c508fd7b4f50efa307c2a591209b528b7c4fbfa30b8",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__bufz_16.asy": "10b84c0b5ad4caddca9b205e6896fff207bcc4106e2e9eed6b2f98793ccb657f",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__bufz_2.asy": "60fa1b0f2a7368a22690e184618e437364f9d0a56756cdc667ccc60e2d82053e",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__bufz_3.asy": "777558a8b1e153dc9650c8b3ab86710e71de66a4bcc920bf6ab9f113b58280e1",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__bufz_4.asy": "d60f6c4b3916146519ed2d64a162130aa57c51c16f4da83d17421b0f0fa859cc",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__bufz_8.asy": "ac77b64586225bc7b9be5193b4fa28f518bf466146b98710d44c1f77cbdccbd5",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__clkbuf_1.asy": "3fa19f8563128848a51b8197f0f145146d4b409553399eaf6c41e6f8e5cb63d9",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__clkbuf_12.asy": "a6b3eda0781ee4c73a98050852d0a1b41c616790011455e938bed165f531303f",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__clkbuf_16.asy": "dca05ebc3db946d4b95a0460bd0971f8c0d2bc8cab3501c48b93599ea7350905",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__clkbuf_2.asy": "10a7e337e5a27b8f81e36b9c25bae1a61c9219a68023380b92944f66a7af6d2c",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__clkbuf_20.asy": "47b1ef8bce3255ae30f0bca39e67c3b77790c54980b86283dce4ce7cdfc6badd",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__clkbuf_3.asy": "69e83d5b44b0759d7027c78649fe642f908d207d56b144bb1b6d1e4ddbc1f148",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__clkbuf_4.asy": "eb3ed0f3c7ee2f164d1341d2d9dfd328c72e1d2e20703fde0e34f83b39c5fae5",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__clkbuf_8.asy": "46d7da77d75f902df35ceb4034ff52f2393efd6fefaaf067b14fb9b150f50110",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__clkinv_1.asy": "1c08548edf5a9b20f0d76f3075afdcb651223fe7f9a83c20483720f9d84aba1c",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__clkinv_12.asy": "419ef0fb1e8a707696c2fdeb7e72f328e6799aabec9778dd525fdeb826b7a744",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__clkinv_16.asy": "4115e6bae9682f38ba08298f983b820733f09c8d83a101f044d83b56b44fed23",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__clkinv_2.asy": "a96e6bfaaf970987dfb4d0e57130f845a652ee71ef15ee90bfd1978a6b8f3ee1",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__clkinv_20.asy": "4d0a235a94e1c630e0bfa8e93b733a18620533410a5970c620ef93a63710bbce",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__clkinv_3.asy": "b3adfa0c26232ceef52fc364f038f47ff892a6a6d9bb29a0a2c2a2c748f95788",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__clkinv_4.asy": "dfad54988a43717aad2406637ae9134071e7d44234cee18b522609a5287909ca",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__clkinv_8.asy": "935836c7d20a964aa63f8e9bf7e37930a38f7e50b0b2bba9ff5809b6adc884f5",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__dffnq_1.asy": "51253ee67f1889da2623d7b4d7bd54761f3075e679224d84092d61c7c85441ba",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__dffnq_2.asy": "20aa2d8d86b52af374f73a939082718f59a27a8cd737d030f41786487b6c0ba2",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__dffnq_4.asy": "8d305c2dd5f0b8fb958723ab3c9a8b1c4c1642c039d8af98ecd5bec26db39c6b",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__dffnrnq_1.asy": "826d7e838fcd1f61b723f7ac0057a8245c0b3aa71c280d8fa6d3c5150a0e5662",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__dffnrnq_2.asy": "9c2d2ff3abf2ada6cd6347cb36397bf17128c392827f09e9d474fcb8bacf09c3",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__dffnrnq_4.asy": "95350cdf47a067e536562cae93ecfd00a4b42dcbe844a8bc7cafc385c987537d",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__dffnrsnq_1.asy": "a2e15bb757c5ecf7224c189e730ff33f46bd28572dc9d7bc4642261c74bb4d00",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__dffnrsnq_2.asy": "de0ced0a8b63273cef6a5dd8ae4cb85ffd424dd28940201b0e3b18e94082fae7",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__dffnrsnq_4.asy": "efc9e422f21b28414c1d7bd76cb8cc7c5f46c7c33755707ccc32552fe9839cea",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__dffnsnq_1.asy": "2749c8082688c7205687cfb9561a6d0c0291303d82d2f7808432b4b3ec89e0c4",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__dffnsnq_2.asy": "e6a79cadbd751c87fb0d38a39db72ada8579133556f382fdecd609e08ccec6ac",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__dffnsnq_4.asy": "b3afca2782bfd260349df2b24a1b91909278a92f423602094bbabb63619cb34e",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__dffq_1.asy": "c987c61ae208df491dafcf1272ecb3f564bbbb9caae4ee092b7bd563ca0bd85a",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__dffq_2.asy": "5b743c54d9275413713bb42766a1f2ee1a50e8f393f1842e8726d8398b09c1aa",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__dffq_4.asy": "3b982bcba6b3d893342cb0fa043defaf733766f1d63fb0c3026970eb98103e3e",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__dffrnq_1.asy": "3cd04f46e06b08d2f86cfc68674c727d0d23d90caa838548e26bf8ed32f80f09",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__dffrnq_2.asy": "31c3fc9d899e4e8ccb6402ff3f308deb70084756325a505811c9817d83483d41",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__dffrnq_4.asy": "7564068e5ddd650c32e907c1fe2ae976f84d72cfcaeb53fce42ab86a3178290e",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__dffrsnq_1.asy": "e2d0f64e9373635223ad06b6f1cc86dbe951d660e75826f900ef89a750329417",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__dffrsnq_2.asy": "7ab940d7209106acee8086bfd67a42057327f95c77ad1813c0ff4a4887c45d5e",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__dffrsnq_4.asy": "62d6203e1d590af0af8658f31205b63cf65858e7294aa0717e6a3518eab487a7",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__dffsnq_1.asy": "e30e62e3c3c3028cbb600f01f6f2fd14a6eed32c2291a8731797fd9a44818a0b",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__dffsnq_2.asy": "d891dcf8a8664d0adc47cbb693e0080737687a418c5fd33214df29d7df834ca6",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__dffsnq_4.asy": "96c8b39e1d43ebd3ebbf5b38a5e0eada50af656a3e65eef3ccb0db56a1106fa4",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__dlya_1.asy": "93df872cbc2ead91e1204d2df2f00d6e466c66014916a349f8fe9b9776753be2",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__dlya_2.asy": "78e6455a94da4780b6f0ade6acaa04f9feb01444f8cb4264646b3de66a0a7442",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__dlya_4.asy": "020244f2b2a29e8e79a43aeb83c3ee573a392dbab864e6fa752b808148248b89",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__dlyb_1.asy": "74c53f0790a644b78c23b840542d3e3f37b5f993ed2474888ce00b9e249d851d",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__dlyb_2.asy": "0008b9213c816b00f3dbd8efed41b316aa0ebc8a7a5f3a3bbb6fb0ee6325d386",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__dlyb_4.asy": "f127c27c5a458ad3afd485d762d6b74767abeeedac4028860f8eda0a59369fda",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__dlyc_1.asy": "2250679021295ca5cbff1347bd14d840aee29ee0a987e0f4d881984ecdd7fe99",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__dlyc_2.asy": "06dc0ed8aac865b0c725f4a874333e5f358e0e9119f581e36d7bbc6fdd25390b",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__dlyc_4.asy": "6de963cb29b0ee1a2f3f33a6e8323aa7711c6144a2fb36ef01614fbc6d498fc1",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__dlyd_1.asy": "207d802d95fb8041ad7b3926b3d08eeebaaa4750f1a9ade36bde433042344b9b",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__dlyd_2.asy": "4f58e556a7c916136df28ac7c6c95fb7ed0b9e602070c3c87cbefa66e7fa7b24",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__dlyd_4.asy": "ea4cd6005e20c01deb7a3d6d63e29a65dddb1938dc1b12474f808eb7c05699c2",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__endcap.asy": "79c25fcd38d3a6744d63393518debda1e0897c7021345a7a3561839c9919194e",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__fill_1.asy": "30e126025a11c17fa20b9abeb2ddfe5eb101fd3823192ec4c3c833cff9b7a1df",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__fill_16.asy": "e1cfc39d9ee49a96798aaea0f33b99e7f589952d1359091ad512056652576781",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__fill_2.asy": "18e265469b97ca55841b2a6dc37c81d9ce94dff1dfe054292dd18266f8f2486e",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__fill_32.asy": "0c9e3ba4b48b31243602948161ef9dd850989561dc4432ca73f7792c7b951e22",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__fill_4.asy": "826f1ccc900bdd2777ad65dbc8c97efc53a1d9a6cc4d0263f554f31fe0b41786",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__fill_64.asy": "e9389fe2ac3eb6b99c4463d403fa1444954e26d268ea2fe3bd1439a497fbc675",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__fill_8.asy": "962ee44f42b21f88baef0265e151544efadffbd195c60d39ce5ba6719e952907",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__fillcap_16.asy": "cba44b26541952053aa0608cedc205906184403f893a8bc186b6cd8926b7e54c",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__fillcap_32.asy": "52c35aa59c962cb5301ff14c2dab18ed2019312938f42f193ce36fe6fa9a0d47",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__fillcap_4.asy": "833cf9902420e296c33f6cd10a9fb668f57d72fc263798e385232ce020256d6d",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__fillcap_64.asy": "865bbda3ba0de05cc54aec555b1677eec43db64dcbb9a999f623326659c70338",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__fillcap_8.asy": "52fdcd426cb34a1eee04924a9f5f92838f44f3bc86c989aa55e9f497a52dee77",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__filltie.asy": "4d50af83aeb776c097659432e9eff4807818559a7e46f4f8e11d6a7763126450",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__hold.asy": "bf49bc83d570232391113667f49e3cee8d29cdb3caf6a3a90ae297f3d4558314",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__icgtn_1.asy": "2ea6089a13c58f936fb9debb429622a4054fb00cdfd3990d5546281e3d545b77",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__icgtn_2.asy": "3c0c46b2a32556cc89d7f930e3eab317f7fdeb9bf3c2316486a01389b3a64ef1",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__icgtn_4.asy": "918974c9bcccbe40910a35337bf363b70128bbd5f886a8e40b2f3bab378fa976",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__icgtp_1.asy": "6c6e5a3d190f6a8bafc8945b758f9c02d15592aba51ad9e63078245b867e43a5",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__icgtp_2.asy": "074ae8ff534acdefe8dd8a4fa62b19fb7fea3027ec35403555eb47d372c44fb9",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__icgtp_4.asy": "ede96609746045c86c0cb02fcffbf8328a6e4099d01122d528368f3e9078239d",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__inv_1.asy": "290a707c4413b1aab5115f304c2463105294f9ea9e8fc702321b68188b63c498",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__inv_12.asy": "218a53a2aa152cf72f6368dc0698964df86a64688bf6dcc95424279f642c260c",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__inv_16.asy": "695ca64858e42e859457152c157e1cd5158d83fd0a406e715c83e577d50059aa",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__inv_2.asy": "5b3933a4752d9fdad15dcc545545b8b030ca96c3095fc06f906afbd47f62acbd",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__inv_20.asy": "24eb712dd3dcde2681d48c82b31a615765d7d0a43a62c8770cf4ec19f029a4a4",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__inv_3.asy": "e28785f45cf903c4841efaf45f80c1532ceea912b6f06493bb573c3f4da464d1",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__inv_4.asy": "0495c55ebfd3b39848fbca87eb74510f1eb0a890067e0b48df8fcb3a40cf9c23",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__inv_8.asy": "36fc91ec4871835382070bbe6161e8de2828546b6fc3c0e1a5da963f97b36553",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__invz_1.asy": "c7555da5a37a88555fd1ec1a4beb6d912a22ba8f518e92353be08ba59e279d51",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__invz_12.asy": "e95c06e2b56189168c301ef0877ffda37f11c8eebab602625905e0c06f960ee6",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__invz_16.asy": "ac46396c694732be732a42d102c3aadb24789c144f7956d5590fa6266a5475a6",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__invz_2.asy": "ce54457683ee6ea759f61ee9fc0321e324b3b70df863b46f5df4b0a59969ce6b",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__invz_3.asy": "3f52674bda51ed55a8d210913252a0e59ca47aa3fde294295305cfa720094f32",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__invz_4.asy": "b4b55f2c097aa9d26853bedefcf8a341364f92010fc93f11bab589806496ba9c",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__invz_8.asy": "f663c56902395d1477acbec14df3ff8e7173c38d1e005dffc91529423d303f73",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__latq_1.asy": "3dc2763e7c799ac8db640a4ac5d08611aa6cb7e2e8deae97e3f8a5c6ef41aac3",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__latq_2.asy": "f81a6334820f20289558942a88638402745f6310cc4d368e4abd2a6e411af3e8",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__latq_4.asy": "13b95f1d78a8cb9b20473a36fff81f5ac8eb719a39a04a7c555b4b618fbb514a",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__latrnq_1.asy": "4732975d25c1fe600730c8267a95b9ddb5a5e870837659caf89d3809464919dd",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__latrnq_2.asy": "832cf8149e38cd6d5e60012b8e88cc9fb912d9264922fb96a500bafe9a6739b8",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__latrnq_4.asy": "58406b257832e181114589a7ff648dc55ed5615da790618a3e0ebf4a599502d8",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__latrsnq_1.asy": "1d7513434fb0f55ebee3cbf354fade5d37d351910466e9d61112872a7baa016c",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__latrsnq_2.asy": "22a63e3b4c0d616437bbb7ccffdd68e052a69f4779c40630409d93b5fe45848e",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__latrsnq_4.asy": "750259deff20a0ce861a2476fa25fe541b7c4aea366b382858331617480f58c8",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__latsnq_1.asy": "1930155ab643427d0a9b82af763ef747493d136d1af87bae4c50686662fa57dc",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__latsnq_2.asy": "d36dd529f774ea3eaab4ebae42a520e4619afb5882977afa61c0bff361a179a6",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__latsnq_4.asy": "d48f83dafe1ac2fc68edc63dbba6aee8943c6fdb1c9abe0da7cb21e34cafd423",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__mux2_1.asy": "6108619e12d5fe2aafecc685321d39e463ce49a18f23108f0d0f15896ec0314e",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__mux2_2.asy": "c5af900516a56a8a9e6686d7bbd534c19c119b6603a6dc12159896d7df791e82",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__mux2_4.asy": "e594b55cf3ed36de79714d29f2e7e63e98f9a9b45ce656a2c919d75c30513a73",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__mux4_1.asy": "90ab9f60dd723ece80e90cc6a452c090ab293b031822fc50e8f003065d9380b7",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__mux4_2.asy": "bc5dc846a770378bc9557a1b4a0ee8f2ea68e4494d4b9a33094d27bfa4b01b4e",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__mux4_4.asy": "2666a39f9ae531db652e99baafd29bad07c518a4c45cbcfec2c5d358ced1b789",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__nand2_1.asy": "330fc4357ac10452c1d751baec62d25998169731423983e9a47897b1831a44aa",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__nand2_2.asy": "49f3cbc3c3b6ddd1206abbff7c95d1ca54c5060ec72dcc7c0dc01977cc37828c",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__nand2_4.asy": "0bd92c21a189c4b4d0a2dfe835c6031f3ab12a7c844bbac5c397840853d2df76",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__nand3_1.asy": "50a707574b21c74a408e0809340e912af2260739784cf465f50de0ab463938cf",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__nand3_2.asy": "b33af3731ad32b4e5568b330b7ec69a9dfeb6d04ab66f992fbe04423898958dc",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__nand3_4.asy": "f8ece93ce827728d8c600aa6021bd8b487e8a2e25b13c974c81023d6418cbd6c",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__nand4_1.asy": "1f1555a5bafb2af0a9a5ccc5c071f0aa6267bd094c87a9391778f266611df8f6",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__nand4_2.asy": "e9a7c3ba46c49fde22279797786f4509b3cf0420b007eb762986d541bfd9eaa9",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__nand4_4.asy": "c284723935313429c6f6899609f92bc073c26e660324bc2468a4d3ab8b886ef9",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__nor2_1.asy": "9b031fc630f8592b6085b6bb3c3ef1fc5f5a822aad1d47d9a66c0e46e9fe372e",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__nor2_2.asy": "b1cb4c25317af37c7439c2a636a1f8c64f8adb533e9a4364c289baf4dfd7dafb",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__nor2_4.asy": "604159c312ac85ef61e3d40c10f7b49c2a4a7af6c4471d5212e037d625798d2e",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__nor3_1.asy": "e9a6de93c5a0224a2924ccc3bf9beb484eabf785cc7929ead1ba074619714378",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__nor3_2.asy": "e321dd0b97dcbbcdaa6daf703bf4f1f8e915f76c7b1b83dad7d8902f2a6ec156",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__nor3_4.asy": "f353f84b52f65b58869479a305271e4288f8d4c570b5194e59de09207e34943f",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__nor4_1.asy": "e3e8d3d6b6e944320b1b078db51e2f86becd86ec25b0760a0de4d265e29e0728",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__nor4_2.asy": "af7180d1c0017d9fcd9c86e45bf45c3e4e5a070aecb8075b6d2cdc5ea179c4ac",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__nor4_4.asy": "396a5814ca358e977213287392c325a65e3f9904a9df4050cef2641900280419",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__oai211_1.asy": "ef99d42e4955a783b49f6086d8d19eccea7f32c3e6c91ae49af614adf4b19e55",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__oai211_2.asy": "1a80f3ac1cc8adcc7b96fd37265df347cb558df5550779a1a503ae60a241011c",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__oai211_4.asy": "599880234ec0a8994f43a4cdd1ded57bb3e1f1ca7d1a54f70c7e321726f45eaf",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__oai21_1.asy": "0cbe51997186c5b0880124c4c4e5c4f861cc026ac7f762c50b598687fde4fa58",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__oai21_2.asy": "9f896df02213bbd6d106c7426f5e1c1100faeb963dd5ea5eeeb4691361d876e5",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__oai21_4.asy": "0d36c96c3e0246e5e15c9814f3467356f7d44ac63f89a434831711c0c0d48572",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__oai221_1.asy": "e45d981897bc548a7c6b19214baf670a2c73a44cc036d5500aac97b66c7375ac",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__oai221_2.asy": "8799c1c7ec47710dbf93e1d0dc0b085e8d55b24ceaaff2eaf0c854f57c8fdac5",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__oai221_4.asy": "d1ea4105f4c902e5e12b7f0bfb2acc82a0f6dafa71fbae73113a89880a6d8bbd",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__oai222_1.asy": "7f2313da83ca650d6bc32f05ad302b0e3a1762fe585fc23385eafa084e8dfc6e",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__oai222_2.asy": "81be6cd9c01ec8bcd369f0a9df036b1c1080bd47f8d312b4c7b182ef8ecd90c1",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__oai222_4.asy": "a63c66ea768c56cecb50c3d377c7d2954c5fabc6ecca81fdd75e7b0340079590",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__oai22_1.asy": "c7c22d29a8137a45090ad621da257f71a85ce0c5f22742d63089ed5db77f99ec",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__oai22_2.asy": "06cade0aec8ad405e0b5f20f098f272d4d2d145ba98dc595e0143c3fbdc5e3cd",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__oai22_4.asy": "47e1e8feb8584dfa39d15907bfc471d18a77b80a632e1e261b781edc67de901f",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__oai31_1.asy": "b06a2a9d7092abcbc0f5d78a6cbe44e1caee594f90107377d0097e55380307e9",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__oai31_2.asy": "8e7f51653869c212ac23f94705a4ef6b4cec6be1ce819e361b4755190c67a819",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__oai31_4.asy": "356579d7b00a2394e7b694de0693cebcc3c8a749155c76b4caf9a37cf746ccb8",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__oai32_1.asy": "112ecb2346ceab705244af40ab9f9cee3483975ff645b7481f0c6469e2b72403",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__oai32_2.asy": "39b64a46467f70e1a1bebb74494a2f51dc55127d784e5aa4300de5f7fe71b8d9",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__oai32_4.asy": "204e4d918e8f5b3e004984956a38e03fbfb35c5841431f3e076cbfdd8bd8e9b0",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__oai33_1.asy": "8bbdd87d34a9069e91bc8b84057c606afa7ddc02d57da4d15ca8b941d8bcacfa",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__oai33_2.asy": "fef98b06e4e4e5c8fa3e49664e932deb372e4a27d6cbf435df1371afd0fc6ec8",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__oai33_4.asy": "c6e4d322a740b7b06c2a46b4cc7824a303c5c9dc0e0e137eb7993c8a527429ab",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__or2_1.asy": "e182302135b16b6157046f5f3803e986eb18229209a502aa6c9afb83a8cca5aa",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__or2_2.asy": "15fb1bb2df263c756731effed112364a6274dbd40ff0f1a1b28a239b6df639c9",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__or2_4.asy": "1983059de08fc0a0d704b339dafb7c15ce62b9f4da9c2a267623101a2888becc",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__or3_1.asy": "10ee8c2e5460b0a03c1dcd5f410eab10a9b2730ae7d65fa42ee9560e8e09f0d0",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__or3_2.asy": "4dea9da525527b1b4ae9db3a1275b657cd72e7c8aa4660726df96ad06dfe2be3",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__or3_4.asy": "297c327be52484f1b8cefd1d0a52529fdc3db3607855af92bca5ef295e346f4d",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__or4_1.asy": "f5e5ba016bacddd3b1b2842a453c27c99994f8e4c74a0944aac68f8b33219bf6",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__or4_2.asy": "157a0eb42cc24d4978c51db8c21b186cc3bd949eeb645983a7fec91f6ec8205c",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__or4_4.asy": "e90d9ead0d36be9af7e2b36b2cb26d9ced39d17f8ff7fe271409cb8789e1d66b",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__sdffq_1.asy": "ddc3377b0860acbdff47984c57ff4563867b128de958f76ee0f6ee3b43d48bb9",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__sdffq_2.asy": "6c84fb65a3934f2b73c1fe7b9db95dc43da7a6b84b179aad3b8813ffa9b9c5de",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__sdffq_4.asy": "0113e5cf40d36a23143a018d09d806d22cc51110f1d904d036f61b9d9848d041",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__sdffrnq_1.asy": "2a875ea0abbe6798a268b68694e17e9c0bd9d8d8665736c1fe3f146572649cfd",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__sdffrnq_2.asy": "ef9105b9c144a03c7c144deced6cf609f4678506de5c2a750fa672d0fbe2f1ee",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__sdffrnq_4.asy": "09eb5b3f3dd003c77d523deff0804f30b8b501caefd755f71abbb4a02aa43401",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__sdffrsnq_1.asy": "9606b60b8b775ede1118c07a6730adcd74fa2759738c1842faf2523be682b609",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__sdffrsnq_2.asy": "4202c5033e35630002c10fb82c983ca5df67f72258b90b6a3d7757514b4e7a8e",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__sdffrsnq_4.asy": "9c65d99bab3f22ea2542290146d28028d19b4234827d95fb5a6d6586960830d3",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__sdffsnq_1.asy": "2f17e22bc58b57b1c78741c1cbd3fe5a4fd2b600383706c86941681aa42066cb",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__sdffsnq_2.asy": "13bc95aa86fd467382f5d9fc2f4ca7931a9de951b569a550df911c5422d9e2b2",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__sdffsnq_4.asy": "4e6cf870d0f74420c4bbcfcc119462f4364c8f6003a984dbbaa456850eed7f27",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__tieh.asy": "5c5a51074dbcda54b8da52411bf37894463d644f360f4f56fc0be7bf1ccbadd8",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__tiel.asy": "e9a270488e5061ee0cf5a9a5e7809dee6cc79e308534a65c466873701b0ca0d8",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__xnor2_1.asy": "defddd1d3a00a5f0362db2dbf42732ab420c58888ff2aa7264bc293abe79f00f",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__xnor2_2.asy": "2a8783547ae404c702bacc677274a7ccdee537e45cd1de366db90e7bb60edf28",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__xnor2_4.asy": "db04dfa6bbf60231aeb091b43a8ffb80c8cb25e5c1de17a2fcd13162fdafe685",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__xnor3_1.asy": "9197121a9c9592c82a74764f493ea064fd4696086b503eccff7eebd1f8a3a67c",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__xnor3_2.asy": "fb96bed95984d35359dbd4e766fb5afd706e7b483ed65949a106ce16b89b7d74",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__xnor3_4.asy": "70483748e9b49b8f3c286a58f7fd8da570bd04fa06544deafa88eb0e0bff7104",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__xor2_1.asy": "701acaa7e7352955f4b7698a0c1f4fb02676eed8e25673c00c4989fee33a0b6b",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__xor2_2.asy": "842328103b79c539b75f240b0ef00e945762357e246472935a1bf52c94404607",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__xor2_4.asy": "5303bf7746f5202e7d7da436e7cfe4808da68fd5dfffe9a4f79ba9b482a5e809",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__xor3_1.asy": "b068605346df19385cd312cccfa34f9b5e27f95c4aa5c8ea4831754735ac6d89",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__xor3_2.asy": "8aeca67ae2fdd57c7bfe371b7db90f81e8912a789a422ce4ad7f5a0179320532",
+    "symbols/gf180mcu_fd_sc_mcu7t5v0/gf180mcu_fd_sc_mcu7t5v0__xor3_4.asy": "65189c1b5cbbe2c4064b046137f41f2ba3f0363ee89f8ea899cb712a436bfc6e",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__addf_1.asy": "96c79b6bcb33f01ed5a4f7d4327ec99e0969de6287b1f2248192745c3feadaf1",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__addf_2.asy": "4bd04b7f708126177b89933a64bd22fdc39abf847345ddfc75f6f006167d0894",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__addf_4.asy": "97dad8209b427abf79cfefd84839cfba4d7d790231b50d1c5eab6dd84c6ac6a4",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__addh_1.asy": "80f0aa3e9174fbe52d0a6f2f3e56dc835806c810333cd442ba498be6924c9753",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__addh_2.asy": "f442bfca55d4f6328f3e303fca46534217547d5b3d985da7d575ff6d1a401b40",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__addh_4.asy": "b3cf65c5f5d55e7fe5a49d23068f00caf0a85113699d784ef3a318f721c6fa4e",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__and2_1.asy": "e9bc8001e5dacb1c5fc288ff096abca771b73bd1085122cd6421bdd8beaa00d5",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__and2_2.asy": "b709bf622e9cacbc5656583954e9259524ab05a6d0be1727fb67099347b49b6c",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__and2_4.asy": "1ac30b8145e508e242a0fb20bc856be0027f99e90af320801e21b84bafec659e",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__and3_1.asy": "fb256201b397f78aa120d8754a6080aed44973b9119ada7342b571dcc7d4f2b0",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__and3_2.asy": "288206d704d1e3c6de2c7150a9b6181ec48813b94b680c1953fb855a13f1618d",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__and3_4.asy": "48acb4455f0ad571cb77e779763ad8af026d0d5886af11dc09edd46a8bb82131",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__and4_1.asy": "fcc7143e98322b73b2226a120f4d4be9e7bbf51d74d17969d920326852df9f08",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__and4_2.asy": "f8b2e6ef69f92e1c5471e600c62bc3756a415ed1b53e369c4be7ab4e18a0dc6c",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__and4_4.asy": "8b525a6def38d41cd5dde630a3f405e2638d0f8f47bd8e72eec97f88a9551792",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__antenna.asy": "e55b25a59d43ff4bdc375cf663956f7e41e8150f42e1c9b80febade5d86ab318",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__aoi211_1.asy": "8cd11469e187c7fa7d745873b4ea8169629365ddc6e327518bd73dc02d7bb925",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__aoi211_2.asy": "e36815cc646df83f61fd6ba9cc82bd40ab8d38b7bd51adda5b49c1267d516ddd",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__aoi211_4.asy": "cd3e4c228ed9e40d52ee770fead2ecd41b5feb9a01cc1ddbde3e5c1ab3152fc4",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__aoi21_1.asy": "56987d8fc7ccc0070e8d41ffa4ca2c4cbf805644467879adb1550432a03fc6ce",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__aoi21_2.asy": "b4f96acdd46cf9effbc3cefdda2a6d9ea27bd6376014a961328d0546b5682492",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__aoi21_4.asy": "c94c3760ae4024ea66d85fdfeea28cadc5ec9e19097771e2835a9d438072b9b3",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__aoi221_1.asy": "b0d917619b983b5f4542f138f16f6fba5c6b3b073764c5e9823ee4c4f9d3f32f",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__aoi221_2.asy": "fb5bb54d5ef6e381f1815cfb66715874b2e7408d27b07fabbd52bc0495fff2d9",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__aoi221_4.asy": "45affe6ab0efed7533d182261955cc8dd0ef9a8d6b22fad7337b5d59cffbcd91",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__aoi222_1.asy": "ab91b6965763e4df03fc088fee4461e863ddbea36093b2cf676acc7eddc48977",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__aoi222_2.asy": "999aea4dfa8d098693def7c4033853c5d69697d2d837c34cf3242ea1000c8a9e",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__aoi222_4.asy": "6a20eeb708a7ec4f09c48d96b23413b405f052b34116e6f3392f6387631ba813",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__aoi22_1.asy": "7604e43405627c7df99c2538113425a43bd564d4c143d48381b30f667c6c716b",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__aoi22_2.asy": "0d92f8ea871cd4dd54c353107281bf9974ee09bdfccfcee6be45c163ab01c457",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__aoi22_4.asy": "f4d0ae51c4da71b7f0bca516666fbfebe82c2358fe381a17d0e8b211adf71e81",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__buf_1.asy": "c4decc7731ee58e5a387c4e871fb011d594a93d30cf5a9c25536e627eb9a1936",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__buf_12.asy": "3fecaf7de879396b46af729106303c45cfae0694bdb57fe4fd052ec735dab8ad",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__buf_16.asy": "cba8548eb8cfee6324903d2569abbe54495bae4401506ab62e160ed33df483d6",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__buf_2.asy": "5c55f9fdd27416ad73b236ae72a0284130ea91850b8b3904d7c128dd62efeb51",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__buf_20.asy": "d8340bf01ed0cb8a444c8543b56f87a933c82a626bb9f9a592e24adf6bc58c81",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__buf_3.asy": "7605425ae25ead8af58e9fa15aaac34ace5371b60c777eb70d307b4b641d09f2",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__buf_4.asy": "b39f9ee0bd6a38a6fb358465bad22a4a7c2f3c675eaa558ad97d95d0cd132171",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__buf_8.asy": "fdd2de33d5d6e082642993868741630639d10ef4204e7eb187d468456e92ce0e",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__bufz_1.asy": "95078c80f15ba91c4face6da9af783d7ad0414db5711a90f17b02118003245f9",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__bufz_12.asy": "a4931c2b8ae467ad5d7b664d12e0d2b9d2bf586a02ba6aba764ee94fa5c5d72d",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__bufz_16.asy": "54426f2f9328169930ddc2c9ad4ac40c650e40c7873b2df398c4050a65ba0b48",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__bufz_2.asy": "5bddb75f7bcac94bba93dbdadb7daec058e492d0323b6401371a197f1e518506",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__bufz_3.asy": "a4f49b17c8c2259403e547f101184f109306f3a544a27633f4c5c59343ae5670",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__bufz_4.asy": "164bf00ca25c4b07dd242ca4162f00aa3460bfc069633b25b82e1cd2f600c807",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__bufz_8.asy": "6c8e4ce4bdbe0226b4f478468aedb1d332fb0a838f633b148f97bfd41fd57a90",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__clkbuf_1.asy": "654bef2ffe56eb26253d221c4c99e4161faadf81f6075e4b95734df1e7431a36",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__clkbuf_12.asy": "072607a40315d7c993b4640d6ababba5d97c6b9b845ccc823774564e391fd72a",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__clkbuf_16.asy": "0fdc085340660daa0db40a3213b14580a332da9a1b9f776711913dcb44e5e3bc",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__clkbuf_2.asy": "a7d1f774c82ecb0998eace530262ca8358c24df9814d9be074db5a077cbe0330",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__clkbuf_20.asy": "20fadf7a6e972eab144ac03531dff2445c3918121a3aa245accb801a9cd45909",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__clkbuf_3.asy": "0570511ec6d80bdbb6b6546eec39ca80401017083c444f5d9e60af5d1af43c61",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__clkbuf_4.asy": "874720bc8dca431eccbfce9cd32845e1cb8ea5233fa9a7d39d8647c712f1b524",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__clkbuf_8.asy": "87116851310a2eb000f41aa276de659c10f02eb567e0bca8da275dff15bf257e",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__clkinv_1.asy": "7e7c560187c5834e51b9577bca3e2d7f4a16b4c81de6d298f53f264fb15a2adf",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__clkinv_12.asy": "eee5128bf842a902e46a4a5c78c13103725f5eadec4f6f82a3cf39f77d47b059",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__clkinv_16.asy": "5f49f71e57a3e33061252df64f4f0b3e8d1f835a0fce07c2cc01b2a7216d80b1",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__clkinv_2.asy": "a1f0923eaf5c770ba6d0e9ba6667c139886a43d413d51ff3b882c52cf7373ade",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__clkinv_20.asy": "b29ab160b4ca21a91c82322fa65de9eaa6f0abb1b88c6f3a01b32d50b3625184",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__clkinv_3.asy": "e7fd049d14ebc6374a6b9f21d95816bf3a170924bd5bb6cda4578eeb5bb46835",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__clkinv_4.asy": "a7874a87d31e0dccd2d0f9042a2d81158f31753b62938ee11a807b09e25be51c",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__clkinv_8.asy": "d344bc38920205d8c92fcb5adaabcbf39ce9529ac1604a0552532950e81d9c37",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__dffnq_1.asy": "d27cf67646836702451d1f684c873247dace04d79779c3da8ddebbd2eed80df9",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__dffnq_2.asy": "962639a877115ec8740c4b33c6aacb14eac86ffc4528cf34ef9b9b1ed70f27fe",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__dffnq_4.asy": "b66e515532ba392b10e8deb51dfe59b859e398ebd744b45f8ec434c64aedd0c8",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__dffnrnq_1.asy": "2efb5e3a96e2e8d1a8da4b87984ca361f53416eb928763a99a0a3a417275b9d4",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__dffnrnq_2.asy": "bdf4bca8be1aaaa3157c19da36f779da9f0578a74624aad882b6d4ccbb18d7d5",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__dffnrnq_4.asy": "adde277e3893323e4372ed795b20764986f7cb5899c275bb52a452f6b2a5aa54",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__dffnrsnq_1.asy": "43d66b7a00a448b7f1f640c971739204792249edfde62874a48a1be7035d17f8",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__dffnrsnq_2.asy": "b008e6a0d8e83263fc4f2ba5b2cf60931a7f62bce62eaf540528d314e3e6472c",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__dffnrsnq_4.asy": "c8f170cdfd113a22f590014443945d513fe36acc7f5584eac6eb183cf96b4020",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__dffnsnq_1.asy": "c45a5adab075e1d2743991a6d2367652d3d9bfc868039e6df08a15c5e3776d18",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__dffnsnq_2.asy": "79322d789215c03ac411616444b7f0c26e8b448af0bec6a0e46b815c8a4ed63d",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__dffnsnq_4.asy": "9ef557ac93785fe7d58f043848f57f44d493342cd3757567cf15a07b3cf364b9",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__dffq_1.asy": "44f61ac9b974c1281c47bef7c85f654921e682e0b05e9ba7ac0b004871808214",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__dffq_2.asy": "bd8aca2a43aabb48e066c2a5c76a8ffc6fb03fed72481e042a9bc7a6d01c16d3",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__dffq_4.asy": "0e852e11a737c713df353349ac4489256a81127b7d718a85451802137277ff44",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__dffrnq_1.asy": "9349ae039bbc8191588cf5e0d5741751e9a008f2e6853748feb6df50d8a61c1b",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__dffrnq_2.asy": "c765d721c2ef981824a15c8c31c0da50edfab33eceebe8f5259b16df89219a3c",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__dffrnq_4.asy": "bb46720abdd2ac35e7a065a96ebf4e68635a3730a615870b5ee45b485c611cc2",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__dffrsnq_1.asy": "c8685b1f8e6d8906e17842f5bd8dab9be1cde71416cf473e2229df991595c094",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__dffrsnq_2.asy": "4f6cc82d81e87fa7516b12fa8e3cb6a6546e90ec7516249c6281dd5bdb49458c",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__dffrsnq_4.asy": "e87a8a64e3593f00254b27b6281cb299587b3a794902e6f3f3214e9c59dbb250",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__dffsnq_1.asy": "2e222db3fb60c42fc5fe35764cc4f179b818b8345b5d585b9c9deb6b1f6ccfe1",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__dffsnq_2.asy": "c7d6ccac6cef821a44db5a28970dafe5b6c803604b367eaccc5e376f2496ac7e",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__dffsnq_4.asy": "1d0a206966195be36a40d85b9c05ff2c5e2967dbe2bc4f41b4322a0aeffaecea",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__dlya_1.asy": "fc36f6d2eb82b05a1df8ec908b69c4987d4589ff2669e8dc072cf4048686b6af",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__dlya_2.asy": "e8c3e3ceebdf2cde171458ef2c0caa2509d95c9a48ba4b871b1f8d8cdec13157",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__dlya_4.asy": "b614801fa6226fdd6092453995fcb08138154a89cf6236f53b486fb3cae712d7",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__dlyb_1.asy": "bf0fd47e8afb36d071075523017ae7ed7a147cb117a817dc6c0ac12d1583a375",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__dlyb_2.asy": "8db43edfd53297a28f2e3f1eec3395b329b2722d7c714e6377adeb608d81071c",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__dlyb_4.asy": "59f431d80d93a87bd08e35031332f6f0f78f3a2d82026386b249ade26f7ddebf",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__dlyc_1.asy": "3b2565f7c5a9126c1bd9d5ed8ee576412ba6de9e32f53f8ad6b99a3524a25497",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__dlyc_2.asy": "a503137f9baabe5f5db4d46958d8a5ce75fe383563ccfd00d107db342996295d",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__dlyc_4.asy": "79a4242cc67dd9f57ff6d1a3135f43dfd2b5bb087c2ef17a6376023f1e8f6fbc",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__dlyd_1.asy": "4a5709bce4bbf6a4ea31c6539a073854385655e717c30735bdf5100d76f750fb",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__dlyd_2.asy": "2bb13be1a839fcf302c7c764b34d0bf895fa19e64b8424ced9aab2717fae41f0",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__dlyd_4.asy": "1e38faca43bde88c572ba26caa2bb3ed20b29e5a108b429caac750f8d9e6da95",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__endcap.asy": "1d1db264a08414b06f1d0b5cf2360428dfe2ada1d0ced0399a87a40eb6396ef5",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__fill_1.asy": "c6225399c9d43d361550b8a32d28b329bfa0ab6908cb73874c8a0f63f0867ac3",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__fill_16.asy": "af8198a79e005d528f533a52366594f4627b6407ad6dc6a078a0089ee50ec7a7",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__fill_2.asy": "d02a6fceacffd89213cee8f021b8cb8576b5a61696cfb0b94dd6a5b4ce404f2e",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__fill_32.asy": "6f483d268c5bac40acd1ff73e2812a958561d48717bf2dbdef49de69ecdc7ff8",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__fill_4.asy": "d05e110eabb49efa14ab6cbddd75de05b08b0f51669e8712f5bf09637b6b4b79",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__fill_64.asy": "c4cbe12017e7421e68b5a2671634662d7138bd84c330860ca6d2763f113e7139",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__fill_8.asy": "6a1a9a1cc03272ebda987812e82b11d417c480ab8d86ee6f0f5aae1f0e21fe40",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__fillcap_16.asy": "089d5265858ed7dd037ec21c1117d7cf6a09910ec2cca2f9b70cc8befd93be31",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__fillcap_32.asy": "44a974a1f649b9f7a1fe1bf51e6ba085a531ce483036c053c53efd928423e186",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__fillcap_4.asy": "b4b35d9cbdd51cb6e5b0bc8aa57b43206a584e09337869fc38b1c37ec616c1da",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__fillcap_64.asy": "192764f86691f685873818073fca62d2d5dff69d4e4b71c06b7657000b10f507",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__fillcap_8.asy": "8fcea933f53c248cc9dc80626204c3ac1b31a510b18b3c7b2af1360fffa41410",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__filltie.asy": "673c7b786b33ae39546d63df025092848302ae690ce58018e58a075747b1e7ae",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__hold.asy": "e5e63e89ea0b58c4e0b15b99e997473bace77c8086c3138f3d02fef2550467df",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__icgtn_1.asy": "a39a4ef5a7e71baad1704dfdd7e59091fdf497ca7dde8335dfe8b15cbfc5de55",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__icgtn_2.asy": "100b5f2827a56a2f452db253bea224f2651af54deb46606cee646fe6988aa45f",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__icgtn_4.asy": "5bf5113d6869f56ad5b2b238ee506658e419ef27133ba2ac0d7a42a81b2015aa",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__icgtp_1.asy": "7d435ba7c539bb1703dd941d8371b7e7e75ce15303d13f3131499d4718fc177b",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__icgtp_2.asy": "74eb9d6b6d9f1e4bf5c323a29e10d7cb5ba18f70f9b8a3e96feaa416c86abe17",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__icgtp_4.asy": "674d7c91024b0b8191abad511235145d11b3aafc962d10e9976d890b0df570e0",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__inv_1.asy": "5b21145d244aa1074c5ddb4ef5279fed6571e021da2caff489d684d4bca33e7e",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__inv_12.asy": "4703412f023c68416780c782611784a49a00015d181feba708c4f419e9687e19",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__inv_16.asy": "cc245fdbece03bfcdc198c137902cd413b3f19b8d7551bddfd651afb23958a7c",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__inv_2.asy": "28c93c4df20c281babde4c2f5c9863206390e4a33fb729c47c4154eef366bf29",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__inv_20.asy": "31eb1da36f3211f21bdd54e687a8e087d83b6c007fff49fad81ada8d9d45cd85",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__inv_3.asy": "e969e5ae6cbf545d9163ad6a8b6134dc463f8fd816b3941afff30c6a486cc180",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__inv_4.asy": "aaa669c8804b821ba9ea93ba67a9407f21bb6d21373665dbbaa2597de83d183f",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__inv_8.asy": "1273b3212a06f35fd44a3d173b94345cf681b143fe9ebc70e22ee9a074e14a89",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__invz_1.asy": "e0b8d44080085f8184ca93bea7308753a6bb7e6a002e59e01c0321775f4378d1",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__invz_12.asy": "1fcaa1bc10dd6d6a78a718a5f5ebddba952f2e611826719df77966b1440c4cbd",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__invz_16.asy": "a07d7ef7a85e8601b408691de02f929c0a5b593d6bce4edbe1ed67b9911d55be",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__invz_2.asy": "399b078bfeade7389a14e9651f227fc47063db6ba3fc737ebaab336126c8fb90",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__invz_3.asy": "5bfca0ef4cd5eb160330f6e267a745b2bb43f2de3160aa802c63052ae8807671",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__invz_4.asy": "db11b72d54e1d74314c45befc07049e2cdc6db24ecdc4db0a17f62973d801eab",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__invz_8.asy": "54c750dc628361ddcda659b7602b5c1eea66ccf4da1940af0891891136cb38de",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__latq_1.asy": "88bbf07105cacd06a0dd8c2dd583e322e256c97c681ea3df973a45fa05ebf4b2",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__latq_2.asy": "98585782101ffd886ed8f008b6428acd59e65779f6d2d91d54fa475bd91fc5f4",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__latq_4.asy": "c9e9dc0c1fe7e5f109306b7faf8babd7322086217fcee124c2be83c792bfea65",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__latrnq_1.asy": "fbace71ba9d8ed539e5e3a01612bcc7bf625ec07dcd352809eff4684f74366ef",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__latrnq_2.asy": "a14eef1f489232f7d36414fff85f7e00050994ad2313f7d95a1a41f18ec012a4",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__latrnq_4.asy": "fb839a7b972693cf33ef2abfc1db0031028d28fc374d3925ed6287eca70ee0f0",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__latrsnq_1.asy": "f76761fc822348cb91e7dcfbbbc950b236f30c2a5ee5c72b9e6632b55cf25fa2",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__latrsnq_2.asy": "f7d30c56c6800fe922972801100a64e59e835965cf5e5d98e3af652ae88d96b6",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__latrsnq_4.asy": "f19b7e200f337f1967c9d591cf90d436cede4ea2cc4e89b1fa749de78ff8a9e0",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__latsnq_1.asy": "4335f6f460bf146a25134b0a6e770ebe303060ca2e482ab6a28cc9d1787cea9e",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__latsnq_2.asy": "66eb3f2d8de10fc96fc8ef487838b1f50b3b8d093876b37ed4b2b72d47fc35b0",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__latsnq_4.asy": "7622441c17d65cbf18a2351393c32b7522053f2c7df815d81d14512d00317f46",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__mux2_1.asy": "1901b79ee99e6a17cae3d889d1dbfb2cd83b7a92a880de9fac3b89d407f4a6de",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__mux2_2.asy": "2d60282cb381b278a5ff2fde8d446a90f9705d9caa0ebafb623b4e62de3d15b8",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__mux2_4.asy": "0f8bb4241353860526013de29f48f261eded00d20dcbcc813ffb5c969245629d",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__mux4_1.asy": "e8f52894137f72399e90fbd84b5dfd808dfcf10d50b161f538a107dca944e7ee",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__mux4_2.asy": "ce95035c33a8692aea26b027e6b7d0fb149441bd18a5c4f925240f598912a2ad",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__mux4_4.asy": "d041ffb8f9513b96dd6e980e43657ec36736f86e28f44c5d7fec3d43264b34d1",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__nand2_1.asy": "3f20fdf80b4882efc05566a1bca0f07f3c4e3422079c1427a71616c45fb80e41",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__nand2_2.asy": "cb1cce5fe2c455ec84392b5cf895469a11739b9c95379453275c6cc5a2997fd7",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__nand2_4.asy": "352c596bc75bc7cfe37a254e0cbab0402be857dce731173cb956b137c17fcdb7",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__nand3_1.asy": "397015457836f5204d5b1038eb7ca062d26f6c18d9864a2e729459ee7beddc64",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__nand3_2.asy": "b8073f35e4d7d4c18b138f8f89c6f46c3a181ed0dbc57c7f93a6c0df718a0a3e",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__nand3_4.asy": "978b3cf0f6546f8cca5ee51665f49a30acdcac3040974918d9486f0862dc8984",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__nand4_1.asy": "e1bddeb9cd17005be3ef2d96a51ef12aea9345d58d67a85039aa0cdbb13d3693",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__nand4_2.asy": "1c36bd90a5229cca330bf10a8503c68d2a4261ef01a4774e397e727eae357d49",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__nand4_4.asy": "d386a028684ff1272cdabe6dca84d80248de4791da6c4e315f5dd39cdfbfc44b",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__nor2_1.asy": "e821c84bc667822aed55709ce913a495e532f025526c29608545f66c94613b92",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__nor2_2.asy": "c1baef7e3a4ecfc14339d694e600bdd52e40b0584256e38d1342e61e2c7548d9",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__nor2_4.asy": "7e0d7091f6e26a01c40105d5c22561e578ac55d7a171e30b8616b7974f39e293",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__nor3_1.asy": "8c5a96b1edf5f2ae01b653e68d73cd4af3d61dc5dc6ede486a9da73d9713bb8a",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__nor3_2.asy": "ff378df0d8e6df4238b79840ebf25b25c0abb450cd4197d72bb3e9dc9b81a88d",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__nor3_4.asy": "d0aedbe52eebe68e65c04a34db559d6f02adcdad38d2851c55759f8c611fbd6c",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__nor4_1.asy": "8d90aa4502da19e616eb266ff92be9acbc53ddd95c99f6962867243d6038fbc2",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__nor4_2.asy": "c06f728f53b5b9d7e5110d8eda64c7bd41f5079a7b06d276629af4317745784c",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__nor4_4.asy": "5e8e464efab0ff026b5487f36d41e6c356f21d1a02acac5892668bc91afd1fc2",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__oai211_1.asy": "26e761983282840b3ce1bde87b0a3a07be11f50780f003befbc0eb303b5e486b",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__oai211_2.asy": "f3f393ec0345bbe0ddd196720609f35b1d277d55b5df784d2b8bd262c22be004",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__oai211_4.asy": "28ad0acd7e119e095e8aa57c71b385786549355686d9fc120399fe43cb8864e7",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__oai21_1.asy": "f7208d5545a0a6e3db2220688acb9af9db69d3d70b0d93778e7ba4d699706dd5",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__oai21_2.asy": "bb75254d4888e8bdb892905ac825ab4a9bda023db5eacf428db67127dad915e8",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__oai21_4.asy": "2493cf8d168bf94546ff9ee13b4b49ad482b6c1800f066caf8b94934214602fc",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__oai221_1.asy": "6f8c6ffe0226ab295de6c0e15cb6f2690da9304d2e1c34da1ee85e57f47089bb",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__oai221_2.asy": "5d649e4cf43257abf873971436d220fe9a9e0c2060fbef813e5a7875450d8925",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__oai221_4.asy": "1982da2378528429c2a881d574b18f1be660221f44a88b3473e947952d32c8a1",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__oai222_1.asy": "de5c28899ed79d40bc0ff4475ce241ed9879d0a73f18352141140b0068723c08",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__oai222_2.asy": "d0c10bc8882b02479befe0aef183087ce660acf678fb9a812eedfa7569211269",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__oai222_4.asy": "d1ce91441b14e311b2e7f5b258f239ace199b1b8696d01b460a7ba2e1b381a74",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__oai22_1.asy": "7e6066c2d67243c4e24b8130b85c3eee0209916130c51f5ff2d590b046566da1",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__oai22_2.asy": "19131b1662ee29c0c5beea4508d458468eee780a05039f8410c84b010e20f668",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__oai22_4.asy": "0cab4d33e02383dbe74be059cec7380a64d71fb628b6acdaeb8fd2681c3fd0f1",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__oai31_1.asy": "1056667650e8e1981ca7d9cdcec915005a63d824f45ab0c870754b047f888fb4",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__oai31_2.asy": "ab7209a00dba45e007c1e73b3608fe0f2821ca8ddfb3966d314724af7b8c8260",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__oai31_4.asy": "c462cff4f8f8d4360beb1b6334e9287b3047862ac24c6b14ff6fe672db681fba",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__oai32_1.asy": "418c1de1192f3abcfc2b4cbbf79febe5e59f70c4b676ca497589f6c572ca0b72",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__oai32_2.asy": "5c425d539805c5f9c2d728643b1005cb9f22b572a52177017174f19ce3f09754",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__oai32_4.asy": "f582f2a13b321759d4abb8ba900ff5c947cd838eb6c532f11e4f53635842e938",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__oai33_1.asy": "b6a253d59f7d0c5f7e5d0fac400a228ba9480183cfd178446424f6e6a58e6584",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__oai33_2.asy": "2883a3e7cd635d627ea2945c5ba40aa60abb71538067afde8043c9de4f67af0d",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__oai33_4.asy": "32ce52602a3fdd335c1f10551ad4c18cbef2a026589654bbff4991ee6bb5550c",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__or2_1.asy": "7fcdd06e85d3e30ac513381315a5414671558babebd290e5386e04ba1d9aa2e0",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__or2_2.asy": "d4aaca2ca0ca3cade6784df835b13f9a27c1664485cef381751ad972255f9abf",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__or2_4.asy": "60df8fa97c336f3e8e9e0deca475083bae9ce210ab242ef3cbd9291b82b289b1",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__or3_1.asy": "710614be37f2b7b0b78ab49177a9d7624cb5c091c4ba46e7ed55a801444bb85f",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__or3_2.asy": "9cf4db505bdaec3ecb4e12a3227f5fa8eabcfe58f539fab34251fb1ac933b3c9",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__or3_4.asy": "b8dbdefe4fe42bed6103c03d8eaf652f96d11c8390b0450421c6f432ba5e9d14",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__or4_1.asy": "0ad9dcfd63a6ce8f0be7616333c36d6b6aae9d3d187ac782f65c3714e39f3532",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__or4_2.asy": "73ee44bbbf2da372b959a35959f2328f6d9658f81170958c87add985c58e49b8",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__or4_4.asy": "cedff05da09deb6a30015faed6dafe64c8a995de70249bb9047b5b1c5943009f",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__sdffq_1.asy": "2229291daaf613939b4f7258f194b70c41d20c138e1bcc6013b906b044516ebd",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__sdffq_2.asy": "8cd3092dd7a899f91d50f209b5095e4eb4aaf2eeda4078b0c9817a705f801e85",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__sdffq_4.asy": "09b5d1b527d2507e54a2579554f2fa6057e4cb0eefed589c30472d5574bd898c",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__sdffrnq_1.asy": "3a2d725bc06f1305cbd6c40b5130d70108d6394fc08e3a13cf96c9541cc856a8",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__sdffrnq_2.asy": "49c5ec9630ab9995ddb13267ec78bcd12ac5004cb6f169c2180cfd5b35c46672",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__sdffrnq_4.asy": "bb44f0fab269d27c1e32fc7fec7bad0f9df53da20ab082d3b04bddd3aba4715e",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__sdffrsnq_1.asy": "f4ef41abe4c0d503e38b4e1db4c98cf559d4798f6e8a3047ee3c8258d28fa086",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__sdffrsnq_2.asy": "c12644256a69277f1ae1f525d51480459a406491694fe94c8dcc503e093b6d31",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__sdffrsnq_4.asy": "5ac997a1d221f156dae4e1f3a50a6b4d0b38f3ca28d87638f2302ae1e5ae149f",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__sdffsnq_1.asy": "277ad81f8548e5068a2e97a5e594b3336d0dbd796b8206eda190c6ce29ea0033",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__sdffsnq_2.asy": "7b156a820c1edf79404b2a450d4b30752134f77097311abf8028c2f486cbb367",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__sdffsnq_4.asy": "caf74400ced4025d29038b1bf29538e219f6c8117d267460ae7d7c912b986ae9",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__tieh.asy": "9ecd1b5f51713626aa1c2bd8a195328942558c0082951954677e3bd2658e0e01",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__tiel.asy": "63d49d493024f34c03136c106ce823433213891b24164e0bd922ead52a6de3a0",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__xnor2_1.asy": "7394e7824ec0e56dc058f5234ec180f9cf808549cc3c6e67ecfbb14b5cf270be",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__xnor2_2.asy": "46b1b9a401369977c3d7af892572e1a0c0c011088cd905b2c6afa4d3f81e8d4b",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__xnor2_4.asy": "0449eb9cda30c97de8615710fcfea3c3c50def60faaf2aa1413212e9f97a03c8",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__xnor3_1.asy": "dbe9128b61932431e5d4c9e50b6b5a810ae81d1e14d3032fdefe7a234e8f5f90",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__xnor3_2.asy": "3af4995f52ef84e3ef83ea21563e1220798cc86a203543ebb15d656f445d6e7c",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__xnor3_4.asy": "3e5d79f8505f0e03c81a4bea1a536e18d1366f089ec0b0973144df839a5c71c6",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__xor2_1.asy": "20f35caaee92ad0b8a5191b753d17d36da59410f617f2b4b5ead0f95ec08b323",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__xor2_2.asy": "aab6fc4350d3eab52e2bdb7b91c745a891364ed308f7ab8dfeb096a2c27d5c9c",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__xor2_4.asy": "6e7340cb40e9e2152d40aa3506291250e65acf5076d8dfa2e7d7aa4ac443f228",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__xor3_1.asy": "de7c0fd41280c29da7e455aac88c41b99fa3622914eec3515be2d25f46f90a87",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__xor3_2.asy": "9bfbd3eb2fd3dd506be1e48120f2e6b109ca0f0cff9411f241919e9e671061d9",
+    "symbols/gf180mcu_fd_sc_mcu9t5v0/gf180mcu_fd_sc_mcu9t5v0__xor3_4.asy": "225ab0ccc46172b6dd3c87f005ff0fe51b3e60082098151f83264179f5e76819"
+  },
+  "sources": {
+    "libs.ref/gf180mcu_fd_sc_mcu7t5v0/spice/gf180mcu_fd_sc_mcu7t5v0.spice": "0e126c5e10e45e705a83acfa47f6fd2c4ef0357e99c339dec43cdc16bfb13664",
+    "libs.ref/gf180mcu_fd_sc_mcu9t5v0/spice/gf180mcu_fd_sc_mcu9t5v0.spice": "415d693a8eb35efd744495484c162b8926e7f72c1d4995d7ce16952c8a58d658"
+  }
+}

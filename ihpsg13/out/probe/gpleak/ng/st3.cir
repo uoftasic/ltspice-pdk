@@ -1,0 +1,7 @@
+* leak
+.options gmin=1e-20 reltol=1e-9 abstol=1e-22
+VC c 0 4
+Q1 c 0 0 q
+.model q npn is=1e-15 br=1e-4
+.op
+.end

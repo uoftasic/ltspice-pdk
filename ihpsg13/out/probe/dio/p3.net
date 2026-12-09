@@ -1,0 +1,8 @@
+* diode noise probe
+I1 0 a 1m
+D1 a 0 dn
+.model dn D(is=1e-9 n=1.3 kf=1e-14 af=1.2)
+.temp 50
+.options gmin=0
+.noise V(a) I1 dec 1 1 1e6
+.end

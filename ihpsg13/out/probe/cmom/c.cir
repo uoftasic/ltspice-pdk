@@ -1,0 +1,10 @@
+* capacitor validation
+.lib /foss/pdks/ihp-sg13g2/libs.tech/ngspice/models/cornerCAP.lib cap_typ
+.temp 27
+.options gmin=1e-18 reltol=1e-7 abstol=1e-18 vntol=1e-10
+V0 d0 0 2
+X0 d0 0 cap_cmomi 
+V1 d1 0 0
+X1 0 d1 cap_cmomi 
+.op
+.end

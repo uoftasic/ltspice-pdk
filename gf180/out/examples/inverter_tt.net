@@ -1,0 +1,11 @@
+* GF180D 3.3 V CMOS inverter
+.lib "../gf180_ltspice.lib" tt
+VDD vdd 0 3.3
+VIN in 0 PULSE(0 3.3 2n 100p 100p 5n 10n)
+XN out in 0 0 nfet_03v3 l=0.28u w=0.8u ad=-1 as=-1 pd=-1 ps=-1
+XP out in vdd vdd pfet_03v3 l=0.28u w=1.6u ad=-1 as=-1 pd=-1 ps=-1
+CL out 0 10f
+.tran 0 20n 0 20p
+.meas tran tphl trig v(in) val=1.65 rise=1 targ v(out) val=1.65 fall=1
+.meas tran tplh trig v(in) val=1.65 fall=1 targ v(out) val=1.65 rise=1
+.end

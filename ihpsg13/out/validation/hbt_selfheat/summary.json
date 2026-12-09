@@ -1,0 +1,99 @@
+{
+  "pdk_commit": "e73adb4045731ddec21634146d536380057f6a26",
+  "limits": {
+    "ic_error_relative": 0.03,
+    "vbe_error_v": 0.0005
+  },
+  "worst": {
+    "ic_error_relative": 0.08247041246608777,
+    "vbe_error_v": 0.01760111967086242
+  },
+  "unscored": {
+    "npn13G2l_nx1_T27_V1.6_i": "No paired simulation results",
+    "npn13G2l_nx1_T125_V1.6_v": "No paired simulation results",
+    "npn13G2l_nx1_T125_V1.6_i": "No paired simulation results",
+    "npn13G2v_nx1_T27_V1_v": "No paired simulation results",
+    "npn13G2v_nx1_T27_V1_i": "No paired simulation results",
+    "npn13G2v_nx1_T27_V1.6_v": "No paired simulation results",
+    "npn13G2v_nx1_T27_V1.6_i": "No paired simulation results",
+    "npn13G2v_nx1_T125_V1.6_v": "No paired simulation results",
+    "npn13G2v_nx1_T125_V1.6_i": "No paired simulation results"
+  },
+  "rows": [
+    {
+      "case": "npn13G2_nx1_T27_V1_v",
+      "metric": "ic_error_relative",
+      "error": 0.00841925505370078
+    },
+    {
+      "case": "npn13G2_nx1_T27_V1_i",
+      "metric": "vbe_error_v",
+      "error": 0.00888383722383812
+    },
+    {
+      "case": "npn13G2_nx1_T27_V1.6_v",
+      "metric": "ic_error_relative",
+      "error": 0.014195903393446896
+    },
+    {
+      "case": "npn13G2_nx1_T27_V1.6_i",
+      "metric": "vbe_error_v",
+      "error": 0.01406979300166844
+    },
+    {
+      "case": "npn13G2_nx1_T125_V1.6_v",
+      "metric": "ic_error_relative",
+      "error": 0.06319774438364478
+    },
+    {
+      "case": "npn13G2_nx1_T125_V1.6_i",
+      "metric": "vbe_error_v",
+      "error": 0.0076203686357639855
+    },
+    {
+      "case": "npn13G2_nx10_T27_V1_v",
+      "metric": "ic_error_relative",
+      "error": 0.010855218195654937
+    },
+    {
+      "case": "npn13G2_nx10_T27_V1_i",
+      "metric": "vbe_error_v",
+      "error": 0.0111270082129582
+    },
+    {
+      "case": "npn13G2_nx10_T27_V1.6_v",
+      "metric": "ic_error_relative",
+      "error": 0.02214415990748375
+    },
+    {
+      "case": "npn13G2_nx10_T27_V1.6_i",
+      "metric": "vbe_error_v",
+      "error": 0.01760111967086242
+    },
+    {
+      "case": "npn13G2_nx10_T125_V1.6_v",
+      "metric": "ic_error_relative",
+      "error": 0.08247041246608777
+    },
+    {
+      "case": "npn13G2_nx10_T125_V1.6_i",
+      "metric": "vbe_error_v",
+      "error": 0.009572968058606302
+    },
+    {
+      "case": "npn13G2l_nx1_T27_V1_v",
+      "metric": "ic_error_relative",
+      "error": 0.00977023771383645
+    },
+    {
+      "case": "npn13G2l_nx1_T27_V1_i",
+      "metric": "vbe_error_v",
+      "error": 0.000555798209362024
+    },
+    {
+      "case": "npn13G2l_nx1_T27_V1.6_v",
+      "metric": "ic_error_relative",
+      "error": 0.01661199564687621
+    }
+  ]
+}

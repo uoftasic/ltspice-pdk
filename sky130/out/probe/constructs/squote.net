@@ -1,0 +1,7 @@
+* squote
+.param b='3*4'
+R1 n 0 'b'
+I1 0 n 1
+.meas op v find V(n)
+.op
+.end

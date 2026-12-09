@@ -1,0 +1,14 @@
+__pycache__/
+/out/probe/*.log
+/out/probe/*.raw
+/out/probe/*.op.raw
+/out/probe/*.db
+/out/nf_bins/ltspice/
+/out/nf_bins/ngspice/
+/out/.build/
+/out/validation/**/ltspice/
+/out/validation/**/ngspice/
+/out/validation/core/
+/out/examples/*.raw
+/out/examples/*.log
+/out/examples/*.db

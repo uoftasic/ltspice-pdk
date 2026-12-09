@@ -1,0 +1,9 @@
+* SG13G2 isothermal HBT bias sweep with an SG13G2 collector resistor.
+.lib "../ihp_sg13g2.lib" tt
+.lib "../ihp_sg13g2_passives.lib" typ
+VC supply 0 1.5
+VB base 0 0.75
+XR supply collector 0 rsil l=2u w=0.5u
+XQ collector base 0 0 npn13G2 Nx=1
+.dc VB 0.6 0.85 0.001
+.end

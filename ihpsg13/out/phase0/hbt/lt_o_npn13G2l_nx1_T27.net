@@ -1,0 +1,92 @@
+* output curves
+VB b 0 0.85
+VC c 0 0
+Q1 c b 0 0 qn
+.model qn npn level=9
++ tnom=27
++ cbeo=5.14451262e-16
++ cje=5.8036533e-15
++ pe=0.92
++ me=0.12
++ aje=-0.5
++ wbe=1
++ cbco=1.638306742e-15
++ cjc=9.912661646e-16
++ pc=0.558
++ mc=0.12
++ ajc=-0.5
++ cjep=2.011002115e-15
++ cjcp=2.757771534e-15
++ ps=0.46
++ ms=0.23
++ ajs=-0.5
++ fc=0.8
++ vef=189
++ ver=5.3
++ is=1.875e-17
++ nf=1.004
++ ibei=5.025e-20
++ nei=1.035
++ iben=3e-16
++ nen=2
++ ikf=0.008
++ nr=1.01
++ ibci=7.5e-20
++ nci=1.05
++ ibcn=2.5e-16
++ ncn=1.7
++ ikr=0.0025
++ wsp=1
++ isp=1e-20
++ nfp=1.04
++ ibcip=7.578582833e-16
++ ncip=1
++ ibcnp=1.25e-15
++ ncnp=1.5
++ ikp=2.5e-05
++ ibeip=1e-19
++ ibenp=5e-15
++ re=10.80447019
++ rcx=13.58058879
++ rci=30
++ qco=1e-18
++ vo=0.8
++ gamm=3e-14
++ hrcf=1000
++ rbx=10.16
++ rbi=29.04
++ rbp=60
++ rs=4
++ avc1=2.4
++ avc2=10.81
++ tf=2.31e-13
++ qtf=1e-18
++ xtf=10
++ vtf=20
++ itf=0.4145
++ tr=5e-13
++ td=0
++ ea=1.045
++ eaie=1.078
++ eaic=1.12
++ eais=1.12
++ eane=1.12
++ eanc=1.12
++ eans=1.12
++ xre=-0.42
++ xrbx=0.9
++ xrcx=0.42
++ xrs=1.5
++ xvo=1.5
++ xis=2.3
++ xii=3.3
++ xin=3.3
++ tnf=0.00015
++ tavc=-0.00188
++ kfn=1.2e-08
++ afn=1.8
++ bfn=1
+.temp 27.0
+.dc VC 0 2.0 0.02
+
+.end

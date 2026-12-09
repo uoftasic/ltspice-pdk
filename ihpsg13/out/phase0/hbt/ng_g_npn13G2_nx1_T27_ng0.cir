@@ -1,0 +1,98 @@
+* gummel Vcb=0
+VB b 0 0.3
+EC c 0 b 0 1
+Q1 c b 0 0 qn
+.model qn npn level=9
++ tnom=27
++ cbeo=2.070529848e-16
++ cje=2.178715032e-15
++ pe=0.92
++ me=0.12
++ aje=-0.5
++ wbe=1
++ cbco=5.9e-16
++ cjc=3.825e-16
++ pc=0.558
++ mc=0.12
++ ajc=-0.5
++ cjep=8.9e-16
++ cjcp=1.504239018e-15
++ ps=0.46
++ ms=0.23
++ ajs=-0.5
++ fc=0.8
++ vef=189
++ ver=5.3
++ is=1.2025e-17
++ nf=1.018
++ ibei=4.75e-20
++ nei=1.066
++ iben=1e-16
++ nen=2
++ ikf=0.00225
++ nr=1.01
++ ibci=3.75e-21
++ nci=1.103
++ ibcn=2.5e-16
++ ncn=1.96
++ ikr=0.0025
++ wsp=1
++ isp=1e-20
++ nfp=1.04
++ ibcip=7.578582833e-16
++ ncip=1
++ ibcnp=1.25e-15
++ ncnp=1.5
++ ikp=2.5e-05
++ ibeip=1e-19
++ ibenp=5e-15
++ re=28.52
++ rcx=52
++ rci=51.6
++ qco=1e-18
++ vo=0.8
++ gamm=2.25e-14
++ hrcf=1000
++ rbx=25.86367453
++ rbi=82.10690326
++ rbp=22
++ rs=1
++ avc1=2.4
++ avc2=10.81
++ tf=2.08e-13
++ qtf=1e-18
++ xtf=10
++ vtf=20
++ itf=0.14625
++ tr=3.5e-13
++ td=0
++ cth=4.28709385e-13
++ rth=0
++ ea=1.056
++ eaie=1.056
++ eaic=1.12
++ eais=1.12
++ eane=1.12
++ eanc=1.12
++ eans=1.12
++ xre=-0.42
++ xrb=0.9
++ xrc=0.245
++ xrs=1.5
++ xvo=1.5
++ xis=2.3
++ xii=3.3
++ xin=3.3
++ tnf=0.00015
++ tavc=-0.00188
++ kfn=2.4e-08
++ afn=1.8
++ bfn=1
+.temp 27.0
+.control
+set wr_singlescale
+dc VB 0.3 1.05 0.005
+wrdata ng_g_npn13G2_nx1_T27_ng0.txt i(EC) i(VB)
+.endc
+
+.end

@@ -1,0 +1,21 @@
+LTspice PDK installation for Windows
+
+1. In LTspice, open Settings > Search Paths and find the User Files folder
+   (usually Documents\LTspice).
+2. Extract this ZIP and copy its lib folder into the User Files folder.
+   Merge it with the existing lib folder if prompted.
+3. Open an example from lib\sub\<pdk>\examples in LTspice and click Run.
+4. In your schematic, add a .lib directive for each library you use.
+   Choose one corner section per library. The examples show which names to
+   use. Keep the model and library folders together for relative includes.
+
+SKY130 and GF180 symbols are under lib\sym\<pdk>. Press F2 and browse to
+the PDK folder. If it does not appear, add the installed lib\sym folder
+under Settings > Search Paths > Symbol Search Paths.
+
+IHP SG13G2 is a netlist preview covering HBTs, diodes, passives, MOS
+capacitors and an experimental varactor. MOSFETs and MOS ESD clamps are
+still in development.
+
+Coverage, corner names and caveats for each PDK:
+https://github.com/roshan0282/LTSpice-PDKs

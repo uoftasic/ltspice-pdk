@@ -1,0 +1,8 @@
+* trc
+.temp 125
+VC c 0 -1
+VB b 0 -1.0
+Q1 c b 0 qp
+.model qp pnp is=1e-15 bf=100 rc=100 rb=100 rbm=50 irb=1e-4 re=10 trc1=-0.01121 trc2=3.02e-5
+.op
+.end

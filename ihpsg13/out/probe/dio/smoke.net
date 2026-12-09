@@ -1,0 +1,12 @@
+* diode smoke
+.lib "C:/Users/Roshan/Documents/ihp-ltspice/out/ihp_sg13g2.lib" tt
+V1 a 0 0
+X1 a 0 dantenna
+V2 b 0 0
+X2 0 b 0 isolbox
+V3 c 0 0
+X3 0 c 0 diodevdd_2kv
+V4 d 0 0
+X4 d 0 0 schottky_nbl1
+.dc V1 -13 1 0.05 
+.end

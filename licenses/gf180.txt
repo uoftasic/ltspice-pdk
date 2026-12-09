@@ -1,0 +1,13 @@
+Derived from the GlobalFoundries GF180MCU Open Source PDK.
+Copyright 2022 GlobalFoundries PDK Authors.
+https://github.com/google/gf180mcu-pdk
+
+The device models and transistor-level 7-track and 9-track cell netlists
+were adapted for LTspice. The conversion changes are described in
+gf180-ltspice/README.md and in the headers of the generated libraries.
+
+Some standard-cell symbols adapt SkyWater PDK xschem artwork.
+Copyright 2020 The SkyWater PDK Authors.
+https://github.com/google/skywater-pdk
+
+See Apache-2.0.txt for the license.

@@ -1,0 +1,26 @@
+* smoke test corner ss
+.lib "../sky130_ltspice.lib" ss
+VD d 0 1.8
+VG g 0 1.2
+VDP dp 0 -1.8
+VGP gp 0 -1.2
+V1 d d1 0
+X1 d1 g 0 0 sky130_fd_pr__nfet_01v8 l=0.15 w=1
+V2 d d2 0
+X2 d2 g 0 0 sky130_fd_pr__nfet_01v8 l=0.5 w=4 nf=2 mult=2 m=1
+V3 d d3 0
+X3 d3 g 0 0 sky130_fd_pr__nfet_01v8_lvt l=0.15 w=1 as=0.5 ad=0.5
+V4 dp d4 0
+X4 d4 gp 0 0 sky130_fd_pr__pfet_01v8 l=0.15 w=1
+V5 dp d5 0
+X5 d5 gp 0 0 sky130_fd_pr__pfet_01v8_lvt l=0.35 w=1
+V6 dp d6 0
+X6 d6 gp 0 0 sky130_fd_pr__pfet_01v8_hvt l=0.15 w=1
+.meas op i1 find I(V1)
+.meas op i2 find I(V2)
+.meas op i3 find I(V3)
+.meas op i4 find I(V4)
+.meas op i5 find I(V5)
+.meas op i6 find I(V6)
+.op
+.end

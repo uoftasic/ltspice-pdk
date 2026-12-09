@@ -1,0 +1,6 @@
+# Preserve model bytes and input hashes across Git checkout settings.
+/*/pdk/** -text
+/*/out/** -text
+/licenses/*.txt -text
+/tools/INSTALL.txt -text
+/downloads/*.zip binary

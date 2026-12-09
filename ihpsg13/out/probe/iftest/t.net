@@ -1,0 +1,7 @@
+* if guard test
+.param xds=0
+.param a={if(xds>=0.6, -11.7+9.58*log(xds)+51.4*sqrt(xds), 1000)}
+V1 x 0 {a}
+R1 x 0 1
+.op
+.end

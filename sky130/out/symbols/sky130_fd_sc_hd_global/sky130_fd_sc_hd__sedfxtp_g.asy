@@ -1,0 +1,41 @@
+Version 4
+SymbolType CELL
+LINE Normal -48 -40 64 -40
+LINE Normal -48 40 64 40
+LINE Normal -48 -40 -48 40
+LINE Normal 64 -40 64 40
+LINE Normal -64 -32 -48 -32
+LINE Normal -64 -16 -48 -16
+LINE Normal -64 0 -48 0
+LINE Normal -64 16 -48 16
+LINE Normal -64 32 -48 32
+LINE Normal 64 -32 80 -32
+TEXT -44 -30 Left 1 CLK
+TEXT -44 -14 Left 1 D
+TEXT -44 2 Left 1 DE
+TEXT -44 18 Left 1 SCD
+TEXT -44 34 Left 1 SCE
+TEXT 60 -30 Right 1 Q
+WINDOW 0 68 -45 Left 1
+WINDOW 3 8 2 Center 1
+SYMATTR Value sky130_fd_sc_hd__sedfxtp_1_g
+SYMATTR Prefix X
+SYMATTR Description sky130_fd_sc_hd sedfxtp (global supplies), drive strengths: 1 2 4 (edit the Value). Needs .lib "sky130_ltspice.lib" <corner> and .include "stdcells/sky130_fd_sc_hd_global.lib"; VGND=VNB=0, VPWR=VPB=$G_VPWR
+PIN -64 -32 NONE 0
+PINATTR PinName CLK
+PINATTR SpiceOrder 1
+PIN -64 -16 NONE 0
+PINATTR PinName D
+PINATTR SpiceOrder 2
+PIN -64 0 NONE 0
+PINATTR PinName DE
+PINATTR SpiceOrder 3
+PIN -64 16 NONE 0
+PINATTR PinName SCD
+PINATTR SpiceOrder 4
+PIN -64 32 NONE 0
+PINATTR PinName SCE
+PINATTR SpiceOrder 5
+PIN 80 -32 NONE 0
+PINATTR PinName Q
+PINATTR SpiceOrder 6

@@ -1,0 +1,92 @@
+[
+  {
+    "device": "sg13_lv_nmos",
+    "geometry_um": [
+      0.13,
+      0.15
+    ],
+    "model": "hisim",
+    "fit_evaluations": 20,
+    "heldout_max_relative": 0.9289184737515859,
+    "heldout_p95_relative": 0.9243123344313422,
+    "card": [
+      ".model c0 nmos level=73 xldld=0 tox=2.2404e-09",
+      "+ vfbc=-0.83682864031",
+      "+ nsubc=8e+17",
+      "+ muecb0=1399.9999385",
+      "+ mueph0=0.015000000755",
+      "+ vmax=6980225.7658",
+      "+ clm1=0.24"
+    ]
+  },
+  {
+    "device": "sg13_lv_nmos",
+    "geometry_um": [
+      0.13,
+      0.15
+    ],
+    "model": "bsim",
+    "fit_evaluations": 30,
+    "heldout_max_relative": 0.05831706448039986,
+    "heldout_p95_relative": 0.04719908000872714,
+    "card": [
+      ".model c0 nmos level=54 version=4.6.1 toxe=2.2404e-09",
+      "+ vth0=0.34643840411",
+      "+ nfactor=3.1520129662",
+      "+ voff=-0.16216565666",
+      "+ u0=0.042843381245",
+      "+ ua=2.7409483055e-23",
+      "+ ub=4.4980801758e-19",
+      "+ vsat=60222.410074",
+      "+ eta0=1.5615967143e-30",
+      "+ rdsw=1",
+      "+ pclm=1.766773431",
+      "+ pdiblc2=0.0001"
+    ]
+  },
+  {
+    "device": "sg13_hv_nmos",
+    "geometry_um": [
+      0.45,
+      0.3
+    ],
+    "model": "hisim",
+    "fit_evaluations": 30,
+    "heldout_max_relative": 0.7191423939328864,
+    "heldout_p95_relative": 0.7058711738946073,
+    "card": [
+      ".model c0 nmos level=73 xldld=0 tox=7.4256e-09",
+      "+ vfbc=-1.3499999761",
+      "+ nsubc=7.3034877068e+17",
+      "+ muecb0=580.70460432",
+      "+ mueph0=0.015",
+      "+ vmax=7860118.0726",
+      "+ clm1=0.24"
+    ]
+  },
+  {
+    "device": "sg13_hv_nmos",
+    "geometry_um": [
+      0.45,
+      0.3
+    ],
+    "model": "bsim",
+    "fit_evaluations": 30,
+    "heldout_max_relative": 0.04925182894833524,
+    "heldout_p95_relative": 0.01758816062885446,
+    "card": [
+      ".model c0 nmos level=54 version=4.6.1 toxe=7.4256e-09",
+      "+ vth0=0.33746335576",
+      "+ nfactor=0.93645805362",
+      "+ voff=-0.11215619311",
+      "+ u0=0.047212919537",
+      "+ ua=2.6280419107e-13",
+      "+ ub=2.6115821026e-18",
+      "+ vsat=130781.07612",
+      "+ eta0=0.59997804697",
+      "+ rdsw=1.6945527598",
+      "+ pclm=0.23566264322",
+      "+ pdiblc2=0.046035838708"
+    ]
+  }
+]

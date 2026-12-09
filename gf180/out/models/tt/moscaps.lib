@@ -1,0 +1,42 @@
+* GF180D moscaps, tt
+* Model data copyright 2022 GlobalFoundries PDK Authors. Licensed under Apache-2.0.
+
+.subckt cap_nmos_03v3 1 2 c_length=1u c_width=1u dtemp=0 m=1
+.func logcosh(z) {abs(z)+ln(1+exp(-2*abs(z)))}
+Cmos 1 2 Q={m*1*c_length*c_width*((0.002003)*x+(0.00198)/(6.25)*(logcosh((6.25)*x+(-3.9375))-logcosh(-3.9375)))}
+.ends cap_nmos_03v3
+
+.subckt cap_pmos_03v3 1 2 c_length=1u c_width=1u dtemp=0 m=1
+.func logcosh(z) {abs(z)+ln(1+exp(-2*abs(z)))}
+Cmos 1 2 Q={m*1*c_length*c_width*((0.0019980000000000002)*x+(0.0019599999999999999)/(-6.25)*(logcosh((-6.25)*x+(-4.9375))-logcosh(-4.9375)))}
+.ends cap_pmos_03v3
+
+.subckt cap_nmos_06v0 1 2 c_length=1u c_width=1u dtemp=0 m=1
+.func logcosh(z) {abs(z)+ln(1+exp(-2*abs(z)))}
+Cmos 1 2 Q={m*1*c_length*c_width*((0.0011069999999999999)*x+(0.00107)/(6.25)*(logcosh((6.25)*x+(-4.1875))-logcosh(-4.1875)))}
+.ends cap_nmos_06v0
+
+.subckt cap_pmos_06v0 1 2 c_length=1u c_width=1u dtemp=0 m=1
+.func logcosh(z) {abs(z)+ln(1+exp(-2*abs(z)))}
+Cmos 1 2 Q={m*1*c_length*c_width*((0.0011069999999999999)*x+(0.00107)/(-6.25)*(logcosh((-6.25)*x+(-5.75))-logcosh(-5.75)))}
+.ends cap_pmos_06v0
+
+.subckt cap_nmos_03v3_b 1 2 c_length=1u c_width=1u dtemp=0 m=1
+.func logcosh(z) {abs(z)+ln(1+exp(-2*abs(z)))}
+Cmos 1 2 Q={m*1*c_length*c_width*((0.0024580000000000001)*x+(0.0015330000000000001)/(1.5151520000000001)*(logcosh((1.5151520000000001)*x+(0.56060600000000005))-logcosh(0.56060600000000005)))}
+.ends cap_nmos_03v3_b
+
+.subckt cap_pmos_03v3_b 1 2 c_length=1u c_width=1u dtemp=0 m=1
+.func logcosh(z) {abs(z)+ln(1+exp(-2*abs(z)))}
+Cmos 1 2 Q={m*1*c_length*c_width*((0.0024350000000000001)*x+(0.0015399999999999999)/(-1.6666700000000001)*(logcosh((-1.6666700000000001)*x+(0.65000000000000002))-logcosh(0.65000000000000002)))}
+.ends cap_pmos_03v3_b
+
+.subckt cap_nmos_06v0_b 1 2 c_length=1u c_width=1u dtemp=0 m=1
+.func logcosh(z) {abs(z)+ln(1+exp(-2*abs(z)))}
+Cmos 1 2 Q={m*1*c_length*c_width*((0.0012930000000000001)*x+(0.00086300000000000005)/(1.052632)*(logcosh((1.052632)*x+(0.736842))-logcosh(0.736842)))}
+.ends cap_nmos_06v0_b
+
+.subckt cap_pmos_06v0_b 1 2 c_length=1u c_width=1u dtemp=0 m=1
+.func logcosh(z) {abs(z)+ln(1+exp(-2*abs(z)))}
+Cmos 1 2 Q={m*1*c_length*c_width*((0.001325)*x+(0.00086499999999999999)/(-1.4285699999999999)*(logcosh((-1.4285699999999999)*x+(0.64285700000000001))-logcosh(0.64285700000000001)))}
+.ends cap_pmos_06v0_b
