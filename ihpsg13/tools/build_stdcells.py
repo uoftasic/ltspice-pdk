@@ -2,7 +2,9 @@
 
 import json
 import re
-from common import CORNERS, OUT, PDK_COMMIT, ROOT, MODELS, sha256, write
+from common import CORNERS, OUT, PDK_COMMIT, MODELS, sha256, write
+from convergence import LOGIC_PATH
+from ihp_symbols import drawing, SOURCE_DIR
 from spice_parse import logical_lines, split_assignments
 from fit_logic import GEOS, SOURCE, FIT
 
@@ -27,59 +29,12 @@ def family(name):
     return re.sub(r"_\d+$", "", name.removeprefix("sg13g2_"))
 
 
-def drawing(name, pins):
-    # Reuse gate outlines with just the two supply pins used by SG13.
-    kind = family(name)
-    template = ROOT.parent / "sky130/out/symbols/sky130_fd_sc_hd" / f"sky130_fd_sc_hd__{kind}.asy"
-    if not re.fullmatch(r"inv|buf|x?n?(and|or)[234]|xnor2", kind) or not template.exists():
-        return None
-    lines = template.read_text().splitlines()
-    roles = {"VPWR": "VDD", "VGND": "VSS"}
-    coords = {}
-    removed = set()
-    for i, line in enumerate(lines):
-        if line.startswith("PIN "):
-            label = lines[i + 1].split()[-1]
-            if label in ("VPB", "VNB"):
-                removed.add(tuple(line.split()[1:3]))
-                continue
-            coords[roles.get(label, label)] = line
-    if set(coords) != set(pins):
-        return None
-    body = []
-    for line in lines:
-        if line.startswith(("PIN", "SYMATTR")) or line.endswith((" VPB", " VNB")):
-            continue
-        if line.startswith("LINE ") and any(tuple(line.split()[j : j + 2]) in removed for j in (2, 4)):
-            continue
-        body.append(line.replace(" VPWR", " VDD").replace(" VGND", " VSS"))
-    return body, coords
-
-
 def symbol(name, pins):
-    art = drawing(name, pins)
-    if art:
-        lines, coords = art
-    else:
-        ins = [p for p in pins[:-2] if p not in OUTPUTS]
-        outs = [p for p in pins[:-2] if p in OUTPUTS]
-        height = 32 * (1 + max(1, len(ins), len(outs)))
-        # On large cells place the family name between rows of pin labels.
-        label_y = height // 2
-        if height > 64 and label_y % 32 == 0:
-            label_y += 16
-        lines = [
-            "Version 4",
-            "SymbolType CELL",
-            f"RECTANGLE Normal 0 0 160 {height}",
-            "WINDOW 0 168 -16 Left 1",
-            f"WINDOW 3 80 {height+40} Center 1",
-            f"TEXT 80 {label_y} Center 1 {family(name).upper()}",
-        ]
-        coords = {"VDD": "PIN 80 0 TOP 8", "VSS": f"PIN 80 {height} BOTTOM 8"}
-        for ports, x, side in ((ins, 0, "LEFT"), (outs, 160, "RIGHT")):
-            for i, p in enumerate(ports, 1):
-                coords[p] = f"PIN {x} {i*32} {side} 8"
+    lines, coords = drawing(name, family(name), pins, OUTPUTS)
+    endpoints = {tuple(line.split()[j : j + 2]) for line in lines if line.startswith("LINE ") for j in (2, 4)}
+    for pin, loc in coords.items():
+        if tuple(loc.split()[1:3]) not in endpoints:
+            raise ValueError(f"{name}: no line meets pin {pin}")
     lines += [
         f"SYMATTR Value {name}",
         "SYMATTR Prefix X",
@@ -151,7 +106,7 @@ def build():
                 f"Cgd g d {cgd}",
                 f"Cdb d b {cdb}",
                 f"Csb s b {cdb}",
-                "Rpath d s 1T noiseless",
+                LOGIC_PATH,
                 f".ends ihplogic{i}",
             ]
         lines += ['.include "sg13g2_logic_cells.lib"', f".endl {c}"]

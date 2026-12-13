@@ -109,6 +109,7 @@ PDK: IHP-Open-PDK `e73adb4045731ddec21634146d536380057f6a26` (local copy `63b8b4
 
 ## Varactor
 
+- Rww is noiseless to match the PDK behavioral resistor. The isolated shot-noise bias uses a 1 ohm load behind 1e15 H to reject signal feedthrough down to 1 mHz.
 - `dsubw` (ngspice level-1 diode with jsw/ns, cjp/php/mjsw) uses the junction subckt of diodes.lib (`sg13dj_var_dsubw`).
 - `m` on sg13_hv_svaricap multiplies every element (as ngspice's subckt m does); the mosvar instances get m = Nx*Ny*m.
 - `sg13_hv_svaricap` mosvar card: IGINVLW = IGOVW = IGCHVLW = IGOVHVW = 0, so the gate tunnelling currents and their shot noise are exactly 0 although SWIGATE = 1; NPO = 1e27 (no poly surface-potential correction); DNSUBO = 0 (bias-independent doping); SWRES = 1; RACNOISE = 1 (rac noise at the zero-bias conductance gac0). Asserted by the converter.

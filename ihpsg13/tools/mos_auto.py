@@ -12,6 +12,7 @@ import numpy as np
 
 from build_mos_ac import linearize
 from common import MOS_SECTION, NOTICE, write
+from convergence import DIRECT_PATH
 from psp_card import CARD, PSP_VA
 from psp_target import PSP
 from reference_mos import DEVICES
@@ -159,7 +160,7 @@ def generate(path, limit=30):
                     result.append(f".subckt {inst.sub} D G S B")
                     # LTspice's topology check ignores controlled conductances
                     # on high-impedance nodes such as a diode-connected mirror.
-                    result.append("Rdcpath D S 1e15 noiseless")
+                    result.append(DIRECT_PATH.replace(" d s ", " D S "))
                     result.extend(
                         linearize(
                             psp[inst.device], **dim, temp=temp, vd=vd, vg=vg, vb=vb, affine=True, dc_only=dc

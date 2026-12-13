@@ -11,17 +11,17 @@ LINE Normal -32 16 -32 32
 LINE Normal -32 16 -24 16
 LINE Normal -32 -32 -32 -16
 LINE Normal -32 -16 -24 -16
-LINE Normal -32 -48 -32 -40
-LINE Normal -32 48 -32 40
 ARC Normal -20 -24 28 24 4 24 4 -24
-TEXT -44 -38 Left 1 A
-TEXT -44 -6 Left 1 B
-TEXT 44 -6 Right 1 X
-TEXT -44 26 Left 1 C
-TEXT -32 -56 Center 0 VDD
-TEXT -32 56 Center 0 VSS
-WINDOW 0 -23 1 Left 1
-WINDOW 3 -16 72 Center 1
+TEXT -45 -39 Left 0 A
+TEXT -45 -7 Left 0 B
+TEXT -45 25 Left 0 C
+TEXT 45 -7 Right 0 X
+LINE Normal -32 -48 -32 -38
+TEXT -28 -44 Left 0 VDD
+LINE Normal -32 48 -32 38
+TEXT -28 44 Left 0 VSS
+WINDOW 0 0 -62 Center 1
+WINDOW 3 0 64 Center 1
 SYMATTR Value sg13g2_and3_2
 SYMATTR Prefix X
 SYMATTR Description IHP sg13g2_and3_2. Use .lib ihp-sg13g2/stdcells/sg13g2_logic.lib tt. Connect VDD and VSS.

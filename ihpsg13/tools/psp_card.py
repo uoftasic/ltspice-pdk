@@ -22,13 +22,13 @@ INSTANCE = ("l", "w", "nf", "mult", "as", "ad", "ps", "pd", "dta")
 INSTANCE_FIXED = {"ngcon": 2.0, "delvto": 0.0, "factuo": 1.0}
 
 
-def card(device: str, section: str = "mos_tt"):
+def card(device: str, section: str = "mos_tt", *, overrides=None):
     """Return (numeric card entries, wrapper-dependent entries as expressions, deck params)."""
     kind = "lv" if "_lv_" in device or device == "nmoscl_psp" else "hv"
     deck = load(MODELS / CORNER_FILE[kind], lib_section=section)
     name = device if device == "nmoscl_psp" else CARD[device]
     model = next(m for m in deck.models if m.name == name)
-    ev = Evaluator(deck.params)
+    ev = Evaluator(deck.params, overrides)
     numeric, wrapper = {}, {}
     for k, v in model.params:
         k = k.lower()
@@ -43,12 +43,15 @@ def card(device: str, section: str = "mos_tt"):
     return numeric, wrapper, deck.params
 
 
-def compile_device(device: str, section: str = "mos_tt", gmin: float = 1e-12, *, spectra=False):
+def compile_device(device: str, section: str = "mos_tt", gmin: float = 1e-12, *, spectra=False, overrides=None,
+                   mismatch=False):
     """Compile PSP for a device; instance parameters, wrapper-dependent card entries and
     $temperature stay symbolic (leaves p:<name>, p:card_<name>, p:$temperature)."""
-    numeric, wrapper, deck_params = card(device, section)
+    numeric, wrapper, deck_params = card(device, section, overrides=overrides)
     values = {**numeric, **{k: f"card_{k}" for k in wrapper}}
     instance = {**{k: k for k in INSTANCE}, **INSTANCE_FIXED}
+    if mismatch:
+        instance.update(delvto="mm_vt",factuo="mm_u")
     skip = ("OPinfo", "noise_stamps" if spectra else "noise")
     model = compile_va(PSP_VA, values, instance, simparams={"gmin": gmin}, skip_blocks=skip)
     return model, wrapper, deck_params

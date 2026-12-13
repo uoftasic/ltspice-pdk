@@ -22,6 +22,7 @@ import re
 from collections import Counter
 
 from common import lt_expr
+from convergence import DIRECT_PATH, HV_NMOS_LIMIT, IMPACT_FLOOR
 from psp_card import compile_device
 from va_compile import BIAS, CONST, INST, Model, Node, topo
 
@@ -69,6 +70,9 @@ class Emitter:
         self.m = model
         self.find = model.node_map()
         self.wrapper = wrapper
+        self.leaves = LEAF
+        self.impact_voltage = None
+        self.impact_count = 0
         self.names: dict[int, str] = {}      # materialized node id -> param name or V(helper)
         self.params: list[str] = []
         self.helpers: list[str] = []
@@ -85,7 +89,7 @@ class Emitter:
         name = n.val
         if name.startswith("card_"):
             return name
-        return LEAF[name]
+        return self.leaves[name]
 
     def text(self, n: Node) -> str:
         if n.id in self.names:
@@ -100,7 +104,16 @@ class Emitter:
             s = self.leaf(n)
         else:
             a = [self.text(x) for x in n.args]
-            if n.op in _INFIX:
+            # PSP evaluates the impact exponent only for positive delVsat.
+            # A separately stamped helper is evaluated even on the inactive
+            # branch. Its 1e-30 denominator can inject ~1e31 V into Newton.
+            # At 100 uV the supported cards are already in the negligible
+            # tail of expl(-A2_T / delVsat). Leave the current gate intact.
+            if (self.impact_voltage is not None and n.op == "add" and n.args[0] is self.impact_voltage
+                    and n.args[1].op == "c" and n.args[1].val[0] == 1e-30):
+                self.impact_count += 1
+                s = f"(max({a[0]},{IMPACT_FLOOR})+{a[1]})"
+            elif n.op in _INFIX:
                 s = f"({a[0]}{_INFIX[n.op]}{a[1]})"
             elif n.op == "neg":
                 s = f"(-{a[0]})"
@@ -365,9 +378,20 @@ def initialize_helpers(lines):
 
 
 def subckt(device: str, section: str = "mos_tt", thresholds=(T_SHARED, T_SIZE),
-           *, lumped=False, charges=False, direct=False, **options) -> list[str]:
-    model, wrapper, _ = compile_device(device, section, spectra=direct)
+           *, lumped=False, charges=False, direct=False, overrides=None, local_params=None, **options) -> list[str]:
+    model, wrapper, _ = compile_device(device, section, spectra=direct, overrides=overrides,
+                                       mismatch=bool(local_params))
     em = Emitter(model, wrapper, thresholds, **options)
+    if direct:
+        delta = model.variables["delVsat"]
+        em.impact_voltage = delta.args[1] if delta.op == "if" else delta
+        # The HV NMOS surface-potential iteration can overflow on an
+        # intermediate Newton iterate even at a 33 mV gate increment.
+        # Bound internal helper voltages only, never the terminal currents.
+        if device == "sg13_hv_nmos" and em.clamp is None:
+            em.clamp = HV_NMOS_LIMIT
+    if local_params:
+        em.leaves = dict(LEAF, w="mm_w", l="mm_l", mm_vt="mm_vt", mm_u="mm_u")
     if lumped:
         # Match PSP.terminal_charges(): neglect gate and bulk spreading resistance.
         find = em.find
@@ -380,8 +404,12 @@ def subckt(device: str, section: str = "mos_tt", thresholds=(T_SHARED, T_SIZE),
     if direct:
         roots.extend(model.noise_vars[key] for key in NOISE_KEYS)
     em.run(roots)
+    if direct and em.impact_count != 1:
+        raise ValueError(f"{device}: review PSP delVsat expression before emitting direct model")
     header = HEADER.replace("0.34u", "0.28u") if device.endswith("pmos") else HEADER
-    lines = [f".subckt {device} d g s b {header}", *WRAPPER_PARAMS]
+    if local_params:
+        header += " mm_id=0"
+    lines = [f".subckt {device} d g s b {header}", *WRAPPER_PARAMS, *(local_params or [])]
     for k, e in sorted(wrapper.items()):
         lines.append(f".param card_{k}={{{lt_expr(e)}}}")
     lines += em.params
@@ -402,7 +430,7 @@ def subckt(device: str, section: str = "mos_tt", thresholds=(T_SHARED, T_SIZE),
         lines.append(f"Bq{k} {em.node_name(a)} {em.node_name(b)} I={{ddt({em.text(v)})}}")
     if direct:
         lines.extend(noise_sources(em))
-        lines.append("Rdcpath d s 1e15 noiseless")
+        lines.append(DIRECT_PATH)
         initialize_helpers(lines)
     lines.append(f".ends {device}")
     return lines

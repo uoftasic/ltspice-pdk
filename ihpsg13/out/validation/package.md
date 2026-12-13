@@ -12,6 +12,7 @@ The harness limits each batch to six threads. The example checks use the Alterna
 | mos_noise.cir | 123 | No | Drain noise 1.63e-12 to 1.8e-09 A/sqrt(Hz) |
 | mos_qs_switching.cir | 948 | No | One falling and one rising output edge in 9 ns |
 | mos_sweep.cir | 453 | No | Final drain currents 0.331, 0.688, 1.438 mA |
+| mos_switching.cir | 942 | No | One falling and one rising output edge in 9 ns |
 
 ## Logic convergence
 

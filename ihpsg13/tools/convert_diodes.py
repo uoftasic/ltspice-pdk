@@ -110,7 +110,7 @@ class Model:
         return f"sg13dj_{self.scope}_{self.name}".lower()
 
 
-def junction(md: Model) -> list[str]:
+def junction(md: Model, *, noise_bias_resistance="1e9") -> list[str]:
     P = md.p
     rs_on = md.g("rs") and md.num("rs") != 0
     rsw_on = md.g("rsw") and md.num("rsw") != 0
@@ -265,7 +265,7 @@ def junction(md: Model) -> list[str]:
     for tag, node, fn in branches:
         L += [f"* noise of {fn}: shot 2q|I|" + ("" if kf == 0 else ", flicker kf*|I/m|^af/f*m"),
               f"Bz{tag} z0{tag} 0 V=vt*log(1+{KN!r}*abs({fn}(V({node},c)))/isn)",
-              f"Lz{tag} z0{tag} z{tag} 1e15 Rser=0", f"Rz{tag} z{tag} 0 1e9 noiseless",
+              f"Lz{tag} z0{tag} z{tag} 1e15 Rser=0", f"Rz{tag} z{tag} 0 {noise_bias_resistance} noiseless",
               f"Ez{tag} e{tag} 0 z{tag} 0 1", f"Dn{tag} e{tag} s{tag} dn", f"Vn{tag} s{tag} 0 0",
               f"Fn{tag} 0 h{tag} Vn{tag} {KN ** -0.5!r}",
               f"Lh{tag} h{tag} 0 1e15 Rser=0", f"Rh{tag} h{tag} 0 1 noiseless",

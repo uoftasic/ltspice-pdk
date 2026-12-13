@@ -85,6 +85,7 @@ def main(argv):
     import build_psp
     import build_symbols
     import build_stdcells
+    import symbol_gallery
     import convert_capacitors
     import convert_diodes
     import convert_hbt
@@ -106,6 +107,7 @@ def main(argv):
     outputs.append(build_psp.build())
     outputs.extend(build_symbols.build())
     outputs.extend(build_stdcells.build())
+    symbol_gallery.main()
     log.add("Standard cells", "Original explicit-supply SPICE connectivity plus a native switching "
             "approximation fitted per geometry and corner. Select just one cell deck.")
     log.add("MOS", "Quasi-static PSP with terminal charges and uncorrelated noise. "
@@ -114,6 +116,7 @@ def main(argv):
     sources = sorted(MODELS.glob("*.lib")) + sorted(VA.rglob("*.va")) + sorted(VA.rglob("*.include"))
     sources.append(convert_moscap.RELEASE_FIT)
     sources.extend([build_stdcells.SOURCE, build_stdcells.FIT])
+    sources.extend(sorted(build_stdcells.SOURCE_DIR.glob("*.sym")))
     manifest(LIBDIR / "MANIFEST.json", sources, outputs + [OUT / "convert_log.md"])
     print("built:", ", ".join(str(p.relative_to(OUT)) for p in outputs))
 

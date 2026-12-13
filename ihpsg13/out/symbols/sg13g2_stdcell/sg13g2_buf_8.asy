@@ -5,14 +5,14 @@ LINE Normal -16 -16 16 0
 LINE Normal -16 16 16 0
 LINE Normal 16 0 32 0
 LINE Normal -32 0 -16 0
-LINE Normal -16 -32 -16 -24
-LINE Normal -16 32 -16 24
-TEXT -28 -6 Left 1 A
-TEXT 28 -6 Right 1 X
-TEXT -16 -40 Center 0 VDD
-TEXT -16 40 Center 0 VSS
-WINDOW 0 2 17 Left 1
-WINDOW 3 0 56 Center 1
+TEXT -29 -7 Left 0 A
+TEXT 29 -7 Right 0 X
+LINE Normal -16 -32 -16 -22
+TEXT -12 -28 Left 0 VDD
+LINE Normal -16 32 -16 22
+TEXT -12 28 Left 0 VSS
+WINDOW 0 0 -46 Center 1
+WINDOW 3 0 48 Center 1
 SYMATTR Value sg13g2_buf_8
 SYMATTR Prefix X
 SYMATTR Description IHP sg13g2_buf_8. Use .lib ihp-sg13g2/stdcells/sg13g2_logic.lib tt. Connect VDD and VSS.

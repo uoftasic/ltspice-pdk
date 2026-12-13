@@ -19,8 +19,8 @@ Select ihp-sg13g2 in F2. For MOSFETs and MOS clamps use
 .lib "ihp-sg13g2\ihp_sg13g2_mos.lib" tt
 Use SI units, e.g. l=0.13u w=1u. Try mos_sweep.cir first. The experimental
 PSP model can be slow. It sets circuit-wide itl1 and itl2 to 300.
-For inverter transients see mos_qs_switching.cir. Select the alternative
-ihp_sg13g2_mos_qs.lib alone for this example. It shares the four MOSFET
+For a direct inverter transient see mos_switching.cir. The simplified
+mos_qs_switching.cir uses ihp_sg13g2_mos_qs.lib alone. It shares the four MOSFET
 names and omits noise, gate and bulk spreading resistances and clamps.
 
 For IHP logic select ihp-sg13g2/sg13g2_stdcell in F2. Connect VDD and VSS.

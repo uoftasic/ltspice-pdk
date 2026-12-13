@@ -38,6 +38,12 @@ def simulate(folder, tag, s, solver, cached):
     recovery = "succeeded in finding the operating point" in log
     if not recovery and re.search(r"failed|singular", log, re.I):
         raise ValueError(str(path))
+    op = path.with_suffix(".op.raw")
+    if op.exists():
+        # Source stepping may report success with a NaN starting point.
+        initial = read_raw(op.read_bytes())
+        if not initial or any(not x.size or not np.isfinite(x).all() for x in initial.values()):
+            raise ValueError(f"Invalid initial operating point in {op}")
     return read_raw(path.with_suffix(".raw").read_bytes()), recovery
 
 
@@ -128,7 +134,7 @@ def example(name, plot):
         counts = [transitions(n) for n in ("clk", "half", "quarter")]
         require(t[-1] >= 33.999e-9 and counts == [32, 16, 8])
         return "32, 16 and 8 transitions on clk, half and quarter"
-    if name == "mos_qs_switching":
+    if name in ("mos_qs_switching","mos_switching"):
         y = plot["v(out)"]
         require(
             t[-1] >= 8.999e-9 and transitions("out") == 2 and y[0] > 1.4 and y[-1] > 1.4 and y.min() < 0.1
@@ -146,7 +152,7 @@ def examples(cached):
         results.append(
             f"| {p.name} | {len(next(iter(plot.values())))} | {'Yes' if stepped else 'No'} | {check} |"
         )
-    if len(results) != 7:
+    if len(results) != 8:
         raise ValueError("Unexpected example count")
     return results
 

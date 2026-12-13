@@ -42,6 +42,7 @@ def package_files(project, name, libraries, model_dirs):
     files["INSTALL.txt"] = ROOT / "tools" / "INSTALL.txt"
     if project == "ihpsg13":
         files["IHP-USAGE.md"] = ROOT / project / "USAGE.md"
+        files["IHP-SYMBOLS.svg"] = out / "validation/stdcells/symbols.svg"
     return files
 
 

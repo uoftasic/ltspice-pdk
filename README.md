@@ -20,7 +20,7 @@ Community LTspice ports of SKY130A, GF180MCU-D, and IHP SG13G2. Download the ZIP
 | GF180MCU-D | `lib\sub\gf180\examples\inverter_tt.net` |
 | IHP SG13G2 | `lib\sub\ihp-sg13g2\examples\logic_divider.cir` |
 
-**IHP users** can open `IHP-USAGE.md` in the ZIP or read the [usage and convergence guide](ihpsg13/USAGE.md). For logic, load only the standard-cell library. For individual MOSFETs, choose the direct library for DC, AC and noise or the simplified QS library for switching. Both MOS libraries define the same four transistor names.
+**IHP users** can open `IHP-USAGE.md` in the ZIP or read the [usage and convergence guide](ihpsg13/USAGE.md). For logic, load only the standard-cell library. The direct MOS library supports DC, AC, noise and the [loaded inverter transient](ihpsg13/out/examples/mos_switching.cir). The simplified QS library remains available for switching. Select only one MOS library because both define the same four transistor names.
 
 ### Use in your own schematics
 

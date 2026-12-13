@@ -7,6 +7,7 @@ __pycache__/
 /ihpsg13/pdk_main/
 /ihpsg13/pdk/ngspice/osdi/
 /ihpsg13/pdk/xyce/plugins/
+/ihpsg13/out/process/
 
 # Simulation outputs and scratch directories. Keep reports and summary data.
 *.raw
