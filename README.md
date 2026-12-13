@@ -46,6 +46,20 @@ For standard cells, add an `.include` for the matching deck under the PDK's `std
 
 Each PDK directory (`sky130/`, `gf180/`, and `ihpsg13/`) keeps its converter in `tools/`, its input snapshot in `pdk/`, and its generated files and validation reports in `out/`. The individual PDK readmes document regeneration and supported device ranges. The separate IHP upstream checkout at `ihpsg13/pdk_main/` is ignored by this repo.
 
+The input snapshots are verbatim PDK files, so they are not committed. Each `pdk.lock.json` lists the files, where they come from in an installed PDK and their SHA-256. Fill the snapshots before running a converter, either from a local install or from a running [iic-osic-tools](https://github.com/iic-jku/iic-osic-tools) container. The lock files match the 2026.11 image.
+
+```powershell
+python tools/fetch_pdks.py                        # PDKs under $PDK_ROOT, default /foss/pdks
+python tools/fetch_pdks.py --container <name>     # or read them from a running container
+```
+
+The tools that run LTspice or the ngspice container read two environment variables:
+
+| Variable | Default | Used for |
+| --- | --- | --- |
+| `LTSPICE_EXE` | `C:\Program Files\ADI\LTspice\LTspice.exe` | LTspice batch runs |
+| `LTSPICE_PDK_CONTAINER` | `chipalooza-sky130` (`iic-osic-tools_xvnc` for gf180) | ngspice reference runs and `fetch_pdks.py --container` |
+
 After refreshing the converter outputs, rebuild the linked downloads from the repo root with Python 3.10 or newer:
 
 ```powershell

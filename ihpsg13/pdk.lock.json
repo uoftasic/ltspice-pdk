@@ -1,0 +1,821 @@
+{
+ "pdk": "ihp-sg13g2",
+ "files": {
+  "pdk/ngspice/.spiceinit": {
+   "source": "libs.tech/ngspice/.spiceinit",
+   "sha256": "adf344957f69367ec881b8e5a998ea7b5818680e9fe6324d568b08b026b30a45"
+  },
+  "pdk/ngspice/models/cap_cmomf.lib": {
+   "source": "libs.tech/ngspice/models/cap_cmomf.lib",
+   "sha256": "410001def252a236f221442efcea6353874d1614db593db4142ea3b8a499a207"
+  },
+  "pdk/ngspice/models/cap_cmomi.lib": {
+   "source": "libs.tech/ngspice/models/cap_cmomi.lib",
+   "sha256": "ae6270ea4abf6ad409065d6d24df2a9aa5b121cba3d6facbc14d6a3ceb7b424f"
+  },
+  "pdk/ngspice/models/capacitors_mod.lib": {
+   "source": "libs.tech/ngspice/models/capacitors_mod.lib",
+   "sha256": "ff9eb4cc9fdccc0645d9db0bd37e25e9fee2a633765910a7f55ac2084c49695f"
+  },
+  "pdk/ngspice/models/capacitors_mod_mismatch.lib": {
+   "source": "libs.tech/ngspice/models/capacitors_mod_mismatch.lib",
+   "sha256": "6c550362c762362e276f0ed0a4f875616ab6a9de853f1a8f6851b52676ea6f77"
+  },
+  "pdk/ngspice/models/capacitors_stat.lib": {
+   "source": "libs.tech/ngspice/models/capacitors_stat.lib",
+   "sha256": "68d2ef41174bcfae5997b355c4fd3dbe4f2b8ec4be30ff79d474052b3be1715a"
+  },
+  "pdk/ngspice/models/cornerCAP.lib": {
+   "source": "libs.tech/ngspice/models/cornerCAP.lib",
+   "sha256": "4fc4a0f17ca2aef66ca38c2d2e7cead3307b69508d304ed073129565ec1c3e56"
+  },
+  "pdk/ngspice/models/cornerDIO.lib": {
+   "source": "libs.tech/ngspice/models/cornerDIO.lib",
+   "sha256": "28e747e8f7437a3f539c5cc36f50c9d17c57c03ed463a4c9ee8f0a93a823fe0b"
+  },
+  "pdk/ngspice/models/cornerHBT.lib": {
+   "source": "libs.tech/ngspice/models/cornerHBT.lib",
+   "sha256": "b907e1b9681d4ca389e511525dda0babe4193e9893d1ba07fad5751e6a08eddd"
+  },
+  "pdk/ngspice/models/cornerMOSCAP.lib": {
+   "source": "libs.tech/ngspice/models/cornerMOSCAP.lib",
+   "sha256": "68f3fc5450d6185cc45360662a0ca9d2640a31db3a082bc2af7ec589d2bfd807"
+  },
+  "pdk/ngspice/models/cornerMOShv.lib": {
+   "source": "libs.tech/ngspice/models/cornerMOShv.lib",
+   "sha256": "5a1f862dc304fdfe2fb9758b15d54809a688d83c3ce981dad2e8473b3e93481a"
+  },
+  "pdk/ngspice/models/cornerMOSlv.lib": {
+   "source": "libs.tech/ngspice/models/cornerMOSlv.lib",
+   "sha256": "03d505847c880d233b341be115a1e5460edf4d8e9b3e8a7df791a52fa4455d67"
+  },
+  "pdk/ngspice/models/cornerRES.lib": {
+   "source": "libs.tech/ngspice/models/cornerRES.lib",
+   "sha256": "e0432415be26b0e530ea1acea44000c42d65904b406955464e4a7f97e95bfa2c"
+  },
+  "pdk/ngspice/models/diodes.lib": {
+   "source": "libs.tech/ngspice/models/diodes.lib",
+   "sha256": "e6211bd0318122fbeb707498ede893223c332098cbb21c441b28b9d8c365e83d"
+  },
+  "pdk/ngspice/models/resistors_mod.lib": {
+   "source": "libs.tech/ngspice/models/resistors_mod.lib",
+   "sha256": "b79812f31c7b757013a872fe419ad8c1cea3416f77f82826ac3ba34a4506e60d"
+  },
+  "pdk/ngspice/models/resistors_stat.lib": {
+   "source": "libs.tech/ngspice/models/resistors_stat.lib",
+   "sha256": "15b87c1af76d3a010ec28bf56f9a6f2f0c2874f95bc8f42dafba91f580380b02"
+  },
+  "pdk/ngspice/models/sg13g2_bondpad.lib": {
+   "source": "libs.tech/xyce/models/sg13g2_bondpad.lib",
+   "sha256": "19b3edd62d507bfaf03633b3dc3e89b4ab4d43187a309e8fc665cc5af28a0a4f"
+  },
+  "pdk/ngspice/models/sg13g2_dschottky_nbl1_mod.lib": {
+   "source": "libs.tech/ngspice/models/sg13g2_dschottky_nbl1_mod.lib",
+   "sha256": "c3552c165acd21524043ff9a9b3938c71565722466e9568cf6b109408d5ff6da"
+  },
+  "pdk/ngspice/models/sg13g2_dschottky_nbl1_stat.lib": {
+   "source": "libs.tech/xyce/models/sg13g2_dschottky_nbl1_stat.lib",
+   "sha256": "730c857bbaabb0c7876eb21b9b60a6882955db388956d082615763559c61d262"
+  },
+  "pdk/ngspice/models/sg13g2_esd.lib": {
+   "source": "libs.tech/ngspice/models/sg13g2_esd.lib",
+   "sha256": "4a4fb26a87f64bc6ed807f161cc7b3afaeb8d5ca7230b08ebba728e805caa925"
+  },
+  "pdk/ngspice/models/sg13g2_hbt_mod.lib": {
+   "source": "libs.tech/ngspice/models/sg13g2_hbt_mod.lib",
+   "sha256": "370f15b1a125a58cc44964cc7291f7d018e7b74c6731bd332a00fab53f94503d"
+  },
+  "pdk/ngspice/models/sg13g2_hbt_stat.lib": {
+   "source": "libs.tech/ngspice/models/sg13g2_hbt_stat.lib",
+   "sha256": "badafaca780a89ab2a7a2ebb4b3e04d0f482e0f52f6c6677f29c419fd99fccc2"
+  },
+  "pdk/ngspice/models/sg13g2_moscap_mismatch.lib": {
+   "source": "libs.tech/ngspice/models/sg13g2_moscap_mismatch.lib",
+   "sha256": "347786491f820dc1b74720f543dea2ec2d84ee0c3c8bafd8bb334563bd4487da"
+  },
+  "pdk/ngspice/models/sg13g2_moscap_mod.lib": {
+   "source": "libs.tech/ngspice/models/sg13g2_moscap_mod.lib",
+   "sha256": "4873c91eb09fbd167d3239683535d7cb72c6a66ff7419a08ef2817e80c4d2f8d"
+  },
+  "pdk/ngspice/models/sg13g2_moscap_mod_mismatch.lib": {
+   "source": "libs.tech/ngspice/models/sg13g2_moscap_mod_mismatch.lib",
+   "sha256": "a8f5c79bb5327569e6fb7fdc3c4e64995f817fbdbc00931f4e3b19151d0cf112"
+  },
+  "pdk/ngspice/models/sg13g2_moscap_parm.lib": {
+   "source": "libs.tech/ngspice/models/sg13g2_moscap_parm.lib",
+   "sha256": "52e62c52e7097b3da032ba44127dd478821ee5263b065621f5cf45fc7ffc0490"
+  },
+  "pdk/ngspice/models/sg13g2_moscap_stat.lib": {
+   "source": "libs.tech/ngspice/models/sg13g2_moscap_stat.lib",
+   "sha256": "38bb882ac751c3e33da6deeb55d00a7526f2057ad3baab9b4f91945361dff817"
+  },
+  "pdk/ngspice/models/sg13g2_moshv_mismatch.lib": {
+   "source": "libs.tech/ngspice/models/sg13g2_moshv_mismatch.lib",
+   "sha256": "2e9612bdb8252c281f422511039dc9b3ea983892aec89f8ef3361592e68fed09"
+  },
+  "pdk/ngspice/models/sg13g2_moshv_mod.lib": {
+   "source": "libs.tech/ngspice/models/sg13g2_moshv_mod.lib",
+   "sha256": "58ce3084c253f2d3753c3b95386e8f4b81dcadfed4f4503dce56862a556c3328"
+  },
+  "pdk/ngspice/models/sg13g2_moshv_mod_mismatch.lib": {
+   "source": "libs.tech/ngspice/models/sg13g2_moshv_mod_mismatch.lib",
+   "sha256": "75c30f6975aad4cfe95af7c80fcea142ab0df6c9d7667c09120c7d0c9b814801"
+  },
+  "pdk/ngspice/models/sg13g2_moshv_parm.lib": {
+   "source": "libs.tech/ngspice/models/sg13g2_moshv_parm.lib",
+   "sha256": "eea5bbed39184cb1e2654ae29425a9ed6ee2f2341d6cb76c472591c75237bd35"
+  },
+  "pdk/ngspice/models/sg13g2_moshv_stat.lib": {
+   "source": "libs.tech/ngspice/models/sg13g2_moshv_stat.lib",
+   "sha256": "cd30f22637e41fdbbaba506ebe0f17746b8438027e4651a7a87b241a39d68903"
+  },
+  "pdk/ngspice/models/sg13g2_moslv_mismatch.lib": {
+   "source": "libs.tech/ngspice/models/sg13g2_moslv_mismatch.lib",
+   "sha256": "2d3251e2d42eadb0f8af152a4915fdc60a68bceb95a2d17a52f90cfb34b7e63e"
+  },
+  "pdk/ngspice/models/sg13g2_moslv_mod.lib": {
+   "source": "libs.tech/ngspice/models/sg13g2_moslv_mod.lib",
+   "sha256": "84ec57080b9dd4666417f05db6f7b34c8dd3f12118929f9b308018613bece16e"
+  },
+  "pdk/ngspice/models/sg13g2_moslv_mod_mismatch.lib": {
+   "source": "libs.tech/ngspice/models/sg13g2_moslv_mod_mismatch.lib",
+   "sha256": "fac66b4344da4e31dece9a95c32d7af5aac7b40a60b4e029201e1904fb4e8acd"
+  },
+  "pdk/ngspice/models/sg13g2_moslv_parm.lib": {
+   "source": "libs.tech/ngspice/models/sg13g2_moslv_parm.lib",
+   "sha256": "cbf10b8453a18bb70b8ad0d6e40faa0937338e699b5460947a94900db6c92a6e"
+  },
+  "pdk/ngspice/models/sg13g2_moslv_stat.lib": {
+   "source": "libs.tech/ngspice/models/sg13g2_moslv_stat.lib",
+   "sha256": "8d807e0ae41be381e655bf51f0eecf72269c8eaa022a2da59a1c90b0772e229a"
+  },
+  "pdk/ngspice/models/sg13g2_svaricaphv_mod.lib": {
+   "source": "libs.tech/ngspice/models/sg13g2_svaricaphv_mod.lib",
+   "sha256": "b6ae39c7334c75c222ecdee9d6b04c9be48657e91351429aebac47d1192a9abb"
+  },
+  "pdk/ngspice/models/sg13g2_svaricaphv_mod_mismatch.lib": {
+   "source": "libs.tech/ngspice/models/sg13g2_svaricaphv_mod_mismatch.lib",
+   "sha256": "064e1c751508149f2674914c1791c418195c55fff7d82236d20c2c79f49030fe"
+  },
+  "pdk/ngspice/osdi/cap_cmomf.osdi": {
+   "source": "libs.tech/vacask/osdi/cap_cmomf.osdi",
+   "sha256": "13424dbc7c9807f47111ba6ed29aeb93fa02cee9711a5d316e71cf301a678d11"
+  },
+  "pdk/ngspice/osdi/cap_cmomi.osdi": {
+   "source": "libs.tech/vacask/osdi/cap_cmomi.osdi",
+   "sha256": "9e136fb8b68e4c5d1455b9228dce166c09598c8e86d02c49c9ae4c2fbc57af09"
+  },
+  "pdk/ngspice/osdi/mosvar.osdi": {
+   "source": "libs.tech/ngspice/osdi/mosvar.osdi",
+   "sha256": "a023cb567dc352b74cfcc95161fb088d0c3384dd819b2837f44b8904dbf59cb8"
+  },
+  "pdk/ngspice/osdi/psp103.osdi": {
+   "source": "libs.tech/vacask/osdi/psp103.osdi",
+   "sha256": "ed9f40f941b1a360f83d4c4daccb196aa1ff06da96d6e48435d6e966359115e6"
+  },
+  "pdk/ngspice/osdi/psp103_nqs.osdi": {
+   "source": "libs.tech/vacask/osdi/psp103_nqs.osdi",
+   "sha256": "0805577e103c2dbf128f342c752a99f6332ac1e9f953e8abd79355c2e862d716"
+  },
+  "pdk/ngspice/osdi/r3_cmc.osdi": {
+   "source": "libs.tech/ngspice/osdi/r3_cmc.osdi",
+   "sha256": "0db24ce0a07ef31d0551c5ef1ccf5002a12f005cc5f2378a16b5ca53bef0f2a0"
+  },
+  "pdk/qucs-s/.gitignore": {
+   "source": "libs.tech/qucs-s/.gitignore",
+   "sha256": "fa12ec5367a0b55dbca1e968102b91e93e68f301038cc129a7a524f9d25e7016"
+  },
+  "pdk/qucs-s/README.md": {
+   "source": "libs.tech/qucs-s/README.md",
+   "sha256": "963616cf9a042d0e5a74ff49a4449a1cb224145a90d8402ee401e80c1c3ba2a0"
+  },
+  "pdk/qucs-s/examples/README.md": {
+   "source": "libs.tech/qucs-s/examples/README.md",
+   "sha256": "793e8142a8bd6de55eb2b70c00f9ef0bbbbd8eea2a9a57fa25948b48454c967a"
+  },
+  "pdk/qucs-s/examples/ac_mim_cap.sch": {
+   "source": "libs.tech/qucs-s/examples/ac_mim_cap.sch",
+   "sha256": "8adbfadfbe567e92971e3ba583230039dd41300c56ab5f13b5385e8f5c11c4ad"
+  },
+  "pdk/qucs-s/examples/ac_mom_cap.sch": {
+   "source": "libs.tech/qucs-s/examples/ac_mom_cap.sch",
+   "sha256": "7419e92803cd4247533a2b4bbbf7cd54ed01f6ccb5bc7c9a892c2f219dc1bc3e"
+  },
+  "pdk/qucs-s/examples/ac_momf_cap.sch": {
+   "source": "libs.tech/qucs-s/examples/ac_momf_cap.sch",
+   "sha256": "f2a7ea6d137029fb22b96cb47e24a8c45d4c8baf2422be935e7b8a0f7a63bde4"
+  },
+  "pdk/qucs-s/examples/dc_diode_op.sch": {
+   "source": "libs.tech/qucs-s/examples/dc_diode_op.sch",
+   "sha256": "817d13a2a45fa3c2ca2bbc42bbb4029358a355d86c6c0ad4c1ffd56c12a3d890"
+  },
+  "pdk/qucs-s/examples/dc_esd_op.sch": {
+   "source": "libs.tech/qucs-s/examples/dc_esd_op.sch",
+   "sha256": "47a6d6b20b54ed6c5d6883cbb0548b616188d40c7319cdd0b38445b57472052c"
+  },
+  "pdk/qucs-s/examples/dc_hbt_13g2.sch": {
+   "source": "libs.tech/qucs-s/examples/dc_hbt_13g2.sch",
+   "sha256": "531f03eae49616e9e52c321a2c61068f578b4cfb63e1190fe9018f0dfc38d4d0"
+  },
+  "pdk/qucs-s/examples/dc_hv_nmos.sch": {
+   "source": "libs.tech/qucs-s/examples/dc_hv_nmos.sch",
+   "sha256": "ec26c3e51474f801567d46941f2fb517014bc311bf4879902c2183018d978c05"
+  },
+  "pdk/qucs-s/examples/dc_hv_pmos.sch": {
+   "source": "libs.tech/qucs-s/examples/dc_hv_pmos.sch",
+   "sha256": "f6ac9fa910ef957caf4946f42f98524e3cbc20f247d1dddc87f291cc8b9dca6b"
+  },
+  "pdk/qucs-s/examples/dc_isolbox.sch": {
+   "source": "libs.tech/qucs-s/examples/dc_isolbox.sch",
+   "sha256": "403a73b52e37c257d285e743ccbf8dfbbba60fad2dc538eba48c8e6f79e6dc4c"
+  },
+  "pdk/qucs-s/examples/dc_lv_nmos.sch": {
+   "source": "libs.tech/qucs-s/examples/dc_lv_nmos.sch",
+   "sha256": "b8cf89c6a10d0fd2d27b01a1de7c8969b9e44d29994e704b22040716b8ff3538"
+  },
+  "pdk/qucs-s/examples/dc_lv_pmos.sch": {
+   "source": "libs.tech/qucs-s/examples/dc_lv_pmos.sch",
+   "sha256": "f2e9d9b570a3995114938d130d3df353dd491d83f3f5d546e451cab675cae833"
+  },
+  "pdk/qucs-s/examples/dc_nmoscl_2_op.sch": {
+   "source": "libs.tech/qucs-s/examples/dc_nmoscl_2_op.sch",
+   "sha256": "9c9a40af2bc971c60b2f347ce105c997d4ad0a80230d6631803233a16dda25bf"
+  },
+  "pdk/qucs-s/examples/dc_schottkydiode.sch": {
+   "source": "libs.tech/qucs-s/examples/dc_schottkydiode.sch",
+   "sha256": "e743de34b0c8dbe6e6a1c6138943b3ae55b8082cfef45c4283823bc0b6412a13"
+  },
+  "pdk/qucs-s/examples/resistors.sch": {
+   "source": "libs.tech/qucs-s/examples/resistors.sch",
+   "sha256": "870c12f3f5f2bd5cf7e81d9cc03629e90045863142d7773ace3b8eac58b6483b"
+  },
+  "pdk/qucs-s/examples/stdcell_gallery.sch": {
+   "source": "libs.tech/qucs-s/examples/stdcell_gallery.sch",
+   "sha256": "f8ea954b871797b2fe5802ff1e1b85662a0834c03406d15d9b10a62051b1e4cf"
+  },
+  "pdk/qucs-s/examples/symbols.sch": {
+   "source": "libs.tech/qucs-s/examples/symbols.sch",
+   "sha256": "3fee9c860c579e7de1ff0263a8da5d88d72f89446b48a855fbb114aff3aa1c31"
+  },
+  "pdk/qucs-s/examples/tran_moscap_n.sch": {
+   "source": "libs.tech/qucs-s/examples/tran_moscap_n.sch",
+   "sha256": "c2bfd068aba08db7970f659d34fddfbd0061ee4f48c2b6314b0cf79152edf242"
+  },
+  "pdk/qucs-s/examples/tran_moscap_p.sch": {
+   "source": "libs.tech/qucs-s/examples/tran_moscap_p.sch",
+   "sha256": "5e032b18f89ca128790a8b1fcccac53db472fb0d41e00f039403a907a23ba604"
+  },
+  "pdk/qucs-s/symbols/Bjt.sym": {
+   "source": "libs.tech/qucs-s/symbols/Bjt.sym",
+   "sha256": "f674edd9e02ed19629fc228b22352fde76006dbb5e2cff91e680540afef8ed6d"
+  },
+  "pdk/qucs-s/symbols/Capacitor.sym": {
+   "source": "libs.tech/qucs-s/symbols/Capacitor.sym",
+   "sha256": "71b3183dbf3f9a367b67ff875681358ce480da45c59d36d5a7b8303917fd7e7a"
+  },
+  "pdk/qucs-s/symbols/Diode.sym": {
+   "source": "libs.tech/qucs-s/symbols/Diode.sym",
+   "sha256": "5df500b09a5e3483950fc3ca46a463eea76a6268f41937004f7b527579f2eed1"
+  },
+  "pdk/qucs-s/symbols/Diodevdd.sym": {
+   "source": "libs.tech/qucs-s/symbols/Diodevdd.sym",
+   "sha256": "f6d6529b3e3e88114bd7160524f5a2835c379ce7b8058e58f01e23ad3c993934"
+  },
+  "pdk/qucs-s/symbols/Diodevss.sym": {
+   "source": "libs.tech/qucs-s/symbols/Diodevss.sym",
+   "sha256": "ce9b9eaadec3dd26d1f298e3fb61052b191597c7941797c96fa874b75800eb72"
+  },
+  "pdk/qucs-s/symbols/Inductor2.sym": {
+   "source": "libs.tech/qucs-s/symbols/Inductor2.sym",
+   "sha256": "d0622f9d8fa835e05bc1e845a9c5ff1e91f5cd3190db148f60da1dba36cf5069"
+  },
+  "pdk/qucs-s/symbols/IsolBox.sym": {
+   "source": "libs.tech/qucs-s/symbols/IsolBox.sym",
+   "sha256": "39c1d89f0e0946d4e6eb31cb1866cf5c3ff47a5561d2c847e18c57fdf93d5747"
+  },
+  "pdk/qucs-s/symbols/Mos.sym": {
+   "source": "libs.tech/qucs-s/symbols/Mos.sym",
+   "sha256": "35465126e805d85ae0b85c59b7b9b5359a83292347283098dacc4e143aca57bb"
+  },
+  "pdk/qucs-s/symbols/Resistor.sym": {
+   "source": "libs.tech/qucs-s/symbols/Resistor.sym",
+   "sha256": "d3615e5f616c4efc5659657a838afbc169ab7c108067b9c0dc82551b789e2729"
+  },
+  "pdk/qucs-s/symbols/ResistorEU.sym": {
+   "source": "libs.tech/qucs-s/symbols/ResistorEU.sym",
+   "sha256": "cb8660fc8b33ba153f836b66717afec884836d884ae24494185b4d55ae1887d3"
+  },
+  "pdk/qucs-s/symbols/Schottky.sym": {
+   "source": "libs.tech/qucs-s/symbols/Schottky.sym",
+   "sha256": "f20e0971528dd6084a2955934188a993c0b50a051d068306aded698f07240547"
+  },
+  "pdk/qucs-s/symbols/Varicap.sym": {
+   "source": "libs.tech/qucs-s/symbols/Varicap.sym",
+   "sha256": "ce4e0824a0b6216e0321b877be61a4d36b0113309b1fb0992a7ca754a85d8693"
+  },
+  "pdk/qucs-s/symbols/bondpad.xml": {
+   "source": "libs.tech/qucs-s/symbols/bondpad.xml",
+   "sha256": "5d7960b43bdf9b0b905e19c882ac29928442a73bde1a3bc438f9be9527ccb842"
+  },
+  "pdk/qucs-s/symbols/cap_cmim.xml": {
+   "source": "libs.tech/qucs-s/symbols/cap_cmim.xml",
+   "sha256": "12db625532ca9dfdfa020e4eae4ed225dd431a8656c1d5af12c1f63e6fd4e49a"
+  },
+  "pdk/qucs-s/symbols/cap_cmomf.sym": {
+   "source": "libs.tech/qucs-s/symbols/cap_cmomf.sym",
+   "sha256": "83bdec482307ed8f9e93566a94eb1459baa3ec030ca795f9488d4fc1871747d1"
+  },
+  "pdk/qucs-s/symbols/cap_cmomf.xml": {
+   "source": "libs.tech/qucs-s/symbols/cap_cmomf.xml",
+   "sha256": "9a4402c5d15496a36fd4dcde1e47b55bf2879ef86c1eeac913398ec413d8f1aa"
+  },
+  "pdk/qucs-s/symbols/cap_cmomi.sym": {
+   "source": "libs.tech/qucs-s/symbols/cap_cmomi.sym",
+   "sha256": "83bdec482307ed8f9e93566a94eb1459baa3ec030ca795f9488d4fc1871747d1"
+  },
+  "pdk/qucs-s/symbols/cap_cmomi.xml": {
+   "source": "libs.tech/qucs-s/symbols/cap_cmomi.xml",
+   "sha256": "46cad5b89941e68c2a2a6682afc865912ba8107cf0d5bad5b91554d837b00bd7"
+  },
+  "pdk/qucs-s/symbols/cap_rfcmim.xml": {
+   "source": "libs.tech/qucs-s/symbols/cap_rfcmim.xml",
+   "sha256": "ca5efd3d65a1874d6a46a40cde6021feb5384bf7177e9c277ebbab7e1902ebf4"
+  },
+  "pdk/qucs-s/symbols/cparasitic.xml.old": {
+   "source": "libs.tech/qucs-s/symbols/cparasitic.xml.old",
+   "sha256": "08f96e330b5a3199dbe2be2cdedd36c31efff5883711f0179f6363bfd0f26697"
+  },
+  "pdk/qucs-s/symbols/dantenna.xml": {
+   "source": "libs.tech/qucs-s/symbols/dantenna.xml",
+   "sha256": "78c57e6641c68a1c93990d71615252b96193cce5d91eea4ac4433cce352db749"
+  },
+  "pdk/qucs-s/symbols/diodevdd_2kv.xml": {
+   "source": "libs.tech/qucs-s/symbols/diodevdd_2kv.xml",
+   "sha256": "899c6c83c832349411a5b7ba86a18876eaad96d6d44e93205940ec47a4ee355a"
+  },
+  "pdk/qucs-s/symbols/diodevdd_4kv.xml": {
+   "source": "libs.tech/qucs-s/symbols/diodevdd_4kv.xml",
+   "sha256": "fdbbaf41e558e6e231a8bbcc448f5f4c886f10c1c1e21d6ce10ea5b572e6043d"
+  },
+  "pdk/qucs-s/symbols/diodevss_2kv.xml": {
+   "source": "libs.tech/qucs-s/symbols/diodevss_2kv.xml",
+   "sha256": "29162e7df5408d987e56b9a0b92d7a5ff4f7c3aaa31c3931d51657b6e3ffe2e6"
+  },
+  "pdk/qucs-s/symbols/diodevss_4kv.xml": {
+   "source": "libs.tech/qucs-s/symbols/diodevss_4kv.xml",
+   "sha256": "e51a6f23ffc9a69b7a174f1596179969be2352e61ce624efd9f9c9c65e46df7f"
+  },
+  "pdk/qucs-s/symbols/dpantenna.xml": {
+   "source": "libs.tech/qucs-s/symbols/dpantenna.xml",
+   "sha256": "5c28739382d4d2193681d73fe45f4082236dc97825cb747c21357b7e4d6760ef"
+  },
+  "pdk/qucs-s/symbols/inductor_2.xml": {
+   "source": "libs.tech/qucs-s/symbols/inductor_2.xml",
+   "sha256": "81853b4d1ff38f30b769dff2a55a416a5ad941b661c32b1b61d47d5980f251a4"
+  },
+  "pdk/qucs-s/symbols/isolbox.xml": {
+   "source": "libs.tech/qucs-s/symbols/isolbox.xml",
+   "sha256": "99b65be94f49de3b174a47e5a4657046de732350af70ef1744454e9a30a65968"
+  },
+  "pdk/qucs-s/symbols/moscap_n.sym": {
+   "source": "libs.tech/qucs-s/symbols/moscap_n.sym",
+   "sha256": "d30bcc80954a5b60c61f48575afe7eeadb705b77ce0c98adee38fe5d4ed85e79"
+  },
+  "pdk/qucs-s/symbols/moscap_n.xml": {
+   "source": "libs.tech/qucs-s/symbols/moscap_n.xml",
+   "sha256": "a7e1501ccfc2cffff4c3f7768ae7a673535bb208eb36a442bed65dd19e49d180"
+  },
+  "pdk/qucs-s/symbols/moscap_p.sym": {
+   "source": "libs.tech/qucs-s/symbols/moscap_p.sym",
+   "sha256": "6da91f14f9b7e95a971ff2a31856074e4b5acfee11dd0b8d3d0dd396d0fbd7a2"
+  },
+  "pdk/qucs-s/symbols/moscap_p.xml": {
+   "source": "libs.tech/qucs-s/symbols/moscap_p.xml",
+   "sha256": "d186326cf15e5b3cb7a2f2fc1fc5524f103258c8772725e859818bf006ffba04"
+  },
+  "pdk/qucs-s/symbols/nmos.xml": {
+   "source": "libs.tech/qucs-s/symbols/nmos.xml",
+   "sha256": "f7bff1790c385c54c45616420aa7ddc5ab48270a0184e7f5059f6f79ab4ea920"
+  },
+  "pdk/qucs-s/symbols/nmosHV.xml": {
+   "source": "libs.tech/qucs-s/symbols/nmosHV.xml",
+   "sha256": "bea6be25eae748d7400ce11abb540eff379bcb0532b5e54c7fd8037e85e25e06"
+  },
+  "pdk/qucs-s/symbols/nmoscl.sym": {
+   "source": "libs.tech/qucs-s/symbols/nmoscl.sym",
+   "sha256": "6bf7ba8efdcc6d1526a0fc00985a1b7e34fedf7b22bda5878bb8afb476c3c86c"
+  },
+  "pdk/qucs-s/symbols/nmoscl_2.xml": {
+   "source": "libs.tech/qucs-s/symbols/nmoscl_2.xml",
+   "sha256": "ec4f1a46b6906c16ded03ea7ecd2a1df1369fe236e98ba0ef7c0717db0c286c4"
+  },
+  "pdk/qucs-s/symbols/nmoscl_4.xml": {
+   "source": "libs.tech/qucs-s/symbols/nmoscl_4.xml",
+   "sha256": "4ac590d91af679d3a6f2ead3ff1ed1140d6152655b22dbaabb9935821661e9de"
+  },
+  "pdk/qucs-s/symbols/npn13g2.xml": {
+   "source": "libs.tech/qucs-s/symbols/npn13g2.xml",
+   "sha256": "1db3142cc989cd5232fd2ef5e33ede77465b15a2fb01a47ca6d33e2147350271"
+  },
+  "pdk/qucs-s/symbols/npn13g2l.xml": {
+   "source": "libs.tech/qucs-s/symbols/npn13g2l.xml",
+   "sha256": "223b27335135fb09cbac456549e36029cc3ba3a1167d70f7b33cfb917925834a"
+  },
+  "pdk/qucs-s/symbols/npn13g2v.xml": {
+   "source": "libs.tech/qucs-s/symbols/npn13g2v.xml",
+   "sha256": "44778bfdeb912513ffd67c090382dd43eab0a93ae4298b8c1774594f539eb2dd"
+  },
+  "pdk/qucs-s/symbols/ntap1.sym": {
+   "source": "libs.tech/qucs-s/symbols/ntap1.sym",
+   "sha256": "d3cf7f55211f927c46d7151dce0303bdd710fccadb51d98dece5b9268dcab9a9"
+  },
+  "pdk/qucs-s/symbols/ntap1.xml": {
+   "source": "libs.tech/qucs-s/symbols/ntap1.xml",
+   "sha256": "0788357c682e65362e702f9b00e55cb8cf35f2c5dfcde26a3aca80e1ad4d2711"
+  },
+  "pdk/qucs-s/symbols/pad.sym": {
+   "source": "libs.tech/qucs-s/symbols/pad.sym",
+   "sha256": "937681d7a9d7a8fad9ea927e7057dd36dad264c24c9380d8fec697770b5a940c"
+  },
+  "pdk/qucs-s/symbols/pmos.xml": {
+   "source": "libs.tech/qucs-s/symbols/pmos.xml",
+   "sha256": "5f64cdf451d2697526679e0ec926fbd47ba2882eaca74e0e09f36139b9293527"
+  },
+  "pdk/qucs-s/symbols/pmosHV.xml": {
+   "source": "libs.tech/qucs-s/symbols/pmosHV.xml",
+   "sha256": "082143621e443fcd582d11172b2e1294d55b94bd9e7000227087d17a273d8b33"
+  },
+  "pdk/qucs-s/symbols/pnpMPA.sym": {
+   "source": "libs.tech/qucs-s/symbols/pnpMPA.sym",
+   "sha256": "526dc43ab8857f1c2e83087abc99644751ab4f26c48f2ec63f717962d76d4258"
+  },
+  "pdk/qucs-s/symbols/pnpMPA.xml": {
+   "source": "libs.tech/qucs-s/symbols/pnpMPA.xml",
+   "sha256": "16fbc529f57439ed232a1e64dcc1bef707272947dce08d55057899698076ddea"
+  },
+  "pdk/qucs-s/symbols/ptap1.sym": {
+   "source": "libs.tech/qucs-s/symbols/ptap1.sym",
+   "sha256": "716ea9062489fd109a0b3020c41e15956cde3d3b47961373e9865fdd5f4bca02"
+  },
+  "pdk/qucs-s/symbols/ptap1.xml": {
+   "source": "libs.tech/qucs-s/symbols/ptap1.xml",
+   "sha256": "819b49c0744803817df0087f01e492ae2aade07c1937fb9fff2183a07c9ebf6f"
+  },
+  "pdk/qucs-s/symbols/rfMos.sym": {
+   "source": "libs.tech/qucs-s/symbols/rfMos.sym",
+   "sha256": "5637ce42878c33576b0f883d2eb6bdab877d5ce109c103a380041c73edabfea1"
+  },
+  "pdk/qucs-s/symbols/rfcmim.sym": {
+   "source": "libs.tech/qucs-s/symbols/rfcmim.sym",
+   "sha256": "0b8bbf949a06facdbc617f0111df2b38bf2c2ceb7ef7502d2d3cbf312ca16198"
+  },
+  "pdk/qucs-s/symbols/rfnmos.sym": {
+   "source": "libs.tech/qucs-s/symbols/rfnmos.sym",
+   "sha256": "6aa05bf75fd1bcc24ee831d4276e97b96c5b458885fadbed2540c38c12f29707"
+  },
+  "pdk/qucs-s/symbols/rfnmos.xml": {
+   "source": "libs.tech/qucs-s/symbols/rfnmos.xml",
+   "sha256": "5fe9c8ac7a6a843d5b7a62b47851a36ee83e46e63d9039c86b6eac91c3453ee0"
+  },
+  "pdk/qucs-s/symbols/rfnmosHV.xml": {
+   "source": "libs.tech/qucs-s/symbols/rfnmosHV.xml",
+   "sha256": "1f79ec9a02f43503f2e0e61bc780f594af08701da6fd3e202b84b6a863f8f7ee"
+  },
+  "pdk/qucs-s/symbols/rfpmos.xml": {
+   "source": "libs.tech/qucs-s/symbols/rfpmos.xml",
+   "sha256": "2f7428cd160c06d192daa0ef9ee8ff3fdca8aca50ee37c189b37e47c22fea7d6"
+  },
+  "pdk/qucs-s/symbols/rfpmosHV.xml": {
+   "source": "libs.tech/qucs-s/symbols/rfpmosHV.xml",
+   "sha256": "ed95a589a89d98ecb9b3c2f8d88e955ba6461ba8f74e5d09833ded043accc373"
+  },
+  "pdk/qucs-s/symbols/rhigh.xml": {
+   "source": "libs.tech/qucs-s/symbols/rhigh.xml",
+   "sha256": "4827b0e8216ca1ee299d4a89efd5d8d77aaa60138a8c529a9b5efbaf22bcc823"
+  },
+  "pdk/qucs-s/symbols/rppd.xml": {
+   "source": "libs.tech/qucs-s/symbols/rppd.xml",
+   "sha256": "e4fa7234e0be8f0f0924ea3e9cd15b6c35fe9775dbdd1a11d4bd7b7618bf8ad5"
+  },
+  "pdk/qucs-s/symbols/rsil.xml": {
+   "source": "libs.tech/qucs-s/symbols/rsil.xml",
+   "sha256": "5eb754d2ecaad3027970cab602c0e5b65a35d9481aa4ace9d20b42f9fd69a47d"
+  },
+  "pdk/qucs-s/symbols/schottky.xml": {
+   "source": "libs.tech/qucs-s/symbols/schottky.xml",
+   "sha256": "ae3a524bbc8e780edfee972d8dfa151400db60e840b2425d9f5bfd014da3832b"
+  },
+  "pdk/qucs-s/symbols/sub.sym": {
+   "source": "libs.tech/qucs-s/symbols/sub.sym",
+   "sha256": "12b1c3d11a2ff11858e5222e0fc0de588774dc51f2e3ac8b1cbf5099538ac875"
+  },
+  "pdk/qucs-s/symbols/sub.xml": {
+   "source": "libs.tech/qucs-s/symbols/sub.xml",
+   "sha256": "27723508e5bf76a58a869e76f62b6e533658fe5f8c8478afcaf75de9b0364e9c"
+  },
+  "pdk/qucs-s/symbols/svaricap.xml": {
+   "source": "libs.tech/qucs-s/symbols/svaricap.xml",
+   "sha256": "87de7a6c7facee205f190f572e6206a6f2a9a1e1714f389dcbddcb9f3e57812d"
+  },
+  "pdk/qucs-s/user_lib/IHP_PDK_basic_components.lib": {
+   "source": "libs.tech/qucs-s/user_lib/IHP_PDK_basic_components.lib",
+   "sha256": "ec37885c306841cd319e705634c01f666864d27f45995487b616ce30981e1007"
+  },
+  "pdk/qucs-s/user_lib/IHP_PDK_nonlinear_components.lib": {
+   "source": "libs.tech/qucs-s/user_lib/IHP_PDK_nonlinear_components.lib",
+   "sha256": "9a3474d835be59b7b4629db516d31170865526bdccd7d38ec65876d33bb76fe2"
+  },
+  "pdk/qucs-s/user_lib/IHP_PDK_stdcells.lib": {
+   "source": "libs.tech/qucs-s/user_lib/IHP_PDK_stdcells.lib",
+   "sha256": "3c25bec9dfa891d114e52b074e932207e8752730805598d4c1eb673bbf184d69"
+  },
+  "pdk/verilog-a/README.md": {
+   "source": "libs.tech/verilog-a/README.md",
+   "sha256": "af6eb22034cb0e84a18279fd9eaf660f4ee730e5e844ace8417f90a81b138fab"
+  },
+  "pdk/verilog-a/adms-compile-va.sh": {
+   "source": "libs.tech/verilog-a/adms-compile-va.sh",
+   "sha256": "ebe323036d68786dd4f56024eae2a2c729b7727428afc4ed2e6f35abfe8fa602"
+  },
+  "pdk/verilog-a/cap_cmomf/cap_cmomf.va": {
+   "source": "libs.tech/verilog-a/cap_cmomf/cap_cmomf.va",
+   "sha256": "f0f8c3c3c31a6b553c365f36ec04e6f1a5870d3ff06b6eba90ddefbc2f48cc6e"
+  },
+  "pdk/verilog-a/cap_cmomi/cap_cmomi.va": {
+   "source": "libs.tech/verilog-a/cap_cmomi/cap_cmomi.va",
+   "sha256": "f8618465b9aa74d596983ded0e10780a9bccba3103b3a2daf58a44243ab5c210"
+  },
+  "pdk/verilog-a/mosvar/Changelog": {
+   "source": "libs.tech/verilog-a/mosvar/Changelog",
+   "sha256": "6fad40a4f10a5e41ac761973ab47afa316dd057e37d7f802986132c70547526f"
+  },
+  "pdk/verilog-a/mosvar/macrosAndDefines_cmc.va": {
+   "source": "libs.tech/verilog-a/mosvar/macrosAndDefines_cmc.va",
+   "sha256": "dda168152714f25ec1c92f75166f22627ff568a3aebe73581c95cef3caaf655a"
+  },
+  "pdk/verilog-a/mosvar/mosvar.va": {
+   "source": "libs.tech/verilog-a/mosvar/mosvar.va",
+   "sha256": "146eec0c2a9c3c437c53109f8ec42af68f75bd9d341e79797d2feda0340a19f6"
+  },
+  "pdk/verilog-a/mosvar/mosvarpspMacros.va": {
+   "source": "libs.tech/verilog-a/mosvar/mosvarpspMacros.va",
+   "sha256": "c981ee834d00424c43fef2638b6e924d412f29115d2c8f40f8854efafe154cf5"
+  },
+  "pdk/verilog-a/openvaf-compile-va.sh": {
+   "source": "libs.tech/verilog-a/openvaf-compile-va.sh",
+   "sha256": "1894fdbc65393ecde6b9e192c885472076a059c02fd16b94dc5a6739371ac45e"
+  },
+  "pdk/verilog-a/psp103/Changelog": {
+   "source": "libs.tech/verilog-a/psp103/Changelog",
+   "sha256": "620be89aca4d27fd8e6f62bd43b7cbddfe4344dec88edf88217c76d3046bf2f7"
+  },
+  "pdk/verilog-a/psp103/Common103_macrodefs.include": {
+   "source": "libs.tech/verilog-a/psp103/Common103_macrodefs.include",
+   "sha256": "14fb6781da0b440a7627aa605c3c59fbf9f755c8eca2b641765bb8d6248029e7"
+  },
+  "pdk/verilog-a/psp103/JUNCAP200_InitModel.include": {
+   "source": "libs.tech/verilog-a/psp103/JUNCAP200_InitModel.include",
+   "sha256": "335c2b2e8d1ffc9a9c7d820cbe82308e4a91894455f6bbae0e62cdfa9049c690"
+  },
+  "pdk/verilog-a/psp103/JUNCAP200_macrodefs.include": {
+   "source": "libs.tech/verilog-a/psp103/JUNCAP200_macrodefs.include",
+   "sha256": "00d5153fe0a5f1da6523e67354e05c1ae08db2196bf711534fe44b65fb907b65"
+  },
+  "pdk/verilog-a/psp103/JUNCAP200_parlist.include": {
+   "source": "libs.tech/verilog-a/psp103/JUNCAP200_parlist.include",
+   "sha256": "d4350de852c966098f74adbd24f70b3e2ed8fec87c7f7d3569ee18168ece5901"
+  },
+  "pdk/verilog-a/psp103/JUNCAP200_varlist.include": {
+   "source": "libs.tech/verilog-a/psp103/JUNCAP200_varlist.include",
+   "sha256": "ee30317a2f4a03bfb6bdca471d72feacfa02d5f7cce664fe6ede99482fed37e7"
+  },
+  "pdk/verilog-a/psp103/PSP103_macrodefs.include": {
+   "source": "libs.tech/verilog-a/psp103/PSP103_macrodefs.include",
+   "sha256": "fcb3d0830353c28710645cd28c9caf7610ebc0a05ed1ef89e0ef3e0799581d2b"
+  },
+  "pdk/verilog-a/psp103/PSP103_module.include": {
+   "source": "libs.tech/verilog-a/psp103/PSP103_module.include",
+   "sha256": "1a37803aea033a823a472d13c9a4fcd98fd8c0e069d8b95474e01a49647cc069"
+  },
+  "pdk/verilog-a/psp103/PSP103_nqs_macrodefs.include": {
+   "source": "libs.tech/verilog-a/psp103/PSP103_nqs_macrodefs.include",
+   "sha256": "d4e44d3c8634ce08502f9b25b4f6a56fbe75ce5b8a7d7be987af535b83f16746"
+  },
+  "pdk/verilog-a/psp103/PSP103_parlist.include": {
+   "source": "libs.tech/verilog-a/psp103/PSP103_parlist.include",
+   "sha256": "7adbc8e7010fdc6b9c906dace441f2a443c4079693733387dad0d3e3a737ec6f"
+  },
+  "pdk/verilog-a/psp103/PSP103_scaling.include": {
+   "source": "libs.tech/verilog-a/psp103/PSP103_scaling.include",
+   "sha256": "1a560ceffd722940f3aa67d64bcfc8f7925d4aa55a0c2caf0c933cf7a47dd54b"
+  },
+  "pdk/verilog-a/psp103/README.md": {
+   "source": "libs.tech/verilog-a/psp103/README.md",
+   "sha256": "b5301fb60c1f92250c4f1a08c637e25b5ecf6c08ba9647aea3d773cb24c7cf39"
+  },
+  "pdk/verilog-a/psp103/juncap200.va": {
+   "source": "libs.tech/verilog-a/psp103/juncap200.va",
+   "sha256": "4833ba0c95cd9922d2277fe41ba7aa81028866b1850357273c4f62cd635d96e0"
+  },
+  "pdk/verilog-a/psp103/psp103.va": {
+   "source": "libs.tech/verilog-a/psp103/psp103.va",
+   "sha256": "9bab5086f8e203a820043538ede898d0812d07371b1aa6f081d806aaad95cd50"
+  },
+  "pdk/verilog-a/psp103/psp103_nqs.va": {
+   "source": "libs.tech/verilog-a/psp103/psp103_nqs.va",
+   "sha256": "084ca6b4932a7db2717e7143345c9a9ff1bd62a1fb0db9af3100f7428aba91dd"
+  },
+  "pdk/verilog-a/psp103/psp103t.va": {
+   "source": "libs.tech/verilog-a/psp103/psp103t.va",
+   "sha256": "856166de39aaa247204763e8e347c912fde8f27312f6a34e4cac975389810fd2"
+  },
+  "pdk/verilog-a/psp103/releasenotesPSP103.8.2.txt": {
+   "source": "libs.tech/verilog-a/psp103/releasenotesPSP103.8.2.txt",
+   "sha256": "64cd7bc8090e4a2aaa495918f8f9ae44424205934edfd96dde96683135a872be"
+  },
+  "pdk/verilog-a/r3_cmc/Changelog": {
+   "source": "libs.tech/verilog-a/r3_cmc/Changelog",
+   "sha256": "14e460005858ebdbdd21f83d9c7a3176e761825e86bfb82723a9bcd8d0e3bbf3"
+  },
+  "pdk/verilog-a/r3_cmc/LICENSE.txt": {
+   "source": "libs.tech/verilog-a/r3_cmc/LICENSE.txt",
+   "sha256": "60436a82eb1cff9e3e7fb4ba8c913b8adf72ff8578836d5134e376088a2bc698"
+  },
+  "pdk/verilog-a/r3_cmc/NOTICE.txt": {
+   "source": "libs.tech/verilog-a/r3_cmc/NOTICE.txt",
+   "sha256": "fa3dc18885dd09baaffbf02fda561438df81787d1dd255f6218bcc2764f34132"
+  },
+  "pdk/verilog-a/r3_cmc/r3_cmc-patched.va": {
+   "source": "libs.tech/verilog-a/r3_cmc/r3_cmc-patched.va",
+   "sha256": "8a2c7a9049a1c4a47617bfd0a444bc76169b39e1399337ec580ff588b5924417"
+  },
+  "pdk/verilog-a/r3_cmc/r3_cmc.va": {
+   "source": "libs.tech/verilog-a/r3_cmc/r3_cmc.va",
+   "sha256": "398746f45048a9e075913e85a982258b929c9042257339bf1fc47d7e25303551"
+  },
+  "pdk/verilog-a/r3_cmc/r3_cmc_macros.include": {
+   "source": "libs.tech/verilog-a/r3_cmc/r3_cmc_macros.include",
+   "sha256": "66e1bf0b43495a9c17454a1ac203171db5488edc7e19563f4f645389ba7eebb4"
+  },
+  "pdk/verilog-a/vbic_1p3/LICENSE.txt": {
+   "source": "libs.tech/verilog-a/vbic_1p3/LICENSE.txt",
+   "sha256": "f8303e68f99ec4056b4833dd3626ea661adf443bf0b8fbbebea0856898230db4"
+  },
+  "pdk/verilog-a/vbic_1p3/cmcGeneralMacrosAndDefines.va": {
+   "source": "libs.tech/verilog-a/vbic_1p3/cmcGeneralMacrosAndDefines.va",
+   "sha256": "b920ece34e29e4df75fa164dd65a551f47d007e26fd8da46892e20a40db26db0"
+  },
+  "pdk/verilog-a/vbic_1p3/cmcStandardModelMacros.va": {
+   "source": "libs.tech/verilog-a/vbic_1p3/cmcStandardModelMacros.va",
+   "sha256": "878a04c899234ea0075f1875048ba0c59292f8a5f1bb698f1ef2f637e5b6c72f"
+  },
+  "pdk/verilog-a/vbic_1p3/vbic_1p3.va": {
+   "source": "libs.tech/verilog-a/vbic_1p3/vbic_1p3.va",
+   "sha256": "93f2e9a73e74e89a30445fa43e11e34351c51c5e6898e0e8e3efb4bd25f96121"
+  },
+  "pdk/xyce/models/capacitors_mod.lib": {
+   "source": "libs.tech/xyce/models/capacitors_mod.lib",
+   "sha256": "38f010fb3ef318881f840bfef019ca0e4bfe81837e4f1dc433b951793109a7ac"
+  },
+  "pdk/xyce/models/capacitors_stat.lib": {
+   "source": "libs.tech/xyce/models/capacitors_stat.lib",
+   "sha256": "93d38ad878eb6013eb14f700639eaa33a23dc5bf44d0a98e950236b6134f8ed5"
+  },
+  "pdk/xyce/models/cornerCAP.lib": {
+   "source": "libs.tech/xyce/models/cornerCAP.lib",
+   "sha256": "97d344a50089ef7a5e834774d4d13a68a4323a0589cca865228dff1157d3ed05"
+  },
+  "pdk/xyce/models/cornerDIO.lib": {
+   "source": "libs.tech/xyce/models/cornerDIO.lib",
+   "sha256": "319189682300e62f7f3ded1491faab531970e48b91dbe293c79fc5b270076a56"
+  },
+  "pdk/xyce/models/cornerHBT.lib": {
+   "source": "libs.tech/xyce/models/cornerHBT.lib",
+   "sha256": "2928c9eb28ce5c2a7435eeac326fd9bf4629f82cb983cfe45e3c7f8886a8e19e"
+  },
+  "pdk/xyce/models/cornerMOSCAP.lib": {
+   "source": "libs.tech/xyce/models/cornerMOSCAP.lib",
+   "sha256": "e1a27663d24bd0539ed5b08cea3dbd90d0a5068e284806afe4c205b41d54d402"
+  },
+  "pdk/xyce/models/cornerMOShv.lib": {
+   "source": "libs.tech/xyce/models/cornerMOShv.lib",
+   "sha256": "0467768cfa03de337004968fdd52841943e1165cbc1527dc181a9c30ce0dbbbb"
+  },
+  "pdk/xyce/models/cornerMOSlv.lib": {
+   "source": "libs.tech/xyce/models/cornerMOSlv.lib",
+   "sha256": "378f26dfff17689e8920333f9d658f21a59399aff69d8626fff08406c2e18a01"
+  },
+  "pdk/xyce/models/cornerRES.lib": {
+   "source": "libs.tech/xyce/models/cornerRES.lib",
+   "sha256": "9ac20f2cf400fb644da47f2884c3d976335aeb53be9692c5b29b58def34a37e4"
+  },
+  "pdk/xyce/models/diodes.lib": {
+   "source": "libs.tech/xyce/models/diodes.lib",
+   "sha256": "22c81bd3444bcc3b5aee8a265233e2ecdc816b5f75b20eeaed6ef755e497b3a1"
+  },
+  "pdk/xyce/models/resistors_mod.lib": {
+   "source": "libs.tech/xyce/models/resistors_mod.lib",
+   "sha256": "8155243edb52b2f5ca3dee51bb884bb2684e3abdfc94240265bb341066cc1bc1"
+  },
+  "pdk/xyce/models/resistors_parm.lib": {
+   "source": "libs.tech/xyce/models/resistors_parm.lib",
+   "sha256": "7492c424d7d6f85b373fb95af8e4221fa4609c918513f647b040acac391bcc78"
+  },
+  "pdk/xyce/models/resistors_stat.lib": {
+   "source": "libs.tech/xyce/models/resistors_stat.lib",
+   "sha256": "bebdca07c7942d75a0828bcbe45f89029df565f37a4d67ccb229be5079917d68"
+  },
+  "pdk/xyce/models/sg13g2_bondpad.lib": {
+   "source": "libs.tech/xyce/models/sg13g2_bondpad.lib",
+   "sha256": "19b3edd62d507bfaf03633b3dc3e89b4ab4d43187a309e8fc665cc5af28a0a4f"
+  },
+  "pdk/xyce/models/sg13g2_dschottky_nbl1_mod.lib": {
+   "source": "libs.tech/xyce/models/sg13g2_dschottky_nbl1_mod.lib",
+   "sha256": "3ede1731c471cbfd112fbea1de68da0426f84a3df0c34d4dca0b003fcb249828"
+  },
+  "pdk/xyce/models/sg13g2_dschottky_nbl1_stat.lib": {
+   "source": "libs.tech/xyce/models/sg13g2_dschottky_nbl1_stat.lib",
+   "sha256": "730c857bbaabb0c7876eb21b9b60a6882955db388956d082615763559c61d262"
+  },
+  "pdk/xyce/models/sg13g2_esd.lib": {
+   "source": "libs.tech/xyce/models/sg13g2_esd.lib",
+   "sha256": "7de2ff56ad413b243dd7fcd467cac6acd776f8270f1d2ed9825bbac2f74ee1fb"
+  },
+  "pdk/xyce/models/sg13g2_hbt_mod.lib": {
+   "source": "libs.tech/xyce/models/sg13g2_hbt_mod.lib",
+   "sha256": "b1277507121c0db81b6ef3d2d347a49ac8498be3cfa5c1406f13999db7550a17"
+  },
+  "pdk/xyce/models/sg13g2_hbt_stat.lib": {
+   "source": "libs.tech/xyce/models/sg13g2_hbt_stat.lib",
+   "sha256": "2607600f39022470a4e9bc8cb9765b482f9c6cd0454009c8fee3b967d6976319"
+  },
+  "pdk/xyce/models/sg13g2_moscap_mismatch.lib": {
+   "source": "libs.tech/xyce/models/sg13g2_moscap_mismatch.lib",
+   "sha256": "9f914f3319408a5e1123c80c960b73210293d4d654db15288c3bf6b5fc61273b"
+  },
+  "pdk/xyce/models/sg13g2_moscap_mod.lib": {
+   "source": "libs.tech/xyce/models/sg13g2_moscap_mod.lib",
+   "sha256": "fe649d84457d54149bc56960ff3adb8a7aa1656d29d39724ef3805a8ccb3f373"
+  },
+  "pdk/xyce/models/sg13g2_moscap_mod_mismatch.lib": {
+   "source": "libs.tech/xyce/models/sg13g2_moscap_mod_mismatch.lib",
+   "sha256": "c69cf60b3255f18b1b34147f4d98639bb46e956aac0b6427a76022b5773a1728"
+  },
+  "pdk/xyce/models/sg13g2_moscap_parm.lib": {
+   "source": "libs.tech/xyce/models/sg13g2_moscap_parm.lib",
+   "sha256": "fcb7ca2276a5e3fc0a14ae956995902e671d6c691eb7a0a84b020f49b0c0d8dc"
+  },
+  "pdk/xyce/models/sg13g2_moscap_stat.lib": {
+   "source": "libs.tech/xyce/models/sg13g2_moscap_stat.lib",
+   "sha256": "99534aa704fae5ad0340cc5968a50534bf98838ac47d610f628fdef8426150e0"
+  },
+  "pdk/xyce/models/sg13g2_moshv_mod.lib": {
+   "source": "libs.tech/xyce/models/sg13g2_moshv_mod.lib",
+   "sha256": "8593ca03b9bdc91e952e9bb3c6fb28c54d7cd58c2e3732529ff1724c7101ddef"
+  },
+  "pdk/xyce/models/sg13g2_moshv_parm.lib": {
+   "source": "libs.tech/xyce/models/sg13g2_moshv_parm.lib",
+   "sha256": "3b900e61bae4494f144ac8d70191bc8589a279ac22474894a1d51498d1a42b01"
+  },
+  "pdk/xyce/models/sg13g2_moshv_stat.lib": {
+   "source": "libs.tech/xyce/models/sg13g2_moshv_stat.lib",
+   "sha256": "b84c80bbee2e2bd2602ce830b2342f029392c973f5344d166e8fd21df929a1b4"
+  },
+  "pdk/xyce/models/sg13g2_moslv_mod.lib": {
+   "source": "libs.tech/xyce/models/sg13g2_moslv_mod.lib",
+   "sha256": "14c2e0b2e2a349e003ac8872c4bc4f671dd6d82c5d9a8c273975050ade865a82"
+  },
+  "pdk/xyce/models/sg13g2_moslv_parm.lib": {
+   "source": "libs.tech/xyce/models/sg13g2_moslv_parm.lib",
+   "sha256": "7130abcaf6ab1ea13bc6f4753c358f17c3109f121645370e45098c691bfc53ba"
+  },
+  "pdk/xyce/models/sg13g2_moslv_stat.lib": {
+   "source": "libs.tech/xyce/models/sg13g2_moslv_stat.lib",
+   "sha256": "bff6fba24fdf31c40f3a93c1024429d6cf36de21881fc3adb47b2d6d667f54d0"
+  },
+  "pdk/xyce/plugins/Xyce_Plugin_PSP103_VA.la": {
+   "source": "libs.tech/xyce/plugins/Xyce_Plugin_PSP103_VA.la",
+   "sha256": "fc41d0fbae7aac6e6dc8e36b9731fcfbc5f9fc2a72948a3ad8fcc5dd8981a464"
+  },
+  "pdk/xyce/plugins/Xyce_Plugin_PSP103_VA.so": {
+   "source": "libs.tech/xyce/plugins/Xyce_Plugin_PSP103_VA.so",
+   "sha256": "e8bd0453add45404077a5827c0f93af3eccee47afa0a3b120e2691999621c8ad"
+  },
+  "pdk/xyce/plugins/Xyce_Plugin_mosvar.la": {
+   "source": "libs.tech/xyce/plugins/Xyce_Plugin_mosvar.la",
+   "sha256": "c282b8908bbb9b27d74705f93fd7f95e1611ea6bfdc7da2668b7c7f37ebbb191"
+  },
+  "pdk/xyce/plugins/Xyce_Plugin_mosvar.so": {
+   "source": "libs.tech/xyce/plugins/Xyce_Plugin_mosvar.so",
+   "sha256": "f15ef0ffe54b13af341655be5a15307e1b16259ce6447e36a140660c77e734fb"
+  },
+  "pdk/xyce/plugins/Xyce_Plugin_r3_cmc.la": {
+   "source": "libs.tech/xyce/plugins/Xyce_Plugin_r3_cmc.la",
+   "sha256": "ecc64fe6e8e6d4a6b35ca8bc1761c5d50c94327233957d1a855d2e6124ae5599"
+  },
+  "pdk/xyce/plugins/Xyce_Plugin_r3_cmc.so": {
+   "source": "libs.tech/xyce/plugins/Xyce_Plugin_r3_cmc.so",
+   "sha256": "a654cdbc88ab2fa1d712e7f1874e46f4738121ed6f94cfa8ab022c15acb242dc"
+  }
+ }
+}
