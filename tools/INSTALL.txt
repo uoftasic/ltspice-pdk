@@ -18,4 +18,4 @@ capacitors and an experimental varactor. MOSFETs and MOS ESD clamps are
 still in development.
 
 Coverage, corner names and caveats for each PDK:
-https://github.com/roshan0282/LTSpice-PDKs
+https://github.com/uoftasic/ltspice-pdk
