@@ -2,7 +2,7 @@
 
 ## All .model groups in the `tt` corner (via sky130.lib.spice)
 
-Files loaded: 168; missing includes: 2
+Files loaded: 170; missing includes: 0
 
 | model base | type | level | cards |
 |---|---|---|---|
@@ -77,8 +77,10 @@ Files loaded: 168; missing includes: 2
 | sky130_fd_pr__esd_nfet_g5v0d10v5__model | nmos | 54.0 | 11 |
 | sky130_fd_pr__esd_pfet_g5v0d10v5__model | pmos | 54.0 | 8 |
 | sky130_fd_pr__model__parasitic__diode_ps2dn | d | 3.0 | 1 |
+| sky130_fd_pr__model__parasitic__diode_ps2dn__extended_drain | d | 3.0 | 1 |
 | sky130_fd_pr__model__parasitic__diode_ps2nw | d | 3.0 | 1 |
 | sky130_fd_pr__model__parasitic__diode_pw2dn | d | 3.0 | 1 |
+| sky130_fd_pr__model__parasitic__diode_pw2dn__extended_drain | d | 3.0 | 1 |
 | sky130_fd_pr__nfet_01v8__model | nmos | 54.0 | 180 |
 | sky130_fd_pr__nfet_01v8_lvt__model | nmos | 54.0 | 88 |
 | sky130_fd_pr__nfet_03v3_nvt__model | nmos | 54.0 | 9 |
@@ -131,10 +133,6 @@ Files loaded: 168; missing includes: 2
 | sky130_fd_pr__special_nfet_pass_flash__model | nmos | 49.0 | 2 |
 | sky130_fd_pr__special_nfet_pass_lvt__model | nmos | 54.0 | 1 |
 | sky130_fd_pr__special_pfet_latch__model | pmos | 49.0 | 2 |
-
-Missing includes:
-- C:\Users\Roshan\libs.tech\ngspice\parasitics\sky130_fd_pr__model__parasitic__diode_pw2dn__extended_drain.model.spice
-- C:\Users\Roshan\libs.tech\ngspice\parasitics\sky130_fd_pr__model__parasitic__diode_ps2dn__extended_drain.model.spice
 
 Other dot-commands seen: {}
 Options: ['.option scale=1.0u']
