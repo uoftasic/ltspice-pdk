@@ -10,6 +10,7 @@ Writes out/probe/*.net, *.log and out/probe/summary.json (deterministic, sorted 
 """
 from __future__ import annotations
 
+import os
 import json
 import re
 import subprocess
@@ -19,7 +20,7 @@ from common import lt_test_deck
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "out" / "probe"
-LTSPICE = Path(r"C:\Program Files\ADI\LTspice\LTspice.exe")
+LTSPICE = Path(os.environ.get("LTSPICE_EXE", r"C:\Program Files\ADI\LTspice\LTspice.exe"))
 
 
 def read_log(log: Path) -> str:

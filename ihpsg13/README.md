@@ -52,7 +52,7 @@ For passives, `typ` selects `res_typ` and `cap_typ`. The `bcs` corner gives lowe
 
 Run `python -B tools/build.py` from the project root. The build needs Python 3.10 or newer, NumPy, SciPy, the checked-out `pdk` sources, and the verified MOS capacitor coefficients under `tools/fits`. The [manifest](out/models/MANIFEST.json) records SHA-256 hashes, and the [conversion log](out/convert_log.md) records model details.
 
-The comparison scripts need NumPy, the local LTspice executable, and Docker with the `chipalooza-sky130` container providing ngspice and the PDK's compiled OSDI models. LTspice tests request six threads, and ngspice jobs use one worker thread each. The simulator paths are set in [tools/sim.py](tools/sim.py).
+The comparison scripts need NumPy, the local LTspice executable, and Docker with an iic-osic-tools container providing ngspice and the PDK's compiled OSDI models. Set the container name with `LTSPICE_PDK_CONTAINER` (default `chipalooza-sky130`) and the LTspice executable with `LTSPICE_EXE`. Run `python ../tools/fetch_pdks.py ihpsg13` first to fill `pdk/`. LTspice tests request six threads, and ngspice jobs use one worker thread each. The simulator paths are set in [tools/sim.py](tools/sim.py).
 
 ```powershell
 python -B tools/validate_resistors.py

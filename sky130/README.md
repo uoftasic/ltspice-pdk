@@ -386,7 +386,9 @@ BSIM4 card at typical into the passives library.
 **Requirements:**
 * Python ≥ 3.10 with numpy (matplotlib is optional, for plots).
 * The PDK in `./pdk`: `libs.ref/sky130_fd_pr/spice` contents at the top level, and
-  `libs.tech/ngspice` as `./pdk/ngspice`.
+  `libs.tech/ngspice` as `./pdk/ngspice`. Run `python ../tools/fetch_pdks.py sky130` to fill it
+  and the standard-cell sources in `out/stdcells/_src` from an installed PDK or a container
+  (see the top-level README).
 
 ```powershell
 python tools/inventory.py           # PDK inventory  -> out/inventory.md
@@ -414,7 +416,8 @@ python tools/validate_stdcells.py   # standard cells -> out/validation/stdcells/
 * To add MOSFETs, edit `tools/devices.py`.
 
 **Validation scripts and ngspice:**
-* The validation scripts run ngspice in the Docker container `chipalooza-sky130` (iic-osic-tools).
+* The validation scripts run ngspice in an iic-osic-tools Docker container, named by
+  `LTSPICE_PDK_CONTAINER` (default `chipalooza-sky130`). `LTSPICE_EXE` sets the LTspice executable.
 * They copy `./pdk` to `/tmp/sky130A` in the original PDK layout, use the PDK `spinit` as
   `.spiceinit`, and run the decks there.
 * Without Docker, the decks and `run_ngspice.sh` are still written to the `…/ngspice/` folder.

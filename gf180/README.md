@@ -96,7 +96,7 @@ Both polarities use vertical Gummel–Poon models. The converter explicitly appl
 
 ## Regenerating
 
-Use Python 3.10 or newer and NumPy. The model inputs are copied from the installed PDK's `libs.tech/ngspice` into `pdk/libs.tech/ngspice` alongside `pdk/.config/nodeinfo.json` and `pdk/libs.tech/xschem/gf180mcu_fd_pr`. Keep the `.spice` twins because ngspice's `.lib` statements reference them. The container must have the original `gf180mcuD` and its ngspice executable under `/foss`.
+Use Python 3.10 or newer and NumPy. Run `python ../tools/fetch_pdks.py gf180` first to fill `pdk/` from an installed PDK or a container (see the top-level README). The model inputs are copied from the installed PDK's `libs.tech/ngspice` into `pdk/libs.tech/ngspice` alongside `pdk/.config/nodeinfo.json` and `pdk/libs.tech/xschem/gf180mcu_fd_pr`. Keep the `.spice` twins because ngspice's `.lib` statements reference them. The container must have the original `gf180mcuD` and its ngspice executable under `/foss`.
 
 ```powershell
 python tools/inventory.py --probe --bintest

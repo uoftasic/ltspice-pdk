@@ -1,14 +1,15 @@
 """Batch runner and log reader adapted from the sky130 validation harness."""
 from __future__ import annotations
 
+import os
 import subprocess
 import re
 import struct
 from pathlib import Path
 
 
-LTSPICE = Path(r"C:\Program Files\ADI\LTspice\LTspice.exe")
-CONTAINER = "iic-osic-tools_xvnc"
+LTSPICE = Path(os.environ.get("LTSPICE_EXE", r"C:\Program Files\ADI\LTspice\LTspice.exe"))
+CONTAINER = os.environ.get("LTSPICE_PDK_CONTAINER", "iic-osic-tools_xvnc")
 CONTAINER_NGSPICE = "/foss/tools/bin/ngspice"
 CONTAINER_MODELS = "/foss/pdks/gf180mcuD/libs.tech/ngspice"
 

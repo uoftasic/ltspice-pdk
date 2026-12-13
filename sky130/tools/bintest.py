@@ -9,6 +9,7 @@ reference of the bin whose window contains L, LTspice auto-binned correctly.
 """
 from __future__ import annotations
 
+import os
 import re
 import subprocess
 import sys
@@ -18,7 +19,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 import spice_parse as sp  # noqa: E402
 from spice_expr import Evaluator  # noqa: E402
 
-LTSPICE = Path(r"C:\Program Files\ADI\LTspice\LTspice.exe")
+LTSPICE = Path(os.environ.get("LTSPICE_EXE", r"C:\Program Files\ADI\LTspice\LTspice.exe"))
 OUT = sp.ROOT / "out" / "bintest"
 DEV = "nfet_01v8"
 W_UM = 1.0
@@ -65,7 +66,7 @@ def measures(log: str) -> dict[str, float]:
             re.finditer(r"^i_(\w+):\s*I\(\w+\)=([-+0-9.eE]+)", log, re.M | re.I)}
 
 
-CONTAINER = "chipalooza-sky130"
+CONTAINER = os.environ.get("LTSPICE_PDK_CONTAINER", "chipalooza-sky130")
 
 
 def ngspice_check(lt_net: Path) -> dict[str, float] | None:

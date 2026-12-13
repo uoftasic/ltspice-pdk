@@ -27,6 +27,7 @@ Deterministic; stale outputs in these folders are removed.
 """
 from __future__ import annotations
 
+import os
 import argparse
 import math
 import re
@@ -38,7 +39,7 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "out" / "stdcells"
 SRC = OUT / "_src"
 SYMS = ROOT / "out" / "symbols"
-CONTAINER = "chipalooza-sky130"
+CONTAINER = os.environ.get("LTSPICE_PDK_CONTAINER", "chipalooza-sky130")
 FETCH = ["libs.ref/sky130_fd_sc_hd/spice", "libs.ref/sky130_fd_sc_hvl/spice",
          "libs.tech/xschem/sky130_stdcells", "libs.tech/xschem/LICENSE", "SOURCES"]
 

@@ -5,6 +5,7 @@ Usage:  python tools/inventory.py            -> writes out/inventory.md + out/in
 from __future__ import annotations
 
 import json
+import os
 import re
 import sys
 from collections import Counter, defaultdict
@@ -70,7 +71,9 @@ def main():
         md.append(f"| {base} | {ms[0].mtype} | {lvl} | {len(ms)} |")
         report["devices_all"][base] = {"type": ms[0].mtype, "level": lvl, "cards": len(ms)}
     if tt.missing_includes:
-        md += ["", "Missing includes:", *[f"- {p}" for p in tt.missing_includes]]
+        # Relative to the project, so the report doesn't carry the local checkout path.
+        md += ["", "Missing includes:",
+               *[f"- {Path(os.path.relpath(p, sp.ROOT)).as_posix()}" for p in tt.missing_includes]]
     md += ["", f"Other dot-commands seen: {dict(sorted(tt.other_dot.items()))}",
            f"Options: {tt.options}", ""]
 
