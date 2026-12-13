@@ -1,0 +1,10 @@
+* Fixed bias LV nMOS. V(onoise) numerically equals drain current noise in A/sqrt(Hz).
+.include ..\ihp_sg13g2_mos_ac.lib
+.temp 27
+VD d 0 0
+VG g 0 AC 1
+X1 d g 0 0 sg13_lv_nmos_ac
+Hout out 0 VD 1
+.noise V(out) VG dec 5 10 1G
+.options threads=6
+.end

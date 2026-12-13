@@ -1,0 +1,2318 @@
+* IHP SG13G2 libs.ref/sg13g2_stdcell at e73adb4045731ddec21634146d536380057f6a26
+* Native switching approximation. Do not use for sign-off or leakage.
+* Select one section. No additional model libraries required.
+.lib tt
+* sg13_lv_nmos w=1.44u l=130.00n ng=2 ad=2.736e-13 as=4.896e-13 pd=2.2e-06 ps=4.24e-06 m=1
+.subckt ihplogic0 d g s b
+.model ihpsc0 nmos level=1 vto=0.427416289 kp=0.00186344046 lambda=2.76117647e-17 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc0 w=100u l=100u
+Cgs g s 1.39745587e-15
+Cgd g d 7.49705858e-16
+Cdb d b 2.95333623e-16
+Csb s b 2.95333623e-16
+Rpath d s 1T noiseless
+.ends ihplogic0
+* sg13_lv_nmos w=1.48u l=130.00n ng=2 ad=2.812e-13 as=5.032e-13 pd=2.24e-06 ps=4.32e-06 m=1
+.subckt ihplogic1 d g s b
+.model ihpsc1 nmos level=1 vto=0.427118738 kp=0.00191824934 lambda=2.06899953e-17 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc1 w=100u l=100u
+Cgs g s 1.43665288e-15
+Cgd g d 7.70111707e-16
+Cdb d b 3.03239731e-16
+Csb s b 3.03239731e-16
+Rpath d s 1T noiseless
+.ends ihplogic1
+* sg13_lv_nmos w=11.84u l=130.00n ng=16 ad=2.25e-12 as=2.472e-12 pd=1.792e-05 ps=2e-05 m=1
+.subckt ihplogic2 d g s b
+.model ihpsc2 nmos level=1 vto=0.427118741 kp=0.0153459948 lambda=2.01859378e-17 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc2 w=100u l=100u
+Cgs g s 1.0471223e-14
+Cgd g d 5.13889366e-15
+Cdb d b 2.38377623e-15
+Csb s b 2.38377623e-15
+Rpath d s 1T noiseless
+.ends ihplogic2
+* sg13_lv_nmos w=2.22u l=130.00n ng=3 ad=5.328e-13 as=5.328e-13 pd=4.4e-06 ps=4.4e-06 m=1
+.subckt ihplogic3 d g s b
+.model ihpsc3 nmos level=1 vto=0.42711874 kp=0.00287737401 lambda=1.97999769e-17 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc3 w=100u l=100u
+Cgs g s 2.08197932e-15
+Cgd g d 1.08216756e-15
+Cdb d b 5.61075069e-16
+Csb s b 5.61075069e-16
+Rpath d s 1T noiseless
+.ends ihplogic3
+* sg13_lv_nmos w=2.96u l=130.00n ng=4 ad=5.624e-13 as=7.844e-13 pd=4.48e-06 ps=6.56e-06 m=1
+.subckt ihplogic4 d g s b
+.model ihpsc4 nmos level=1 vto=0.42711874 kp=0.00383649869 lambda=2.04510675e-17 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc4 w=100u l=100u
+Cgs g s 2.72730576e-15
+Cgd g d 1.39422341e-15
+Cdb d b 6.00414361e-16
+Csb s b 6.00414361e-16
+Rpath d s 1T noiseless
+.ends ihplogic4
+* sg13_lv_nmos w=300.0n l=130.00n ng=1 ad=1.02e-13 as=1.02e-13 pd=1.28e-06 ps=1.28e-06 m=1
+.subckt ihplogic5 d g s b
+.model ihpsc5 nmos level=1 vto=0.429524654 kp=0.000382671918 lambda=0.00549926273 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc5 w=100u l=100u
+Cgs g s 3.18046944e-16
+Cgd g d 1.89475587e-16
+Cdb d b 1.14723663e-16
+Csb s b 1.14723663e-16
+Rpath d s 1T noiseless
+.ends ihplogic5
+* sg13_lv_nmos w=300.0n l=700.0n ng=1 ad=1.02e-13 as=1.02e-13 pd=1.28e-06 ps=1.28e-06 m=1
+.subckt ihplogic6 d g s b
+.model ihpsc6 nmos level=1 vto=0.228652908 kp=0.000116047823 lambda=6.20974108e-26 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc6 w=100u l=100u
+Cgs g s 1.84403173e-15
+Cgd g d 2.19908136e-16
+Cdb d b 1.03101288e-16
+Csb s b 1.03101288e-16
+Rpath d s 1T noiseless
+.ends ihplogic6
+* sg13_lv_nmos w=300n l=130.00n ng=1 ad=1.02e-13 as=1.02e-13 pd=1.28e-06 ps=1.28e-06 m=1
+.subckt ihplogic7 d g s b
+.model ihpsc7 nmos level=1 vto=0.429524654 kp=0.000382671918 lambda=0.00549926273 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc7 w=100u l=100u
+Cgs g s 3.18046944e-16
+Cgd g d 1.89475587e-16
+Cdb d b 1.14723663e-16
+Csb s b 1.14723663e-16
+Rpath d s 1T noiseless
+.ends ihplogic7
+* sg13_lv_nmos w=385.00n l=130.00n ng=1 ad=1.309e-13 as=1.309e-13 pd=1.45e-06 ps=1.45e-06 m=1
+.subckt ihplogic8 d g s b
+.model ihpsc8 nmos level=1 vto=0.431251074 kp=0.000487613711 lambda=9.97139603e-11 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc8 w=100u l=100u
+Cgs g s 4.08931007e-16
+Cgd g d 2.41404932e-16
+Cdb d b 1.43275877e-16
+Csb s b 1.43275877e-16
+Rpath d s 1T noiseless
+.ends ihplogic8
+* sg13_lv_nmos w=4.44u l=130.00n ng=6 ad=8.436e-13 as=1.066e-12 pd=6.72e-06 ps=8.8e-06 m=1
+.subckt ihplogic9 d g s b
+.model ihpsc9 nmos level=1 vto=0.42711874 kp=0.00575474803 lambda=2.10720455e-17 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc9 w=100u l=100u
+Cgs g s 4.01795864e-15
+Cgd g d 2.01833512e-15
+Cdb d b 8.97588991e-16
+Csb s b 8.97588991e-16
+Rpath d s 1T noiseless
+.ends ihplogic9
+* sg13_lv_nmos w=420.00n l=1.000u ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+.subckt ihplogic10 d g s b
+.model ihpsc10 nmos level=1 vto=0.22197688 kp=0.00012105573 lambda=1.52419798e-22 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc10 w=100u l=100u
+Cgs g s 3.65628148e-15
+Cgd g d 3.03106637e-16
+Cdb d b 1.39001772e-16
+Csb s b 1.39001772e-16
+Rpath d s 1T noiseless
+.ends ihplogic10
+* sg13_lv_nmos w=420.00n l=130.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+.subckt ihplogic11 d g s b
+.model ihpsc11 nmos level=1 vto=0.431235406 kp=0.0005319012 lambda=1.09913347e-20 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc11 w=100u l=100u
+Cgs g s 4.46487765e-16
+Cgd g d 2.62775269e-16
+Cdb d b 1.55095251e-16
+Csb s b 1.55095251e-16
+Rpath d s 1T noiseless
+.ends ihplogic11
+* sg13_lv_nmos w=420.00n l=180.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+.subckt ihplogic12 d g s b
+.model ihpsc12 nmos level=1 vto=0.356809034 kp=0.000434405748 lambda=2.61168587e-21 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc12 w=100u l=100u
+Cgs g s 6.37000721e-16
+Cgd g d 2.69619388e-16
+Cdb d b 1.51503561e-16
+Csb s b 1.51503561e-16
+Rpath d s 1T noiseless
+.ends ihplogic12
+* sg13_lv_nmos w=420.00n l=500.0n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+.subckt ihplogic13 d g s b
+.model ihpsc13 nmos level=1 vto=0.249004871 kp=0.000217243649 lambda=5.25068538e-20 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc13 w=100u l=100u
+Cgs g s 1.82331926e-15
+Cgd g d 2.90129293e-16
+Cdb d b 1.42269889e-16
+Csb s b 1.42269889e-16
+Rpath d s 1T noiseless
+.ends ihplogic13
+* sg13_lv_nmos w=5.92u l=130.00n ng=8 ad=1.125e-12 as=1.347e-12 pd=8.96e-06 ps=1.104e-05 m=1
+.subckt ihplogic14 d g s b
+.model ihpsc14 nmos level=1 vto=0.42711874 kp=0.00767299738 lambda=2.06238524e-17 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc14 w=100u l=100u
+Cgs g s 5.30861152e-15
+Cgd g d 2.64244683e-15
+Cdb d b 1.19492066e-15
+Csb s b 1.19492066e-15
+Rpath d s 1T noiseless
+.ends ihplogic14
+* sg13_lv_nmos w=550.00n l=130.00n ng=1 ad=1.87e-13 as=1.87e-13 pd=1.78e-06 ps=1.78e-06 m=1
+.subckt ihplogic15 d g s b
+.model ihpsc15 nmos level=1 vto=0.429921541 kp=0.000701846817 lambda=3.33803659e-16 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc15 w=100u l=100u
+Cgs g s 5.86344981e-16
+Cgd g d 3.42121574e-16
+Cdb d b 1.99175184e-16
+Csb s b 1.99175184e-16
+Rpath d s 1T noiseless
+.ends ihplogic15
+* sg13_lv_nmos w=640.00n l=130.00n ng=1 ad=2.176e-13 as=2.176e-13 pd=1.96e-06 ps=1.96e-06 m=1
+.subckt ihplogic16 d g s b
+.model ihpsc16 nmos level=1 vto=0.428615718 kp=0.000822776277 lambda=7.3947453e-16 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc16 w=100u l=100u
+Cgs g s 6.83379733e-16
+Cgd g d 3.9704015e-16
+Cdb d b 2.29801405e-16
+Csb s b 2.29801405e-16
+Rpath d s 1T noiseless
+.ends ihplogic16
+* sg13_lv_nmos w=740.00n l=130.00n ng=1 ad=2.516e-13 as=2.516e-13 pd=2.16e-06 ps=2.16e-06 m=1
+.subckt ihplogic17 d g s b
+.model ihpsc17 nmos level=1 vto=0.427118736 kp=0.000959124664 lambda=2.16581657e-17 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc17 w=100u l=100u
+Cgs g s 7.91326439e-16
+Cgd g d 4.58055854e-16
+Cdb d b 2.63900439e-16
+Csb s b 2.63900439e-16
+Rpath d s 1T noiseless
+.ends ihplogic17
+* sg13_lv_nmos w=740.00n l=150.00n ng=1 ad=2.516e-13 as=2.516e-13 pd=2.16e-06 ps=2.16e-06 m=1
+.subckt ihplogic18 d g s b
+.model ihpsc18 nmos level=1 vto=0.394716058 kp=0.000880166156 lambda=1.28541063e-23 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc18 w=100u l=100u
+Cgs g s 9.22462299e-16
+Cgd g d 4.61821126e-16
+Cdb d b 2.6124025e-16
+Csb s b 2.6124025e-16
+Rpath d s 1T noiseless
+.ends ihplogic18
+* sg13_lv_nmos w=770.00n l=130.00n ng=1 ad=2.618e-13 as=2.618e-13 pd=2.22e-06 ps=2.22e-06 m=1
+.subckt ihplogic19 d g s b
+.model ihpsc19 nmos level=1 vto=0.426676262 kp=0.00100034052 lambda=1.21275643e-18 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc19 w=100u l=100u
+Cgs g s 8.23731856e-16
+Cgd g d 4.76360137e-16
+Cdb d b 2.74141701e-16
+Csb s b 2.74141701e-16
+Rpath d s 1T noiseless
+.ends ihplogic19
+* sg13_lv_nmos w=795.00n l=130.00n ng=1 ad=2.703e-13 as=2.703e-13 pd=2.27e-06 ps=2.27e-06 m=1
+.subckt ihplogic20 d g s b
+.model ihpsc20 nmos level=1 vto=0.426311755 kp=0.00103477966 lambda=1.14986709e-15 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc20 w=100u l=100u
+Cgs g s 8.50743e-16
+Cgd g d 4.91613654e-16
+Cdb d b 2.8267966e-16
+Csb s b 2.8267966e-16
+Rpath d s 1T noiseless
+.ends ihplogic20
+* sg13_lv_nmos w=840.00n l=1.000u ng=2 ad=1.596e-13 as=2.856e-13 pd=1.6e-06 ps=3.04e-06 m=1
+.subckt ihplogic21 d g s b
+.model ihpsc21 nmos level=1 vto=0.221976886 kp=0.000242111451 lambda=1.6220688e-22 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc21 w=100u l=100u
+Cgs g s 7.23056296e-15
+Cgd g d 5.24213275e-16
+Cdb d b 1.483177e-16
+Csb s b 1.483177e-16
+Rpath d s 1T noiseless
+.ends ihplogic21
+* sg13_lv_nmos w=880.0n l=130.00n ng=1 ad=2.992e-13 as=2.992e-13 pd=2.44e-06 ps=2.44e-06 m=1
+.subckt ihplogic22 d g s b
+.model ihpsc22 nmos level=1 vto=0.425106486 kp=0.00115242264 lambda=1.13395383e-15 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc22 w=100u l=100u
+Cgs g s 9.42621841e-16
+Cgd g d 5.43475673e-16
+Cdb d b 3.11730683e-16
+Csb s b 3.11730683e-16
+Rpath d s 1T noiseless
+.ends ihplogic22
+* sg13_lv_pmos w=1.000u l=1.000u ng=1 ad=3.4e-13 as=3.4e-13 pd=2.68e-06 ps=2.68e-06 m=1
+.subckt ihplogic23 d g s b
+.model ihpsc23 pmos level=1 vto=-0.324688699 kp=8.01598467e-05 lambda=2.22755779e-23 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc23 w=100u l=100u
+Cgs g s 8.52218802e-15
+Cgd g d 4.99819435e-16
+Cdb d b 2.99928838e-16
+Csb s b 2.99928838e-16
+Rpath d s 1T noiseless
+.ends ihplogic23
+* sg13_lv_pmos w=1.000u l=130.00n ng=1 ad=3.4e-13 as=3.4e-13 pd=2.68e-06 ps=2.68e-06 m=1
+.subckt ihplogic24 d g s b
+.model ihpsc24 pmos level=1 vto=-0.371987086 kp=0.000531162541 lambda=0.121061108 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc24 w=100u l=100u
+Cgs g s 9.53188254e-16
+Cgd g d 4.7194326e-16
+Cdb d b 3.11141211e-16
+Csb s b 3.11141211e-16
+Rpath d s 1T noiseless
+.ends ihplogic24
+* sg13_lv_pmos w=1.000u l=250.00n ng=1 ad=3.4e-13 as=3.4e-13 pd=2.68e-06 ps=2.68e-06 m=1
+.subckt ihplogic25 d g s b
+.model ihpsc25 pmos level=1 vto=-0.357016735 kp=0.000293342767 lambda=7.11731865e-24 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc25 w=100u l=100u
+Cgs g s 2.05796168e-15
+Cgd g d 4.86718494e-16
+Cdb d b 3.05424265e-16
+Csb s b 3.05424265e-16
+Rpath d s 1T noiseless
+.ends ihplogic25
+* sg13_lv_pmos w=1.000u l=500.0n ng=1 ad=3.4e-13 as=3.4e-13 pd=2.68e-06 ps=2.68e-06 m=1
+.subckt ihplogic26 d g s b
+.model ihpsc26 pmos level=1 vto=-0.335909642 kp=0.000154880764 lambda=3.1561642e-27 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc26 w=100u l=100u
+Cgs g s 4.23155872e-15
+Cgd g d 4.95624558e-16
+Cdb d b 3.01483156e-16
+Csb s b 3.01483156e-16
+Rpath d s 1T noiseless
+.ends ihplogic26
+* sg13_lv_pmos w=1.045u l=130.00n ng=1 ad=3.553e-13 as=3.553e-13 pd=2.77e-06 ps=2.77e-06 m=1
+.subckt ihplogic27 d g s b
+.model ihpsc27 pmos level=1 vto=-0.371318247 kp=0.000553541421 lambda=0.121590525 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc27 w=100u l=100u
+Cgs g s 9.96458611e-16
+Cgd g d 4.93405407e-16
+Cdb d b 3.24243317e-16
+Csb s b 3.24243317e-16
+Rpath d s 1T noiseless
+.ends ihplogic27
+* sg13_lv_pmos w=1.12u l=130.00n ng=1 ad=3.808e-13 as=3.808e-13 pd=2.92e-06 ps=2.92e-06 m=1
+.subckt ihplogic28 d g s b
+.model ihpsc28 pmos level=1 vto=-0.37051719 kp=0.000591678535 lambda=0.122358062 rs=1.48457064 rd=1.48457064 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc28 w=100u l=100u
+Cgs g s 1.06857773e-15
+Cgd g d 5.29175661e-16
+Cdb d b 3.46080042e-16
+Csb s b 3.46080042e-16
+Rpath d s 1T noiseless
+.ends ihplogic28
+* sg13_lv_pmos w=1.12u l=150.00n ng=1 ad=3.808e-13 as=3.808e-13 pd=2.92e-06 ps=2.92e-06 m=1
+.subckt ihplogic29 d g s b
+.model ihpsc29 pmos level=1 vto=-0.371382012 kp=0.000512000746 lambda=0.069993056 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc29 w=100u l=100u
+Cgs g s 1.28722777e-15
+Cgd g d 5.32953565e-16
+Cdb d b 3.44971137e-16
+Csb s b 3.44971137e-16
+Rpath d s 1T noiseless
+.ends ihplogic29
+* sg13_lv_pmos w=1.155u l=130.00n ng=1 ad=3.927e-13 as=3.927e-13 pd=2.99e-06 ps=2.99e-06 m=1
+.subckt ihplogic30 d g s b
+.model ihpsc30 pmos level=1 vto=-0.370234711 kp=0.00060971423 lambda=0.122675084 rs=2.45772542 rd=2.45772542 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc30 w=100u l=100u
+Cgs g s 1.10223398e-15
+Cgd g d 5.45868441e-16
+Cdb d b 3.56270469e-16
+Csb s b 3.56270469e-16
+Rpath d s 1T noiseless
+.ends ihplogic30
+* sg13_lv_pmos w=1.68u l=130.00n ng=2 ad=3.192e-13 as=5.712e-13 pd=2.44e-06 ps=4.72e-06 m=1
+.subckt ihplogic31 d g s b
+.model ihpsc31 pmos level=1 vto=-0.374966977 kp=0.000902887215 lambda=0.118508821 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc31 w=100u l=100u
+Cgs g s 1.51319498e-15
+Cgd g d 7.05767322e-16
+Cdb d b 2.90752334e-16
+Csb s b 2.90752334e-16
+Rpath d s 1T noiseless
+.ends ihplogic31
+* sg13_lv_pmos w=17.92u l=130.00n ng=16 ad=3.405e-12 as=3.741e-12 pd=2.4e-05 ps=2.684e-05 m=1
+.subckt ihplogic32 d g s b
+.model ihpsc32 pmos level=1 vto=-0.370517201 kp=0.00946685705 lambda=0.122358054 rs=0.0927876606 rd=0.0927876606 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc32 w=100u l=100u
+Cgs g s 1.53947436e-14
+Cgd g d 6.76431057e-15
+Cdb d b 3.04073986e-15
+Csb s b 3.04073986e-15
+Rpath d s 1T noiseless
+.ends ihplogic32
+* sg13_lv_pmos w=2.000u l=1.000u ng=2 ad=3.8e-13 as=6.8e-13 pd=2.76e-06 ps=5.36e-06 m=1
+.subckt ihplogic33 d g s b
+.model ihpsc33 pmos level=1 vto=-0.324688738 kp=0.000160319707 lambda=2.17757578e-23 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc33 w=100u l=100u
+Cgs g s 1.6942876e-14
+Cgd g d 8.9813887e-16
+Cdb d b 3.19542918e-16
+Csb s b 3.19542918e-16
+Rpath d s 1T noiseless
+.ends ihplogic33
+* sg13_lv_pmos w=2.24u l=130.00n ng=2 ad=4.256e-13 as=7.616e-13 pd=3e-06 ps=5.84e-06 m=1
+.subckt ihplogic34 d g s b
+.model ihpsc34 pmos level=1 vto=-0.370517196 kp=0.0011833571 lambda=0.122358055 rs=0.742294112 rd=0.742294112 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc34 w=100u l=100u
+Cgs g s 2.02365545e-15
+Cgd g d 9.44851321e-16
+Cdb d b 3.80186025e-16
+Csb s b 3.80186025e-16
+Rpath d s 1T noiseless
+.ends ihplogic34
+* sg13_lv_pmos w=3.36u l=130.00n ng=3 ad=8.064e-13 as=8.064e-13 pd=5.92e-06 ps=5.92e-06 m=1
+.subckt ihplogic35 d g s b
+.model ihpsc35 pmos level=1 vto=-0.370517198 kp=0.00177503567 lambda=0.122358057 rs=0.494865101 rd=0.494865101 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc35 w=100u l=100u
+Cgs g s 2.97873318e-15
+Cgd g d 1.36052698e-15
+Cdb d b 7.26139692e-16
+Csb s b 7.26139692e-16
+Rpath d s 1T noiseless
+.ends ihplogic35
+* sg13_lv_pmos w=300.0n l=700.0n ng=1 ad=1.02e-13 as=1.02e-13 pd=1.28e-06 ps=1.28e-06 m=1
+.subckt ihplogic36 d g s b
+.model ihpsc36 pmos level=1 vto=-0.337168875 kp=3.92615775e-05 lambda=2.76805575e-26 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc36 w=100u l=100u
+Cgs g s 1.73413362e-15
+Cgd g d 1.43623486e-16
+Cdb d b 1.04559419e-16
+Csb s b 1.04559419e-16
+Rpath d s 1T noiseless
+.ends ihplogic36
+* sg13_lv_pmos w=300n l=130.00n ng=1 ad=1.02e-13 as=1.02e-13 pd=1.28e-06 ps=1.28e-06 m=1
+.subckt ihplogic37 d g s b
+.model ihpsc37 pmos level=1 vto=-0.406579864 kp=0.000183376358 lambda=0.0831445942 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc37 w=100u l=100u
+Cgs g s 2.80462168e-16
+Cgd g d 1.38136694e-16
+Cdb d b 1.0730789e-16
+Csb s b 1.0730789e-16
+Rpath d s 1T noiseless
+.ends ihplogic37
+* sg13_lv_pmos w=4.48u l=130.00n ng=4 ad=8.512e-13 as=1.187e-12 pd=6e-06 ps=8.84e-06 m=1
+.subckt ihplogic38 d g s b
+.model ihpsc38 pmos level=1 vto=-0.3705172 kp=0.00236671424 lambda=0.122358058 rs=0.371149497 rd=0.371149497 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc38 w=100u l=100u
+Cgs g s 3.9338109e-15
+Cgd g d 1.77620264e-15
+Cdb d b 7.60245675e-16
+Csb s b 7.60245675e-16
+Rpath d s 1T noiseless
+.ends ihplogic38
+* sg13_lv_pmos w=420.00n l=130.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+.subckt ihplogic39 d g s b
+.model ihpsc39 pmos level=1 vto=-0.393448505 kp=0.000241620525 lambda=0.0990041102 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc39 w=100u l=100u
+Cgs g s 3.95698862e-16
+Cgd g d 1.95340887e-16
+Cdb d b 1.42257041e-16
+Csb s b 1.42257041e-16
+Rpath d s 1T noiseless
+.ends ihplogic39
+* sg13_lv_pmos w=450.00n l=130.00n ng=1 ad=1.53e-13 as=1.53e-13 pd=1.58e-06 ps=1.58e-06 m=1
+.subckt ihplogic40 d g s b
+.model ihpsc40 pmos level=1 vto=-0.391034994 kp=0.000256491958 lambda=0.101638072 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc40 w=100u l=100u
+Cgs g s 4.24522459e-16
+Cgd g d 2.09644667e-16
+Cdb d b 1.50993636e-16
+Csb s b 1.50993636e-16
+Rpath d s 1T noiseless
+.ends ihplogic40
+* sg13_lv_pmos w=6.72u l=130.00n ng=6 ad=1.277e-12 as=1.613e-12 pd=9e-06 ps=1.184e-05 m=1
+.subckt ihplogic41 d g s b
+.model ihpsc41 pmos level=1 vto=-0.370517201 kp=0.00355007138 lambda=0.122358056 rs=0.247433732 rd=0.247433732 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc41 w=100u l=100u
+Cgs g s 5.84396636e-15
+Cgd g d 2.60755396e-15
+Cdb d b 1.14044161e-15
+Csb s b 1.14044161e-15
+Rpath d s 1T noiseless
+.ends ihplogic41
+* sg13_lv_pmos w=640.00n l=130.00n ng=1 ad=2.176e-13 as=2.176e-13 pd=1.96e-06 ps=1.96e-06 m=1
+.subckt ihplogic42 d g s b
+.model ihpsc42 pmos level=1 vto=-0.380785114 kp=0.000351431909 lambda=0.112613525 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc42 w=100u l=100u
+Cgs g s 6.07100937e-16
+Cgd g d 3.00248894e-16
+Cdb d b 2.06321036e-16
+Csb s b 2.06321036e-16
+Rpath d s 1T noiseless
+.ends ihplogic42
+* sg13_lv_pmos w=660.0n l=130.00n ng=1 ad=2.244e-13 as=2.244e-13 pd=2e-06 ps=2e-06 m=1
+.subckt ihplogic43 d g s b
+.model ihpsc43 pmos level=1 vto=-0.380046907 kp=0.000361448968 lambda=0.113402389 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc43 w=100u l=100u
+Cgs g s 6.26320497e-16
+Cgd g d 3.09787068e-16
+Cdb d b 2.12144651e-16
+Csb s b 2.12144651e-16
+Rpath d s 1T noiseless
+.ends ihplogic43
+* sg13_lv_pmos w=8.96u l=130.00n ng=8 ad=1.702e-12 as=2.038e-12 pd=1.2e-05 ps=1.484e-05 m=1
+.subckt ihplogic44 d g s b
+.model ihpsc44 pmos level=1 vto=-0.3705172 kp=0.00473342848 lambda=0.122358057 rs=0.185574619 rd=0.185574619 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc44 w=100u l=100u
+Cgs g s 7.75412181e-15
+Cgd g d 3.43890528e-15
+Cdb d b 1.5200924e-15
+Csb s b 1.5200924e-15
+Rpath d s 1T noiseless
+.ends ihplogic44
+* sg13_lv_pmos w=840.00n l=130.00n ng=1 ad=2.856e-13 as=2.856e-13 pd=2.36e-06 ps=2.36e-06 m=1
+.subckt ihplogic45 d g s b
+.model ihpsc45 pmos level=1 vto=-0.374966971 kp=0.000451443602 lambda=0.118508824 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc45 w=100u l=100u
+Cgs g s 7.99347488e-16
+Cgd g d 3.95633661e-16
+Cdb d b 2.64555389e-16
+Csb s b 2.64555389e-16
+Rpath d s 1T noiseless
+.ends ihplogic45
+.include "sg13g2_logic_cells.lib"
+.endl tt
+.lib ss
+* sg13_lv_nmos w=1.44u l=130.00n ng=2 ad=2.736e-13 as=4.896e-13 pd=2.2e-06 ps=4.24e-06 m=1
+.subckt ihplogic0 d g s b
+.model ihpsc0 nmos level=1 vto=0.477717214 kp=0.00169022437 lambda=1.6346905e-23 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc0 w=100u l=100u
+Cgs g s 1.33689484e-15
+Cgd g d 7.24355556e-16
+Cdb d b 3.09771226e-16
+Csb s b 3.09771226e-16
+Rpath d s 1T noiseless
+.ends ihplogic0
+* sg13_lv_nmos w=1.48u l=130.00n ng=2 ad=2.812e-13 as=5.032e-13 pd=2.24e-06 ps=4.32e-06 m=1
+.subckt ihplogic1 d g s b
+.model ihpsc1 nmos level=1 vto=0.477229528 kp=0.00173964733 lambda=1.59928049e-23 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc1 w=100u l=100u
+Cgs g s 1.37461485e-15
+Cgd g d 7.44136515e-16
+Cdb d b 3.18028854e-16
+Csb s b 3.18028854e-16
+Rpath d s 1T noiseless
+.ends ihplogic1
+* sg13_lv_nmos w=11.84u l=130.00n ng=16 ad=2.25e-12 as=2.472e-12 pd=1.792e-05 ps=2e-05 m=1
+.subckt ihplogic2 d g s b
+.model ihpsc2 nmos level=1 vto=0.477229531 kp=0.0139171787 lambda=2.43399159e-23 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc2 w=100u l=100u
+Cgs g s 9.97491883e-15
+Cgd g d 4.93109212e-15
+Cdb d b 2.51188198e-15
+Csb s b 2.51188198e-15
+Rpath d s 1T noiseless
+.ends ihplogic2
+* sg13_lv_nmos w=2.22u l=130.00n ng=3 ad=5.328e-13 as=5.328e-13 pd=4.4e-06 ps=4.4e-06 m=1
+.subckt ihplogic3 d g s b
+.model ihpsc3 nmos level=1 vto=0.477229529 kp=0.00260947101 lambda=4.79306512e-23 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc3 w=100u l=100u
+Cgs g s 1.98892228e-15
+Cgd g d 1.04320477e-15
+Cdb d b 5.92696285e-16
+Csb s b 5.92696285e-16
+Rpath d s 1T noiseless
+.ends ihplogic3
+* sg13_lv_nmos w=2.96u l=130.00n ng=4 ad=5.624e-13 as=7.844e-13 pd=4.48e-06 ps=6.56e-06 m=1
+.subckt ihplogic4 d g s b
+.model ihpsc4 nmos level=1 vto=0.477229529 kp=0.00347929467 lambda=7.60844303e-23 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc4 w=100u l=100u
+Cgs g s 2.60322971e-15
+Cgd g d 1.34227303e-15
+Cdb d b 6.31387984e-16
+Csb s b 6.31387984e-16
+Rpath d s 1T noiseless
+.ends ihplogic4
+* sg13_lv_nmos w=300.0n l=130.00n ng=1 ad=1.02e-13 as=1.02e-13 pd=1.28e-06 ps=1.28e-06 m=1
+.subckt ihplogic5 d g s b
+.model ihpsc5 nmos level=1 vto=0.490120071 kp=0.000351232549 lambda=1.11077195e-19 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc5 w=100u l=100u
+Cgs g s 3.03265061e-16
+Cgd g d 1.83302608e-16
+Cdb d b 1.21624906e-16
+Csb s b 1.21624906e-16
+Rpath d s 1T noiseless
+.ends ihplogic5
+* sg13_lv_nmos w=300.0n l=700.0n ng=1 ad=1.02e-13 as=1.02e-13 pd=1.28e-06 ps=1.28e-06 m=1
+.subckt ihplogic6 d g s b
+.model ihpsc6 nmos level=1 vto=0.294144632 kp=0.00010939677 lambda=8.2734601e-19 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc6 w=100u l=100u
+Cgs g s 1.76938764e-15
+Cgd g d 2.0628396e-16
+Cdb d b 1.13163508e-16
+Csb s b 1.13163508e-16
+Rpath d s 1T noiseless
+.ends ihplogic6
+* sg13_lv_nmos w=300n l=130.00n ng=1 ad=1.02e-13 as=1.02e-13 pd=1.28e-06 ps=1.28e-06 m=1
+.subckt ihplogic7 d g s b
+.model ihpsc7 nmos level=1 vto=0.490120071 kp=0.000351232549 lambda=1.11077195e-19 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc7 w=100u l=100u
+Cgs g s 3.03265061e-16
+Cgd g d 1.83302608e-16
+Cdb d b 1.21624906e-16
+Csb s b 1.21624906e-16
+Rpath d s 1T noiseless
+.ends ihplogic7
+* sg13_lv_nmos w=385.00n l=130.00n ng=1 ad=1.309e-13 as=1.309e-13 pd=1.45e-06 ps=1.45e-06 m=1
+.subckt ihplogic8 d g s b
+.model ihpsc8 nmos level=1 vto=0.487848853 kp=0.000444354644 lambda=1.44374483e-21 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc8 w=100u l=100u
+Cgs g s 3.91058364e-16
+Cgd g d 2.33929069e-16
+Cdb d b 1.51883418e-16
+Csb s b 1.51883418e-16
+Rpath d s 1T noiseless
+.ends ihplogic8
+* sg13_lv_nmos w=4.44u l=130.00n ng=6 ad=8.436e-13 as=1.066e-12 pd=6.72e-06 ps=8.8e-06 m=1
+.subckt ihplogic9 d g s b
+.model ihpsc9 nmos level=1 vto=0.47722953 kp=0.00521894201 lambda=6.08119729e-23 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc9 w=100u l=100u
+Cgs g s 3.83184456e-15
+Cgd g d 1.94040954e-15
+Cdb d b 9.44747114e-16
+Csb s b 9.44747114e-16
+Rpath d s 1T noiseless
+.ends ihplogic9
+* sg13_lv_nmos w=420.00n l=1.000u ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+.subckt ihplogic10 d g s b
+.model ihpsc10 nmos level=1 vto=0.280907982 kp=0.000115895814 lambda=2.47214875e-22 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc10 w=100u l=100u
+Cgs g s 3.51081747e-15
+Cgd g d 2.86197751e-16
+Cdb d b 1.52392136e-16
+Csb s b 1.52392136e-16
+Rpath d s 1T noiseless
+.ends ihplogic10
+* sg13_lv_nmos w=420.00n l=130.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+.subckt ihplogic11 d g s b
+.model ihpsc11 nmos level=1 vto=0.486678812 kp=0.000484348016 lambda=2.97314396e-20 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc11 w=100u l=100u
+Cgs g s 4.27323572e-16
+Cgd g d 2.54760476e-16
+Cdb d b 1.64391035e-16
+Csb s b 1.64391035e-16
+Rpath d s 1T noiseless
+.ends ihplogic11
+* sg13_lv_nmos w=420.00n l=180.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+.subckt ihplogic12 d g s b
+.model ihpsc12 nmos level=1 vto=0.415610801 kp=0.000392647676 lambda=7.92197585e-24 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc12 w=100u l=100u
+Cgs g s 6.09580794e-16
+Cgd g d 2.59676834e-16
+Cdb d b 1.61894434e-16
+Csb s b 1.61894434e-16
+Rpath d s 1T noiseless
+.ends ihplogic12
+* sg13_lv_nmos w=420.00n l=500.0n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+.subckt ihplogic13 d g s b
+.model ihpsc13 nmos level=1 vto=0.309315615 kp=0.000203296968 lambda=2.2062832e-19 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc13 w=100u l=100u
+Cgs g s 1.75314269e-15
+Cgd g d 2.7518896e-16
+Cdb d b 1.55066567e-16
+Csb s b 1.55066567e-16
+Rpath d s 1T noiseless
+.ends ihplogic13
+* sg13_lv_nmos w=5.92u l=130.00n ng=8 ad=1.125e-12 as=1.347e-12 pd=8.96e-06 ps=1.104e-05 m=1
+.subckt ihplogic14 d g s b
+.model ihpsc14 nmos level=1 vto=0.47722953 kp=0.00695858937 lambda=3.02253594e-24 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc14 w=100u l=100u
+Cgs g s 5.06045942e-15
+Cgd g d 2.53854606e-15
+Cdb d b 1.25827585e-15
+Csb s b 1.25827585e-15
+Rpath d s 1T noiseless
+.ends ihplogic14
+* sg13_lv_nmos w=550.00n l=130.00n ng=1 ad=1.87e-13 as=1.87e-13 pd=1.78e-06 ps=1.78e-06 m=1
+.subckt ihplogic15 d g s b
+.model ihpsc15 nmos level=1 vto=0.482419107 kp=0.000637753993 lambda=2.87008823e-22 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc15 w=100u l=100u
+Cgs g s 5.62360474e-16
+Cgd g d 3.3209465e-16
+Cdb d b 2.1098944e-16
+Csb s b 2.1098944e-16
+Rpath d s 1T noiseless
+.ends ihplogic15
+* sg13_lv_nmos w=640.00n l=130.00n ng=1 ad=2.176e-13 as=2.176e-13 pd=1.96e-06 ps=1.96e-06 m=1
+.subckt ihplogic16 d g s b
+.model ihpsc16 nmos level=1 vto=0.479799982 kp=0.000746856533 lambda=6.10985072e-25 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc16 w=100u l=100u
+Cgs g s 6.5605834e-16
+Cgd g d 3.85613074e-16
+Cdb d b 2.4333764e-16
+Csb s b 2.4333764e-16
+Rpath d s 1T noiseless
+.ends ihplogic16
+* sg13_lv_nmos w=740.00n l=130.00n ng=1 ad=2.516e-13 as=2.516e-13 pd=2.16e-06 ps=2.16e-06 m=1
+.subckt ihplogic17 d g s b
+.model ihpsc17 nmos level=1 vto=0.477229524 kp=0.00086982366 lambda=7.67320467e-24 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc17 w=100u l=100u
+Cgs g s 7.60307427e-16
+Cgd g d 4.45068257e-16
+Cdb d b 2.79337154e-16
+Csb s b 2.79337154e-16
+Rpath d s 1T noiseless
+.ends ihplogic17
+* sg13_lv_nmos w=740.00n l=150.00n ng=1 ad=2.516e-13 as=2.516e-13 pd=2.16e-06 ps=2.16e-06 m=1
+.subckt ihplogic18 d g s b
+.model ihpsc18 nmos level=1 vto=0.446302727 kp=0.000796493442 lambda=6.7896411e-19 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc18 w=100u l=100u
+Cgs g s 8.85628709e-16
+Cgd g d 4.47817489e-16
+Cdb d b 2.77443604e-16
+Csb s b 2.77443604e-16
+Rpath d s 1T noiseless
+.ends ihplogic18
+* sg13_lv_nmos w=770.00n l=130.00n ng=1 ad=2.618e-13 as=2.618e-13 pd=2.22e-06 ps=2.22e-06 m=1
+.subckt ihplogic19 d g s b
+.model ihpsc19 nmos level=1 vto=0.476520852 kp=0.000906986322 lambda=4.12961332e-23 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc19 w=100u l=100u
+Cgs g s 7.91606137e-16
+Cgd g d 4.62903588e-16
+Cdb d b 2.90146523e-16
+Csb s b 2.90146523e-16
+Rpath d s 1T noiseless
+.ends ihplogic19
+* sg13_lv_nmos w=795.00n l=130.00n ng=1 ad=2.703e-13 as=2.703e-13 pd=2.27e-06 ps=2.27e-06 m=1
+.subckt ihplogic20 d g s b
+.model ihpsc20 nmos level=1 vto=0.475950236 kp=0.000938036031 lambda=5.99266543e-23 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc20 w=100u l=100u
+Cgs g s 8.17696002e-16
+Cgd g d 4.77766065e-16
+Cdb d b 2.99157289e-16
+Csb s b 2.99157289e-16
+Rpath d s 1T noiseless
+.ends ihplogic20
+* sg13_lv_nmos w=840.00n l=1.000u ng=2 ad=1.596e-13 as=2.856e-13 pd=1.6e-06 ps=3.04e-06 m=1
+.subckt ihplogic21 d g s b
+.model ihpsc21 nmos level=1 vto=0.280908 kp=0.000231791631 lambda=2.45179171e-22 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc21 w=100u l=100u
+Cgs g s 6.93963494e-15
+Cgd g d 4.90395502e-16
+Cdb d b 1.64760717e-16
+Csb s b 1.64760717e-16
+Rpath d s 1T noiseless
+.ends ihplogic21
+* sg13_lv_nmos w=880.0n l=130.00n ng=1 ad=2.992e-13 as=2.992e-13 pd=2.44e-06 ps=2.44e-06 m=1
+.subckt ihplogic22 d g s b
+.model ihpsc22 nmos level=1 vto=0.474133594 kp=0.00104408386 lambda=1.4551065e-22 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc22 w=100u l=100u
+Cgs g s 9.06449366e-16
+Cgd g d 5.28297037e-16
+Cdb d b 3.2981215e-16
+Csb s b 3.2981215e-16
+Rpath d s 1T noiseless
+.ends ihplogic22
+* sg13_lv_pmos w=1.000u l=1.000u ng=1 ad=3.4e-13 as=3.4e-13 pd=2.68e-06 ps=2.68e-06 m=1
+.subckt ihplogic23 d g s b
+.model ihpsc23 pmos level=1 vto=-0.379311014 kp=8.16631036e-05 lambda=9.42046932e-26 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc23 w=100u l=100u
+Cgs g s 8.21567847e-15
+Cgd g d 4.81374452e-16
+Cdb d b 3.24826569e-16
+Csb s b 3.24826569e-16
+Rpath d s 1T noiseless
+.ends ihplogic23
+* sg13_lv_pmos w=1.000u l=130.00n ng=1 ad=3.4e-13 as=3.4e-13 pd=2.68e-06 ps=2.68e-06 m=1
+.subckt ihplogic24 d g s b
+.model ihpsc24 pmos level=1 vto=-0.440574661 kp=0.000493010288 lambda=0.148082168 rs=3.65452494 rd=3.65452494 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc24 w=100u l=100u
+Cgs g s 9.14803038e-16
+Cgd g d 4.57787324e-16
+Cdb d b 3.3503349e-16
+Csb s b 3.3503349e-16
+Rpath d s 1T noiseless
+.ends ihplogic24
+* sg13_lv_pmos w=1.000u l=250.00n ng=1 ad=3.4e-13 as=3.4e-13 pd=2.68e-06 ps=2.68e-06 m=1
+.subckt ihplogic25 d g s b
+.model ihpsc25 pmos level=1 vto=-0.407483835 kp=0.000288561063 lambda=2.71784595e-20 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc25 w=100u l=100u
+Cgs g s 1.9813612e-15
+Cgd g d 4.70206243e-16
+Cdb d b 3.29892745e-16
+Csb s b 3.29892745e-16
+Rpath d s 1T noiseless
+.ends ihplogic25
+* sg13_lv_pmos w=1.000u l=500.0n ng=1 ad=3.4e-13 as=3.4e-13 pd=2.68e-06 ps=2.68e-06 m=1
+.subckt ihplogic26 d g s b
+.model ihpsc26 pmos level=1 vto=-0.388338776 kp=0.000155946647 lambda=5.19818524e-21 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc26 w=100u l=100u
+Cgs g s 4.07812046e-15
+Cgd g d 4.77871333e-16
+Cdb d b 3.26239656e-16
+Csb s b 3.26239656e-16
+Rpath d s 1T noiseless
+.ends ihplogic26
+* sg13_lv_pmos w=1.045u l=130.00n ng=1 ad=3.553e-13 as=3.553e-13 pd=2.77e-06 ps=2.77e-06 m=1
+.subckt ihplogic27 d g s b
+.model ihpsc27 pmos level=1 vto=-0.43999155 kp=0.000514502619 lambda=0.148181153 rs=5.54137262 rd=5.54137262 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc27 w=100u l=100u
+Cgs g s 9.56390165e-16
+Cgd g d 4.78589078e-16
+Cdb d b 3.49140998e-16
+Csb s b 3.49140998e-16
+Rpath d s 1T noiseless
+.ends ihplogic27
+* sg13_lv_pmos w=1.12u l=130.00n ng=1 ad=3.808e-13 as=3.808e-13 pd=2.92e-06 ps=2.92e-06 m=1
+.subckt ihplogic28 d g s b
+.model ihpsc28 pmos level=1 vto=-0.439118181 kp=0.000550243199 lambda=0.148224089 rs=7.9812742 rd=7.9812742 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc28 w=100u l=100u
+Cgs g s 1.02570807e-15
+Cgd g d 5.13258405e-16
+Cdb d b 3.72653474e-16
+Csb s b 3.72653474e-16
+Rpath d s 1T noiseless
+.ends ihplogic28
+* sg13_lv_pmos w=1.12u l=150.00n ng=1 ad=3.808e-13 as=3.808e-13 pd=2.92e-06 ps=2.92e-06 m=1
+.subckt ihplogic29 d g s b
+.model ihpsc29 pmos level=1 vto=-0.430373509 kp=0.000481658533 lambda=0.0879536879 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc29 w=100u l=100u
+Cgs g s 1.23643497e-15
+Cgd g d 5.16145725e-16
+Cdb d b 3.71753223e-16
+Csb s b 3.71753223e-16
+Rpath d s 1T noiseless
+.ends ihplogic29
+* sg13_lv_pmos w=1.155u l=130.00n ng=1 ad=3.927e-13 as=3.927e-13 pd=2.99e-06 ps=2.99e-06 m=1
+.subckt ihplogic30 d g s b
+.model ihpsc30 pmos level=1 vto=-0.438747261 kp=0.000566889414 lambda=0.148203585 rs=8.87555884 rd=8.87555884 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc30 w=100u l=100u
+Cgs g s 1.05805864e-15
+Cgd g d 5.2943732e-16
+Cdb d b 3.8362595e-16
+Csb s b 3.8362595e-16
+Rpath d s 1T noiseless
+.ends ihplogic30
+* sg13_lv_pmos w=1.68u l=130.00n ng=2 ad=3.192e-13 as=5.712e-13 pd=2.44e-06 ps=4.72e-06 m=1
+.subckt ihplogic31 d g s b
+.model ihpsc31 pmos level=1 vto=-0.443668851 kp=0.000836430369 lambda=0.14703164 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc31 w=100u l=100u
+Cgs g s 1.44843406e-15
+Cgd g d 6.82148891e-16
+Cdb d b 3.12349545e-16
+Csb s b 3.12349545e-16
+Rpath d s 1T noiseless
+.ends ihplogic31
+* sg13_lv_pmos w=17.92u l=130.00n ng=16 ad=3.405e-12 as=3.741e-12 pd=2.4e-05 ps=2.684e-05 m=1
+.subckt ihplogic32 d g s b
+.model ihpsc32 pmos level=1 vto=-0.439118195 kp=0.00880389172 lambda=0.148224085 rs=0.498832611 rd=0.498832611 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc32 w=100u l=100u
+Cgs g s 1.47088291e-14
+Cgd g d 6.50963448e-15
+Cdb d b 3.2667855e-15
+Csb s b 3.2667855e-15
+Rpath d s 1T noiseless
+.ends ihplogic32
+* sg13_lv_pmos w=2.000u l=1.000u ng=2 ad=3.8e-13 as=6.8e-13 pd=2.76e-06 ps=5.36e-06 m=1
+.subckt ihplogic33 d g s b
+.model ihpsc33 pmos level=1 vto=-0.37931105 kp=0.000163326219 lambda=9.58938088e-26 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc33 w=100u l=100u
+Cgs g s 1.63298569e-14
+Cgd g d 8.61248905e-16
+Cdb d b 3.46913866e-16
+Csb s b 3.46913866e-16
+Rpath d s 1T noiseless
+.ends ihplogic33
+* sg13_lv_pmos w=2.24u l=130.00n ng=2 ad=4.256e-13 as=7.616e-13 pd=3e-06 ps=5.84e-06 m=1
+.subckt ihplogic34 d g s b
+.model ihpsc34 pmos level=1 vto=-0.439118188 kp=0.00110048643 lambda=0.148224086 rs=3.99064982 rd=3.99064982 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc34 w=100u l=100u
+Cgs g s 1.93791614e-15
+Cgd g d 9.1301681e-16
+Cdb d b 4.08414564e-16
+Csb s b 4.08414564e-16
+Rpath d s 1T noiseless
+.ends ihplogic34
+* sg13_lv_pmos w=3.36u l=130.00n ng=3 ad=8.064e-13 as=8.064e-13 pd=5.92e-06 ps=5.92e-06 m=1
+.subckt ihplogic35 d g s b
+.model ihpsc35 pmos level=1 vto=-0.439118189 kp=0.00165072964 lambda=0.148224089 rs=2.66043071 rd=2.66043071 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc35 w=100u l=100u
+Cgs g s 2.85012421e-15
+Cgd g d 1.31277522e-15
+Cdb d b 7.80971152e-16
+Csb s b 7.80971152e-16
+Rpath d s 1T noiseless
+.ends ihplogic35
+* sg13_lv_pmos w=300.0n l=700.0n ng=1 ad=1.02e-13 as=1.02e-13 pd=1.28e-06 ps=1.28e-06 m=1
+.subckt ihplogic36 d g s b
+.model ihpsc36 pmos level=1 vto=-0.396241653 kp=3.94512026e-05 lambda=1.08457206e-23 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc36 w=100u l=100u
+Cgs g s 1.66854042e-15
+Cgd g d 1.38807871e-16
+Cdb d b 1.13079937e-16
+Csb s b 1.13079937e-16
+Rpath d s 1T noiseless
+.ends ihplogic36
+* sg13_lv_pmos w=300n l=130.00n ng=1 ad=1.02e-13 as=1.02e-13 pd=1.28e-06 ps=1.28e-06 m=1
+.subckt ihplogic37 d g s b
+.model ihpsc37 pmos level=1 vto=-0.480214046 kp=0.000170167265 lambda=0.1111716 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc37 w=100u l=100u
+Cgs g s 2.68547723e-16
+Cgd g d 1.34220658e-16
+Cdb d b 1.15568818e-16
+Csb s b 1.15568818e-16
+Rpath d s 1T noiseless
+.ends ihplogic37
+* sg13_lv_pmos w=4.48u l=130.00n ng=4 ad=8.512e-13 as=1.187e-12 pd=6e-06 ps=8.84e-06 m=1
+.subckt ihplogic38 d g s b
+.model ihpsc38 pmos level=1 vto=-0.439118192 kp=0.0022009729 lambda=0.148224087 rs=1.99532796 rd=1.99532796 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc38 w=100u l=100u
+Cgs g s 3.76233228e-15
+Cgd g d 1.71253362e-15
+Cdb d b 8.16732241e-16
+Csb s b 8.16732241e-16
+Rpath d s 1T noiseless
+.ends ihplogic38
+* sg13_lv_pmos w=420.00n l=130.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+.subckt ihplogic39 d g s b
+.model ihpsc39 pmos level=1 vto=-0.464066481 kp=0.000223968342 lambda=0.127454463 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc39 w=100u l=100u
+Cgs g s 3.79253661e-16
+Cgd g d 1.89675579e-16
+Cdb d b 1.53196325e-16
+Csb s b 1.53196325e-16
+Rpath d s 1T noiseless
+.ends ihplogic39
+* sg13_lv_pmos w=450.00n l=130.00n ng=1 ad=1.53e-13 as=1.53e-13 pd=1.58e-06 ps=1.58e-06 m=1
+.subckt ihplogic40 d g s b
+.model ihpsc40 pmos level=1 vto=-0.461333209 kp=0.000237753159 lambda=0.13020069 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc40 w=100u l=100u
+Cgs g s 4.06939774e-16
+Cgd g d 2.03541434e-16
+Cdb d b 1.6260261e-16
+Csb s b 1.6260261e-16
+Rpath d s 1T noiseless
+.ends ihplogic40
+* sg13_lv_pmos w=6.72u l=130.00n ng=6 ad=1.277e-12 as=1.613e-12 pd=9e-06 ps=1.184e-05 m=1
+.subckt ihplogic41 d g s b
+.model ihpsc41 pmos level=1 vto=-0.439118193 kp=0.00330145936 lambda=0.148224086 rs=1.33021883 rd=1.33021883 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc41 w=100u l=100u
+Cgs g s 5.58674842e-15
+Cgd g d 2.51205043e-15
+Cdb d b 1.22519711e-15
+Csb s b 1.22519711e-15
+Rpath d s 1T noiseless
+.ends ihplogic41
+* sg13_lv_pmos w=640.00n l=130.00n ng=1 ad=2.176e-13 as=2.176e-13 pd=1.96e-06 ps=1.96e-06 m=1
+.subckt ihplogic42 d g s b
+.model ihpsc42 pmos level=1 vto=-0.450123313 kp=0.000325807028 lambda=0.14169373 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc42 w=100u l=100u
+Cgs g s 5.82296456e-16
+Cgd g d 2.91368416e-16
+Cdb d b 2.22172188e-16
+Csb s b 2.22172188e-16
+Rpath d s 1T noiseless
+.ends ihplogic42
+* sg13_lv_pmos w=660.0n l=130.00n ng=1 ad=2.244e-13 as=2.244e-13 pd=2e-06 ps=2e-06 m=1
+.subckt ihplogic43 d g s b
+.model ihpsc43 pmos level=1 vto=-0.449315811 kp=0.000335082082 lambda=0.142509918 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc43 w=100u l=100u
+Cgs g s 6.00754823e-16
+Cgd g d 3.00613986e-16
+Cdb d b 2.28442411e-16
+Csb s b 2.28442411e-16
+Rpath d s 1T noiseless
+.ends ihplogic43
+* sg13_lv_pmos w=8.96u l=130.00n ng=8 ad=1.702e-12 as=2.038e-12 pd=1.2e-05 ps=1.484e-05 m=1
+.subckt ihplogic44 d g s b
+.model ihpsc44 pmos level=1 vto=-0.439118193 kp=0.0044019458 lambda=0.148224087 rs=0.997663748 rd=0.997663748 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc44 w=100u l=100u
+Cgs g s 7.41116456e-15
+Cgd g d 3.31156724e-15
+Cdb d b 1.63307321e-15
+Csb s b 1.63307321e-15
+Rpath d s 1T noiseless
+.ends ihplogic44
+* sg13_lv_pmos w=840.00n l=130.00n ng=1 ad=2.856e-13 as=2.856e-13 pd=2.36e-06 ps=2.36e-06 m=1
+.subckt ihplogic45 d g s b
+.model ihpsc45 pmos level=1 vto=-0.443668845 kp=0.000418215179 lambda=0.147031641 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc45 w=100u l=100u
+Cgs g s 7.66967031e-16
+Cgd g d 3.83824445e-16
+Cdb d b 2.84873288e-16
+Csb s b 2.84873288e-16
+Rpath d s 1T noiseless
+.ends ihplogic45
+.include "sg13g2_logic_cells.lib"
+.endl ss
+.lib ff
+* sg13_lv_nmos w=1.44u l=130.00n ng=2 ad=2.736e-13 as=4.896e-13 pd=2.2e-06 ps=4.24e-06 m=1
+.subckt ihplogic0 d g s b
+.model ihpsc0 nmos level=1 vto=0.368776248 kp=0.00194513423 lambda=0.01427698 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc0 w=100u l=100u
+Cgs g s 1.46402884e-15
+Cgd g d 7.78498295e-16
+Cdb d b 2.82545937e-16
+Csb s b 2.82545937e-16
+Rpath d s 1T noiseless
+.ends ihplogic0
+* sg13_lv_nmos w=1.48u l=130.00n ng=2 ad=2.812e-13 as=5.032e-13 pd=2.24e-06 ps=4.32e-06 m=1
+.subckt ihplogic1 d g s b
+.model ihpsc1 nmos level=1 vto=0.368628003 kp=0.00200350747 lambda=0.0135086957 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc1 w=100u l=100u
+Cgs g s 1.50492298e-15
+Cgd g d 7.99605587e-16
+Cdb d b 2.90144721e-16
+Csb s b 2.90144721e-16
+Rpath d s 1T noiseless
+.ends ihplogic1
+* sg13_lv_nmos w=11.84u l=130.00n ng=16 ad=2.25e-12 as=2.472e-12 pd=1.792e-05 ps=2e-05 m=1
+.subckt ihplogic2 d g s b
+.model ihpsc2 nmos level=1 vto=0.368628006 kp=0.0160280598 lambda=0.0135086964 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc2 w=100u l=100u
+Cgs g s 1.10173839e-14
+Cgd g d 5.3748447e-15
+Cdb d b 2.26739185e-15
+Csb s b 2.26739185e-15
+Rpath d s 1T noiseless
+.ends ihplogic2
+* sg13_lv_nmos w=2.22u l=130.00n ng=3 ad=5.328e-13 as=5.328e-13 pd=4.4e-06 ps=4.4e-06 m=1
+.subckt ihplogic3 d g s b
+.model ihpsc3 nmos level=1 vto=0.368628005 kp=0.00300526121 lambda=0.0135086957 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc3 w=100u l=100u
+Cgs g s 2.18438447e-15
+Cgd g d 1.12640838e-15
+Cdb d b 5.318642e-16
+Csb s b 5.318642e-16
+Rpath d s 1T noiseless
+.ends ihplogic3
+* sg13_lv_nmos w=2.96u l=130.00n ng=4 ad=5.624e-13 as=7.844e-13 pd=4.48e-06 ps=6.56e-06 m=1
+.subckt ihplogic4 d g s b
+.model ihpsc4 nmos level=1 vto=0.368628005 kp=0.00400701494 lambda=0.0135086987 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc4 w=100u l=100u
+Cgs g s 2.86384596e-15
+Cgd g d 1.45321117e-15
+Cdb d b 5.72567316e-16
+Csb s b 5.72567316e-16
+Rpath d s 1T noiseless
+.ends ihplogic4
+* sg13_lv_nmos w=300.0n l=130.00n ng=1 ad=1.02e-13 as=1.02e-13 pd=1.28e-06 ps=1.28e-06 m=1
+.subckt ihplogic5 d g s b
+.model ihpsc5 nmos level=1 vto=0.362063693 kp=0.000393208707 lambda=0.0374863627 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc5 w=100u l=100u
+Cgs g s 3.33463781e-16
+Cgd g d 1.96545186e-16
+Cdb d b 1.08228513e-16
+Csb s b 1.08228513e-16
+Rpath d s 1T noiseless
+.ends ihplogic5
+* sg13_lv_nmos w=300.0n l=700.0n ng=1 ad=1.02e-13 as=1.02e-13 pd=1.28e-06 ps=1.28e-06 m=1
+.subckt ihplogic6 d g s b
+.model ihpsc6 nmos level=1 vto=0.166825754 kp=0.000124077468 lambda=6.40608956e-19 rs=147.222806 rd=147.222806 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc6 w=100u l=100u
+Cgs g s 1.919499e-15
+Cgd g d 2.36935024e-16
+Cdb d b 9.25059816e-17
+Csb s b 9.25059816e-17
+Rpath d s 1T noiseless
+.ends ihplogic6
+* sg13_lv_nmos w=300n l=130.00n ng=1 ad=1.02e-13 as=1.02e-13 pd=1.28e-06 ps=1.28e-06 m=1
+.subckt ihplogic7 d g s b
+.model ihpsc7 nmos level=1 vto=0.362063693 kp=0.000393208707 lambda=0.0374863627 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc7 w=100u l=100u
+Cgs g s 3.33463781e-16
+Cgd g d 1.96545186e-16
+Cdb d b 1.08228513e-16
+Csb s b 1.08228513e-16
+Rpath d s 1T noiseless
+.ends ihplogic7
+* sg13_lv_nmos w=385.00n l=130.00n ng=1 ad=1.309e-13 as=1.309e-13 pd=1.45e-06 ps=1.45e-06 m=1
+.subckt ihplogic8 d g s b
+.model ihpsc8 nmos level=1 vto=0.367371533 kp=0.000501223776 lambda=0.0330490377 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc8 w=100u l=100u
+Cgs g s 4.27942425e-16
+Cgd g d 2.49952777e-16
+Cdb d b 1.35187433e-16
+Csb s b 1.35187433e-16
+Rpath d s 1T noiseless
+.ends ihplogic8
+* sg13_lv_nmos w=4.44u l=130.00n ng=6 ad=8.436e-13 as=1.066e-12 pd=6.72e-06 ps=8.8e-06 m=1
+.subckt ihplogic9 d g s b
+.model ihpsc9 nmos level=1 vto=0.368628005 kp=0.0060105224 lambda=0.0135086977 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc9 w=100u l=100u
+Cgs g s 4.22276895e-15
+Cgd g d 2.10681676e-15
+Cdb d b 8.54989912e-16
+Csb s b 8.54989912e-16
+Rpath d s 1T noiseless
+.ends ihplogic9
+* sg13_lv_nmos w=420.00n l=1.000u ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+.subckt ihplogic10 d g s b
+.model ihpsc10 nmos level=1 vto=0.167679127 kp=0.000128517348 lambda=7.42222378e-20 rs=143.829583 rd=143.829583 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc10 w=100u l=100u
+Cgs g s 3.80621049e-15
+Cgd g d 3.24079216e-16
+Cdb d b 1.2495375e-16
+Csb s b 1.2495375e-16
+Rpath d s 1T noiseless
+.ends ihplogic10
+* sg13_lv_nmos w=420.00n l=130.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+.subckt ihplogic11 d g s b
+.model ihpsc11 nmos level=1 vto=0.368352999 kp=0.000547957713 lambda=0.0306234124 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc11 w=100u l=100u
+Cgs g s 4.66990729e-16
+Cgd g d 2.71931623e-16
+Cdb d b 1.46364451e-16
+Csb s b 1.46364451e-16
+Rpath d s 1T noiseless
+.ends ihplogic11
+* sg13_lv_nmos w=420.00n l=180.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+.subckt ihplogic12 d g s b
+.model ihpsc12 nmos level=1 vto=0.291732828 kp=0.000458848484 lambda=1.56593673e-18 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc12 w=100u l=100u
+Cgs g s 6.64653479e-16
+Cgd g d 2.81261521e-16
+Cdb d b 1.41129742e-16
+Csb s b 1.41129742e-16
+Rpath d s 1T noiseless
+.ends ihplogic12
+* sg13_lv_nmos w=420.00n l=500.0n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+.subckt ihplogic13 d g s b
+.model ihpsc13 nmos level=1 vto=0.188851175 kp=0.000229022483 lambda=2.66999952e-18 rs=42.3441831 rd=42.3441831 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc13 w=100u l=100u
+Cgs g s 1.89497038e-15
+Cgd g d 3.08496302e-16
+Cdb d b 1.2894738e-16
+Csb s b 1.2894738e-16
+Rpath d s 1T noiseless
+.ends ihplogic13
+* sg13_lv_nmos w=5.92u l=130.00n ng=8 ad=1.125e-12 as=1.347e-12 pd=8.96e-06 ps=1.104e-05 m=1
+.subckt ihplogic14 d g s b
+.model ihpsc14 nmos level=1 vto=0.368628005 kp=0.0080140299 lambda=0.0135086962 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc14 w=100u l=100u
+Cgs g s 5.58169193e-15
+Cgd g d 2.76042235e-15
+Cdb d b 1.13755699e-15
+Csb s b 1.13755699e-15
+Rpath d s 1T noiseless
+.ends ihplogic14
+* sg13_lv_nmos w=550.00n l=130.00n ng=1 ad=1.87e-13 as=1.87e-13 pd=1.78e-06 ps=1.78e-06 m=1
+.subckt ihplogic15 d g s b
+.model ihpsc15 nmos level=1 vto=0.369514627 kp=0.000728060487 lambda=0.0223202774 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc15 w=100u l=100u
+Cgs g s 6.12396649e-16
+Cgd g d 3.53543221e-16
+Cdb d b 1.88095091e-16
+Csb s b 1.88095091e-16
+Rpath d s 1T noiseless
+.ends ihplogic15
+* sg13_lv_nmos w=640.00n l=130.00n ng=1 ad=2.176e-13 as=2.176e-13 pd=1.96e-06 ps=1.96e-06 m=1
+.subckt ihplogic16 d g s b
+.model ihpsc16 nmos level=1 vto=0.369274321 kp=0.00085660764 lambda=0.0176956006 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc16 w=100u l=100u
+Cgs g s 7.13266247e-16
+Cgd g d 4.10035019e-16
+Cdb d b 2.1711533e-16
+Csb s b 2.1711533e-16
+Rpath d s 1T noiseless
+.ends ihplogic16
+* sg13_lv_nmos w=740.00n l=130.00n ng=1 ad=2.516e-13 as=2.516e-13 pd=2.16e-06 ps=2.16e-06 m=1
+.subckt ihplogic17 d g s b
+.model ihpsc17 nmos level=1 vto=0.368628002 kp=0.00100175373 lambda=0.0135086969 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc17 w=100u l=100u
+Cgs g s 8.2546149e-16
+Cgd g d 4.72802793e-16
+Cdb d b 2.49441604e-16
+Csb s b 2.49441604e-16
+Rpath d s 1T noiseless
+.ends ihplogic17
+* sg13_lv_nmos w=740.00n l=150.00n ng=1 ad=2.516e-13 as=2.516e-13 pd=2.16e-06 ps=2.16e-06 m=1
+.subckt ihplogic18 d g s b
+.model ihpsc18 nmos level=1 vto=0.334842497 kp=0.000927164236 lambda=1.71914214e-12 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc18 w=100u l=100u
+Cgs g s 9.61797528e-16
+Cgd g d 4.7790471e-16
+Cdb d b 2.45531547e-16
+Csb s b 2.45531547e-16
+Rpath d s 1T noiseless
+.ends ihplogic18
+* sg13_lv_nmos w=770.00n l=130.00n ng=1 ad=2.618e-13 as=2.618e-13 pd=2.22e-06 ps=2.22e-06 m=1
+.subckt ihplogic19 d g s b
+.model ihpsc19 nmos level=1 vto=0.368393512 kp=0.00104566111 lambda=0.0124137304 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc19 w=100u l=100u
+Cgs g s 8.59138659e-16
+Cgd g d 4.91633426e-16
+Cdb d b 2.59152832e-16
+Csb s b 2.59152832e-16
+Rpath d s 1T noiseless
+.ends ihplogic19
+* sg13_lv_nmos w=795.00n l=130.00n ng=1 ad=2.703e-13 as=2.703e-13 pd=2.27e-06 ps=2.27e-06 m=1
+.subckt ihplogic20 d g s b
+.model ihpsc20 nmos level=1 vto=0.368189182 kp=0.00108235872 lambda=0.011550368 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc20 w=100u l=100u
+Cgs g s 8.8720858e-16
+Cgd g d 5.07325801e-16
+Cdb d b 2.67249623e-16
+Csb s b 2.67249623e-16
+Rpath d s 1T noiseless
+.ends ihplogic20
+* sg13_lv_nmos w=840.00n l=1.000u ng=2 ad=1.596e-13 as=2.856e-13 pd=1.6e-06 ps=3.04e-06 m=1
+.subckt ihplogic21 d g s b
+.model ihpsc21 nmos level=1 vto=0.167679221 kp=0.000257034863 lambda=7.43164729e-20 rs=71.9167274 rd=71.9167274 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc21 w=100u l=100u
+Cgs g s 7.53042097e-15
+Cgd g d 5.66158432e-16
+Cdb d b 1.30560401e-16
+Csb s b 1.30560401e-16
+Rpath d s 1T noiseless
+.ends ihplogic21
+* sg13_lv_nmos w=880.0n l=130.00n ng=1 ad=2.992e-13 as=2.992e-13 pd=2.44e-06 ps=2.44e-06 m=1
+.subckt ihplogic22 d g s b
+.model ihpsc22 nmos level=1 vto=0.367454477 kp=0.00120777346 lambda=0.00890852841 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc22 w=100u l=100u
+Cgs g s 9.82680316e-16
+Cgd g d 5.60681427e-16
+Cdb d b 2.9480381e-16
+Csb s b 2.9480381e-16
+Rpath d s 1T noiseless
+.ends ihplogic22
+* sg13_lv_pmos w=1.000u l=1.000u ng=1 ad=3.4e-13 as=3.4e-13 pd=2.68e-06 ps=2.68e-06 m=1
+.subckt ihplogic23 d g s b
+.model ihpsc23 pmos level=1 vto=-0.267838937 kp=7.98424605e-05 lambda=3.90780191e-26 rs=29.491059 rd=29.491059 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc23 w=100u l=100u
+Cgs g s 8.83176192e-15
+Cgd g d 5.22897434e-16
+Cdb d b 2.74543112e-16
+Csb s b 2.74543112e-16
+Rpath d s 1T noiseless
+.ends ihplogic23
+* sg13_lv_pmos w=1.000u l=130.00n ng=1 ad=3.4e-13 as=3.4e-13 pd=2.68e-06 ps=2.68e-06 m=1
+.subckt ihplogic24 d g s b
+.model ihpsc24 pmos level=1 vto=-0.318448624 kp=0.000625135353 lambda=0.0932920036 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc24 w=100u l=100u
+Cgs g s 9.90695627e-16
+Cgd g d 4.87839593e-16
+Cdb d b 2.87157521e-16
+Csb s b 2.87157521e-16
+Rpath d s 1T noiseless
+.ends ihplogic24
+* sg13_lv_pmos w=1.000u l=250.00n ng=1 ad=3.4e-13 as=3.4e-13 pd=2.68e-06 ps=2.68e-06 m=1
+.subckt ihplogic25 d g s b
+.model ihpsc25 pmos level=1 vto=-0.307933763 kp=0.000309501667 lambda=4.2121114e-22 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc25 w=100u l=100u
+Cgs g s 2.13665192e-15
+Cgd g d 5.06021765e-16
+Cdb d b 2.80728062e-16
+Csb s b 2.80728062e-16
+Rpath d s 1T noiseless
+.ends ihplogic25
+* sg13_lv_pmos w=1.000u l=500.0n ng=1 ad=3.4e-13 as=3.4e-13 pd=2.68e-06 ps=2.68e-06 m=1
+.subckt ihplogic26 d g s b
+.model ihpsc26 pmos level=1 vto=-0.281856067 kp=0.000156862929 lambda=2.19503021e-30 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc26 w=100u l=100u
+Cgs g s 4.38799863e-15
+Cgd g d 5.17163041e-16
+Cdb d b 2.76362432e-16
+Csb s b 2.76362432e-16
+Rpath d s 1T noiseless
+.ends ihplogic26
+* sg13_lv_pmos w=1.045u l=130.00n ng=1 ad=3.553e-13 as=3.553e-13 pd=2.77e-06 ps=2.77e-06 m=1
+.subckt ihplogic27 d g s b
+.model ihpsc27 pmos level=1 vto=-0.317972634 kp=0.000651630431 lambda=0.0940332519 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc27 w=100u l=100u
+Cgs g s 1.03560749e-15
+Cgd g d 5.10036748e-16
+Cdb d b 2.99250662e-16
+Csb s b 2.99250662e-16
+Rpath d s 1T noiseless
+.ends ihplogic27
+* sg13_lv_pmos w=1.12u l=130.00n ng=1 ad=3.808e-13 as=3.808e-13 pd=2.92e-06 ps=2.92e-06 m=1
+.subckt ihplogic28 d g s b
+.model ihpsc28 pmos level=1 vto=-0.317267886 kp=0.000695736441 lambda=0.0951352702 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc28 w=100u l=100u
+Cgs g s 1.11045953e-15
+Cgd g d 5.470323e-16
+Cdb d b 3.19405689e-16
+Csb s b 3.19405689e-16
+Rpath d s 1T noiseless
+.ends ihplogic28
+* sg13_lv_pmos w=1.12u l=150.00n ng=1 ad=3.808e-13 as=3.808e-13 pd=2.92e-06 ps=2.92e-06 m=1
+.subckt ihplogic29 d g s b
+.model ihpsc29 pmos level=1 vto=-0.321689996 kp=0.000583043648 lambda=0.0494354912 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc29 w=100u l=100u
+Cgs g s 1.33792047e-15
+Cgd g d 5.51943477e-16
+Cdb d b 3.18054856e-16
+Csb s b 3.18054856e-16
+Rpath d s 1T noiseless
+.ends ihplogic29
+* sg13_lv_pmos w=1.155u l=130.00n ng=1 ad=3.927e-13 as=3.927e-13 pd=2.99e-06 ps=2.99e-06 m=1
+.subckt ihplogic30 d g s b
+.model ihpsc30 pmos level=1 vto=-0.316971929 kp=0.000716297892 lambda=0.0956001198 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc30 w=100u l=100u
+Cgs g s 1.14539004e-15
+Cgd g d 5.6429699e-16
+Cdb d b 3.2881129e-16
+Csb s b 3.2881129e-16
+Rpath d s 1T noiseless
+.ends ihplogic30
+* sg13_lv_pmos w=1.68u l=130.00n ng=2 ad=3.192e-13 as=5.712e-13 pd=2.44e-06 ps=4.72e-06 m=1
+.subckt ihplogic31 d g s b
+.model ihpsc31 pmos level=1 vto=-0.320566219 kp=0.00106144811 lambda=0.0900091022 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc31 w=100u l=100u
+Cgs g s 1.57650909e-15
+Cgd g d 7.32335965e-16
+Cdb d b 2.68991553e-16
+Csb s b 2.68991553e-16
+Rpath d s 1T noiseless
+.ends ihplogic31
+* sg13_lv_pmos w=17.92u l=130.00n ng=16 ad=3.405e-12 as=3.741e-12 pd=2.4e-05 ps=2.684e-05 m=1
+.subckt ihplogic32 d g s b
+.model ihpsc32 pmos level=1 vto=-0.317267893 kp=0.0111317832 lambda=0.0951352666 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc32 w=100u l=100u
+Cgs g s 1.60648524e-14
+Cgd g d 7.0500168e-15
+Cdb d b 2.81296167e-15
+Csb s b 2.81296167e-15
+Rpath d s 1T noiseless
+.ends ihplogic32
+* sg13_lv_pmos w=2.000u l=1.000u ng=2 ad=3.8e-13 as=6.8e-13 pd=2.76e-06 ps=5.36e-06 m=1
+.subckt ihplogic33 d g s b
+.model ihpsc33 pmos level=1 vto=-0.267838967 kp=0.000159684922 lambda=3.92438663e-26 rs=14.7450289 rd=14.7450289 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc33 w=100u l=100u
+Cgs g s 1.75620238e-14
+Cgd g d 9.44294868e-16
+Cdb d b 2.91195951e-16
+Csb s b 2.91195951e-16
+Rpath d s 1T noiseless
+.ends ihplogic33
+* sg13_lv_pmos w=2.24u l=130.00n ng=2 ad=4.256e-13 as=7.616e-13 pd=3e-06 ps=5.84e-06 m=1
+.subckt ihplogic34 d g s b
+.model ihpsc34 pmos level=1 vto=-0.31726789 kp=0.0013914729 lambda=0.0951352672 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc34 w=100u l=100u
+Cgs g s 2.10741905e-15
+Cgd g d 9.805646e-16
+Cdb d b 3.51747789e-16
+Csb s b 3.51747789e-16
+Rpath d s 1T noiseless
+.ends ihplogic34
+* sg13_lv_pmos w=3.36u l=130.00n ng=3 ad=8.064e-13 as=8.064e-13 pd=5.92e-06 ps=5.92e-06 m=1
+.subckt ihplogic35 d g s b
+.model ihpsc35 pmos level=1 vto=-0.317267891 kp=0.00208720935 lambda=0.0951352672 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc35 w=100u l=100u
+Cgs g s 3.10437858e-15
+Cgd g d 1.4140969e-15
+Cdb d b 6.70989759e-16
+Csb s b 6.70989759e-16
+Rpath d s 1T noiseless
+.ends ihplogic35
+* sg13_lv_pmos w=300.0n l=700.0n ng=1 ad=1.02e-13 as=1.02e-13 pd=1.28e-06 ps=1.28e-06 m=1
+.subckt ihplogic36 d g s b
+.model ihpsc36 pmos level=1 vto=-0.270213769 kp=3.90884745e-05 lambda=3.59328029e-29 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc36 w=100u l=100u
+Cgs g s 1.80117015e-15
+Cgd g d 1.4992695e-16
+Cdb d b 9.58738171e-17
+Csb s b 9.58738171e-17
+Rpath d s 1T noiseless
+.ends ihplogic36
+* sg13_lv_pmos w=300n l=130.00n ng=1 ad=1.02e-13 as=1.02e-13 pd=1.28e-06 ps=1.28e-06 m=1
+.subckt ihplogic37 d g s b
+.model ihpsc37 pmos level=1 vto=-0.340382876 kp=0.00021215835 lambda=0.0537465315 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc37 w=100u l=100u
+Cgs g s 2.92083081e-16
+Cgd g d 1.42634645e-16
+Cdb d b 9.90101205e-17
+Csb s b 9.90101205e-17
+Rpath d s 1T noiseless
+.ends ihplogic37
+* sg13_lv_pmos w=4.48u l=130.00n ng=4 ad=8.512e-13 as=1.187e-12 pd=6e-06 ps=8.84e-06 m=1
+.subckt ihplogic38 d g s b
+.model ihpsc38 pmos level=1 vto=-0.317267892 kp=0.0027829458 lambda=0.0951352669 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc38 w=100u l=100u
+Cgs g s 4.1013381e-15
+Cgd g d 1.8476292e-15
+Cdb d b 7.0333186e-16
+Csb s b 7.0333186e-16
+Rpath d s 1T noiseless
+.ends ihplogic38
+* sg13_lv_pmos w=420.00n l=130.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+.subckt ihplogic39 d g s b
+.model ihpsc39 pmos level=1 vto=-0.333030677 kp=0.000281765333 lambda=0.0696045935 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc39 w=100u l=100u
+Cgs g s 4.1179589e-16
+Cgd g d 2.01784765e-16
+Cdb d b 1.31272286e-16
+Csb s b 1.31272286e-16
+Rpath d s 1T noiseless
+.ends ihplogic39
+* sg13_lv_pmos w=450.00n l=130.00n ng=1 ad=1.53e-13 as=1.53e-13 pd=1.58e-06 ps=1.58e-06 m=1
+.subckt ihplogic40 d g s b
+.model ihpsc40 pmos level=1 vto=-0.331522483 kp=0.00029948839 lambda=0.0722981745 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc40 w=100u l=100u
+Cgs g s 4.41736195e-16
+Cgd g d 2.16576044e-16
+Cdb d b 1.39336892e-16
+Csb s b 1.39336892e-16
+Rpath d s 1T noiseless
+.ends ihplogic40
+* sg13_lv_pmos w=6.72u l=130.00n ng=6 ad=1.277e-12 as=1.613e-12 pd=9e-06 ps=1.184e-05 m=1
+.subckt ihplogic41 d g s b
+.model ihpsc41 pmos level=1 vto=-0.317267892 kp=0.00417441871 lambda=0.0951352662 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc41 w=100u l=100u
+Cgs g s 6.09525715e-15
+Cgd g d 2.7146938e-15
+Cdb d b 1.05504132e-15
+Csb s b 1.05504132e-15
+Rpath d s 1T noiseless
+.ends ihplogic41
+* sg13_lv_pmos w=640.00n l=130.00n ng=1 ad=2.176e-13 as=2.176e-13 pd=1.96e-06 ps=1.96e-06 m=1
+.subckt ihplogic42 d g s b
+.model ihpsc42 pmos level=1 vto=-0.324678458 kp=0.000412241291 lambda=0.0835959888 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc42 w=100u l=100u
+Cgs g s 6.31380241e-16
+Cgd g d 3.10272601e-16
+Cdb d b 1.90407053e-16
+Csb s b 1.90407053e-16
+Rpath d s 1T noiseless
+.ends ihplogic42
+* sg13_lv_pmos w=660.0n l=130.00n ng=1 ad=2.244e-13 as=2.244e-13 pd=2e-06 ps=2e-06 m=1
+.subckt ihplogic43 d g s b
+.model ihpsc43 pmos level=1 vto=-0.324160971 kp=0.000424110619 lambda=0.0844113942 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc43 w=100u l=100u
+Cgs g s 6.51343128e-16
+Cgd g d 3.20136602e-16
+Cdb d b 1.95782442e-16
+Csb s b 1.95782442e-16
+Rpath d s 1T noiseless
+.ends ihplogic43
+* sg13_lv_pmos w=8.96u l=130.00n ng=8 ad=1.702e-12 as=2.038e-12 pd=1.2e-05 ps=1.484e-05 m=1
+.subckt ihplogic44 d g s b
+.model ihpsc44 pmos level=1 vto=-0.317267892 kp=0.00556589161 lambda=0.0951352672 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc44 w=100u l=100u
+Cgs g s 8.0891762e-15
+Cgd g d 3.5817584e-15
+Cdb d b 1.40624923e-15
+Csb s b 1.40624923e-15
+Rpath d s 1T noiseless
+.ends ihplogic44
+* sg13_lv_pmos w=840.00n l=130.00n ng=1 ad=2.856e-13 as=2.856e-13 pd=2.36e-06 ps=2.36e-06 m=1
+.subckt ihplogic45 d g s b
+.model ihpsc45 pmos level=1 vto=-0.320566214 kp=0.000530724051 lambda=0.0900091045 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc45 w=100u l=100u
+Cgs g s 8.31004547e-16
+Cgd g d 4.08917982e-16
+Cdb d b 2.44158721e-16
+Csb s b 2.44158721e-16
+Rpath d s 1T noiseless
+.ends ihplogic45
+.include "sg13g2_logic_cells.lib"
+.endl ff
+.lib sf
+* sg13_lv_nmos w=1.44u l=130.00n ng=2 ad=2.736e-13 as=4.896e-13 pd=2.2e-06 ps=4.24e-06 m=1
+.subckt ihplogic0 d g s b
+.model ihpsc0 nmos level=1 vto=0.452611706 kp=0.00177285628 lambda=2.7264927e-19 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc0 w=100u l=100u
+Cgs g s 1.36785784e-15
+Cgd g d 7.36689697e-16
+Cdb d b 3.02371069e-16
+Csb s b 3.02371069e-16
+Rpath d s 1T noiseless
+.ends ihplogic0
+* sg13_lv_nmos w=1.48u l=130.00n ng=2 ad=2.812e-13 as=5.032e-13 pd=2.24e-06 ps=4.32e-06 m=1
+.subckt ihplogic1 d g s b
+.model ihpsc1 nmos level=1 vto=0.452233499 kp=0.00182496963 lambda=2.75221367e-19 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc1 w=100u l=100u
+Cgs g s 1.40632857e-15
+Cgd g d 7.5677533e-16
+Cdb d b 3.10448198e-16
+Csb s b 3.10448198e-16
+Rpath d s 1T noiseless
+.ends ihplogic1
+* sg13_lv_nmos w=11.84u l=130.00n ng=16 ad=2.25e-12 as=2.472e-12 pd=1.792e-05 ps=2e-05 m=1
+.subckt ihplogic2 d g s b
+.model ihpsc2 nmos level=1 vto=0.452233502 kp=0.0145997571 lambda=2.68413702e-19 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc2 w=100u l=100u
+Cgs g s 1.02286285e-14
+Cgd g d 5.03220264e-15
+Cdb d b 2.44653464e-15
+Csb s b 2.44653464e-15
+Rpath d s 1T noiseless
+.ends ihplogic2
+* sg13_lv_nmos w=2.22u l=130.00n ng=3 ad=5.328e-13 as=5.328e-13 pd=4.4e-06 ps=4.4e-06 m=1
+.subckt ihplogic3 d g s b
+.model ihpsc3 nmos level=1 vto=0.4522335 kp=0.00273745446 lambda=2.78597958e-19 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc3 w=100u l=100u
+Cgs g s 2.03649285e-15
+Cgd g d 1.062163e-15
+Cdb d b 5.76620414e-16
+Csb s b 5.76620414e-16
+Rpath d s 1T noiseless
+.ends ihplogic3
+* sg13_lv_nmos w=2.96u l=130.00n ng=4 ad=5.624e-13 as=7.844e-13 pd=4.48e-06 ps=6.56e-06 m=1
+.subckt ihplogic4 d g s b
+.model ihpsc4 nmos level=1 vto=0.452233501 kp=0.00364993928 lambda=2.78648254e-19 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc4 w=100u l=100u
+Cgs g s 2.66665713e-15
+Cgd g d 1.36755066e-15
+Cdb d b 6.1555674e-16
+Csb s b 6.1555674e-16
+Rpath d s 1T noiseless
+.ends ihplogic4
+* sg13_lv_nmos w=300.0n l=130.00n ng=1 ad=1.02e-13 as=1.02e-13 pd=1.28e-06 ps=1.28e-06 m=1
+.subckt ihplogic5 d g s b
+.model ihpsc5 nmos level=1 vto=0.459482694 kp=0.000366117068 lambda=3.08497287e-16 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc5 w=100u l=100u
+Cgs g s 3.10891195e-16
+Cgd g d 1.86296733e-16
+Cdb d b 1.1812071e-16
+Csb s b 1.1812071e-16
+Rpath d s 1T noiseless
+.ends ihplogic5
+* sg13_lv_nmos w=300.0n l=700.0n ng=1 ad=1.02e-13 as=1.02e-13 pd=1.28e-06 ps=1.28e-06 m=1
+.subckt ihplogic6 d g s b
+.model ihpsc6 nmos level=1 vto=0.261352539 kp=0.000112691892 lambda=6.00385182e-22 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc6 w=100u l=100u
+Cgs g s 1.80755977e-15
+Cgd g d 2.12691775e-16
+Cdb d b 1.08193748e-16
+Csb s b 1.08193748e-16
+Rpath d s 1T noiseless
+.ends ihplogic6
+* sg13_lv_nmos w=300n l=130.00n ng=1 ad=1.02e-13 as=1.02e-13 pd=1.28e-06 ps=1.28e-06 m=1
+.subckt ihplogic7 d g s b
+.model ihpsc7 nmos level=1 vto=0.459482694 kp=0.000366117068 lambda=3.08497287e-16 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc7 w=100u l=100u
+Cgs g s 3.10891195e-16
+Cgd g d 1.86296733e-16
+Cdb d b 1.1812071e-16
+Csb s b 1.1812071e-16
+Rpath d s 1T noiseless
+.ends ihplogic7
+* sg13_lv_nmos w=385.00n l=130.00n ng=1 ad=1.309e-13 as=1.309e-13 pd=1.45e-06 ps=1.45e-06 m=1
+.subckt ihplogic8 d g s b
+.model ihpsc8 nmos level=1 vto=0.459300592 kp=0.0004641691 lambda=4.63271461e-18 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc8 w=100u l=100u
+Cgs g s 4.00243481e-16
+Cgd g d 2.37559724e-16
+Cdb d b 1.47517815e-16
+Csb s b 1.47517815e-16
+Rpath d s 1T noiseless
+.ends ihplogic8
+* sg13_lv_nmos w=4.44u l=130.00n ng=6 ad=8.436e-13 as=1.066e-12 pd=6.72e-06 ps=8.8e-06 m=1
+.subckt ihplogic9 d g s b
+.model ihpsc9 nmos level=1 vto=0.452233501 kp=0.00547490893 lambda=2.74127266e-19 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc9 w=100u l=100u
+Cgs g s 3.9269857e-15
+Cgd g d 1.97832599e-15
+Cdb d b 9.20665283e-16
+Csb s b 9.20665283e-16
+Rpath d s 1T noiseless
+.ends ihplogic9
+* sg13_lv_nmos w=420.00n l=1.000u ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+.subckt ihplogic10 d g s b
+.model ihpsc10 nmos level=1 vto=0.251506087 kp=0.000118499429 lambda=2.94433911e-23 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc10 w=100u l=100u
+Cgs g s 3.5841309e-15
+Cgd g d 2.94186092e-16
+Cdb d b 1.45769836e-16
+Csb s b 1.45769836e-16
+Rpath d s 1T noiseless
+.ends ihplogic10
+* sg13_lv_nmos w=420.00n l=130.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+.subckt ihplogic11 d g s b
+.model ihpsc11 nmos level=1 vto=0.458742681 kp=0.000506279834 lambda=2.64545593e-18 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc11 w=100u l=100u
+Cgs g s 4.37162368e-16
+Cgd g d 2.5865425e-16
+Cdb d b 1.59677387e-16
+Csb s b 1.59677387e-16
+Rpath d s 1T noiseless
+.ends ihplogic11
+* sg13_lv_nmos w=420.00n l=180.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+.subckt ihplogic12 d g s b
+.model ihpsc12 nmos level=1 vto=0.386217771 kp=0.00041268481 lambda=9.38107768e-22 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc12 w=100u l=100u
+Cgs g s 6.23884535e-16
+Cgd g d 2.6445472e-16
+Cdb d b 1.56671339e-16
+Csb s b 1.56671339e-16
+Rpath d s 1T noiseless
+.ends ihplogic12
+* sg13_lv_nmos w=420.00n l=500.0n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+.subckt ihplogic13 d g s b
+.model ihpsc13 nmos level=1 vto=0.279159552 kp=0.000210221221 lambda=3.68139302e-25 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc13 w=100u l=100u
+Cgs g s 1.78912693e-15
+Cgd g d 2.82240377e-16
+Cdb d b 1.48726987e-16
+Csb s b 1.48726987e-16
+Rpath d s 1T noiseless
+.ends ihplogic13
+* sg13_lv_nmos w=5.92u l=130.00n ng=8 ad=1.125e-12 as=1.347e-12 pd=8.96e-06 ps=1.104e-05 m=1
+.subckt ihplogic14 d g s b
+.model ihpsc14 nmos level=1 vto=0.452233502 kp=0.00729987857 lambda=2.72725236e-19 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc14 w=100u l=100u
+Cgs g s 5.18731427e-15
+Cgd g d 2.58910132e-15
+Cdb d b 1.22593715e-15
+Csb s b 1.22593715e-15
+Rpath d s 1T noiseless
+.ends ihplogic14
+* sg13_lv_nmos w=550.00n l=130.00n ng=1 ad=1.87e-13 as=1.87e-13 pd=1.78e-06 ps=1.78e-06 m=1
+.subckt ihplogic15 d g s b
+.model ihpsc15 nmos level=1 vto=0.456078709 kp=0.000667865244 lambda=1.35764333e-19 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc15 w=100u l=100u
+Cgs g s 5.74643741e-16
+Cgd g d 3.36970249e-16
+Cdb d b 2.05000638e-16
+Csb s b 2.05000638e-16
+Rpath d s 1T noiseless
+.ends ihplogic15
+* sg13_lv_nmos w=640.00n l=130.00n ng=1 ad=2.176e-13 as=2.176e-13 pd=1.96e-06 ps=1.96e-06 m=1
+.subckt ihplogic16 d g s b
+.model ihpsc16 nmos level=1 vto=0.454191838 kp=0.000782843726 lambda=2.21121513e-19 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc16 w=100u l=100u
+Cgs g s 6.70036193e-16
+Cgd g d 3.91171563e-16
+Cdb d b 2.36476087e-16
+Csb s b 2.36476087e-16
+Rpath d s 1T noiseless
+.ends ihplogic16
+* sg13_lv_nmos w=740.00n l=130.00n ng=1 ad=2.516e-13 as=2.516e-13 pd=2.16e-06 ps=2.16e-06 m=1
+.subckt ihplogic17 d g s b
+.model ihpsc17 nmos level=1 vto=0.452233496 kp=0.000912484812 lambda=2.83646659e-19 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc17 w=100u l=100u
+Cgs g s 7.76164283e-16
+Cgd g d 4.51387665e-16
+Cdb d b 2.71511871e-16
+Csb s b 2.71511871e-16
+Rpath d s 1T noiseless
+.ends ihplogic17
+* sg13_lv_nmos w=740.00n l=150.00n ng=1 ad=2.516e-13 as=2.516e-13 pd=2.16e-06 ps=2.16e-06 m=1
+.subckt ihplogic18 d g s b
+.model ihpsc18 nmos level=1 vto=0.420248044 kp=0.000836036775 lambda=5.02828278e-24 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc18 w=100u l=100u
+Cgs g s 9.04592822e-16
+Cgd g d 4.54603714e-16
+Cdb d b 2.69259827e-16
+Csb s b 2.69259827e-16
+Rpath d s 1T noiseless
+.ends ihplogic18
+* sg13_lv_nmos w=770.00n l=130.00n ng=1 ad=2.618e-13 as=2.618e-13 pd=2.22e-06 ps=2.22e-06 m=1
+.subckt ihplogic19 d g s b
+.model ihpsc19 nmos level=1 vto=0.451678959 kp=0.000951674007 lambda=2.91053911e-19 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc19 w=100u l=100u
+Cgs g s 8.08025563e-16
+Cgd g d 4.69451631e-16
+Cdb d b 2.82033074e-16
+Csb s b 2.82033074e-16
+Rpath d s 1T noiseless
+.ends ihplogic19
+* sg13_lv_nmos w=795.00n l=130.00n ng=1 ad=2.703e-13 as=2.703e-13 pd=2.27e-06 ps=2.27e-06 m=1
+.subckt ihplogic20 d g s b
+.model ihpsc20 nmos level=1 vto=0.451228419 kp=0.000984420051 lambda=3.05783499e-19 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc20 w=100u l=100u
+Cgs g s 8.3458379e-16
+Cgd g d 4.84504747e-16
+Cdb d b 2.9080399e-16
+Csb s b 2.9080399e-16
+Rpath d s 1T noiseless
+.ends ihplogic20
+* sg13_lv_nmos w=840.00n l=1.000u ng=2 ad=1.596e-13 as=2.856e-13 pd=1.6e-06 ps=3.04e-06 m=1
+.subckt ihplogic21 d g s b
+.model ihpsc21 nmos level=1 vto=0.251506101 kp=0.000236998856 lambda=2.7460011e-23 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc21 w=100u l=100u
+Cgs g s 7.0862618e-15
+Cgd g d 5.06372184e-16
+Cdb d b 1.56685117e-16
+Csb s b 1.56685117e-16
+Rpath d s 1T noiseless
+.ends ihplogic21
+* sg13_lv_nmos w=880.0n l=130.00n ng=1 ad=2.992e-13 as=2.992e-13 pd=2.44e-06 ps=2.44e-06 m=1
+.subckt ihplogic22 d g s b
+.model ihpsc22 nmos level=1 vto=0.449761789 kp=0.00109624751 lambda=2.70028527e-19 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc22 w=100u l=100u
+Cgs g s 9.24926391e-16
+Cgd g d 5.35684579e-16
+Cdb d b 3.20645099e-16
+Csb s b 3.20645099e-16
+Rpath d s 1T noiseless
+.ends ihplogic22
+* sg13_lv_pmos w=1.000u l=1.000u ng=1 ad=3.4e-13 as=3.4e-13 pd=2.68e-06 ps=2.68e-06 m=1
+.subckt ihplogic23 d g s b
+.model ihpsc23 pmos level=1 vto=-0.296411385 kp=7.99702736e-05 lambda=1.36591598e-28 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc23 w=100u l=100u
+Cgs g s 8.67704554e-15
+Cgd g d 5.10701316e-16
+Cdb d b 2.87306788e-16
+Csb s b 2.87306788e-16
+Rpath d s 1T noiseless
+.ends ihplogic23
+* sg13_lv_pmos w=1.000u l=130.00n ng=1 ad=3.4e-13 as=3.4e-13 pd=2.68e-06 ps=2.68e-06 m=1
+.subckt ihplogic24 d g s b
+.model ihpsc24 pmos level=1 vto=-0.344900211 kp=0.000574154575 lambda=0.10777379 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc24 w=100u l=100u
+Cgs g s 9.71788104e-16
+Cgd g d 4.79645683e-16
+Cdb d b 2.99160268e-16
+Csb s b 2.99160268e-16
+Rpath d s 1T noiseless
+.ends ihplogic24
+* sg13_lv_pmos w=1.000u l=250.00n ng=1 ad=3.4e-13 as=3.4e-13 pd=2.68e-06 ps=2.68e-06 m=1
+.subckt ihplogic25 d g s b
+.model ihpsc25 pmos level=1 vto=-0.33248466 kp=0.000301275726 lambda=1.53860133e-22 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc25 w=100u l=100u
+Cgs g s 2.09710911e-15
+Cgd g d 4.96005913e-16
+Cdb d b 2.93106446e-16
+Csb s b 2.93106446e-16
+Rpath d s 1T noiseless
+.ends ihplogic25
+* sg13_lv_pmos w=1.000u l=500.0n ng=1 ad=3.4e-13 as=3.4e-13 pd=2.68e-06 ps=2.68e-06 m=1
+.subckt ihplogic26 d g s b
+.model ihpsc26 pmos level=1 vto=-0.309163064 kp=0.000156034169 lambda=5.00124528e-24 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc26 w=100u l=100u
+Cgs g s 4.30964668e-15
+Cgd g d 5.05885997e-16
+Cdb d b 2.88972412e-16
+Csb s b 2.88972412e-16
+Rpath d s 1T noiseless
+.ends ihplogic26
+* sg13_lv_pmos w=1.045u l=130.00n ng=1 ad=3.553e-13 as=3.553e-13 pd=2.77e-06 ps=2.77e-06 m=1
+.subckt ihplogic27 d g s b
+.model ihpsc27 pmos level=1 vto=-0.344339717 kp=0.000598436669 lambda=0.108506569 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc27 w=100u l=100u
+Cgs g s 1.01585971e-15
+Cgd g d 5.01464871e-16
+Cdb d b 3.11758292e-16
+Csb s b 3.11758292e-16
+Rpath d s 1T noiseless
+.ends ihplogic27
+* sg13_lv_pmos w=1.12u l=130.00n ng=1 ad=3.808e-13 as=3.808e-13 pd=2.92e-06 ps=2.92e-06 m=1
+.subckt ihplogic28 d g s b
+.model ihpsc28 pmos level=1 vto=-0.343499272 kp=0.000638835234 lambda=0.109550262 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc28 w=100u l=100u
+Cgs g s 1.08933158e-15
+Cgd g d 5.37830262e-16
+Cdb d b 3.327547e-16
+Csb s b 3.327547e-16
+Rpath d s 1T noiseless
+.ends ihplogic28
+* sg13_lv_pmos w=1.12u l=150.00n ng=1 ad=3.808e-13 as=3.808e-13 pd=2.92e-06 ps=2.92e-06 m=1
+.subckt ihplogic29 d g s b
+.model ihpsc29 pmos level=1 vto=-0.346413498 kp=0.000545224447 lambda=0.0601842799 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc29 w=100u l=100u
+Cgs g s 1.31238297e-15
+Cgd g d 5.42145172e-16
+Cdb d b 3.31531441e-16
+Csb s b 3.31531441e-16
+Rpath d s 1T noiseless
+.ends ihplogic29
+* sg13_lv_pmos w=1.155u l=130.00n ng=1 ad=3.927e-13 as=3.927e-13 pd=2.99e-06 ps=2.99e-06 m=1
+.subckt ihplogic30 d g s b
+.model ihpsc30 pmos level=1 vto=-0.343144407 kp=0.000657666118 lambda=0.109975599 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc30 w=100u l=100u
+Cgs g s 1.12362052e-15
+Cgd g d 5.54800765e-16
+Cdb d b 3.42552964e-16
+Csb s b 3.42552964e-16
+Rpath d s 1T noiseless
+.ends ihplogic30
+* sg13_lv_pmos w=1.68u l=130.00n ng=2 ad=3.192e-13 as=5.712e-13 pd=2.44e-06 ps=4.72e-06 m=1
+.subckt ihplogic31 d g s b
+.model ihpsc31 pmos level=1 vto=-0.347409395 kp=0.000975324441 lambda=0.104523771 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc31 w=100u l=100u
+Cgs g s 1.5446706e-15
+Cgd g d 7.18635327e-16
+Cdb d b 2.79891611e-16
+Csb s b 2.79891611e-16
+Rpath d s 1T noiseless
+.ends ihplogic31
+* sg13_lv_pmos w=17.92u l=130.00n ng=16 ad=3.405e-12 as=3.741e-12 pd=2.4e-05 ps=2.684e-05 m=1
+.subckt ihplogic32 d g s b
+.model ihpsc32 pmos level=1 vto=-0.343499279 kp=0.0102213639 lambda=0.109550259 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc32 w=100u l=100u
+Cgs g s 1.57268053e-14
+Cgd g d 6.9027842e-15
+Cdb d b 2.92705673e-15
+Csb s b 2.92705673e-15
+Rpath d s 1T noiseless
+.ends ihplogic32
+* sg13_lv_pmos w=2.000u l=1.000u ng=2 ad=3.8e-13 as=6.8e-13 pd=2.76e-06 ps=5.36e-06 m=1
+.subckt ihplogic33 d g s b
+.model ihpsc33 pmos level=1 vto=-0.296411426 kp=0.000159940564 lambda=1.68528956e-28 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc33 w=100u l=100u
+Cgs g s 1.72525911e-14
+Cgd g d 9.19902632e-16
+Cdb d b 3.05511058e-16
+Csb s b 3.05511058e-16
+Rpath d s 1T noiseless
+.ends ihplogic33
+* sg13_lv_pmos w=2.24u l=130.00n ng=2 ad=4.256e-13 as=7.616e-13 pd=3e-06 ps=5.84e-06 m=1
+.subckt ihplogic34 d g s b
+.model ihpsc34 pmos level=1 vto=-0.343499276 kp=0.00127767048 lambda=0.10955026 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc34 w=100u l=100u
+Cgs g s 2.06516317e-15
+Cgd g d 9.62160525e-16
+Cdb d b 3.65991684e-16
+Csb s b 3.65991684e-16
+Rpath d s 1T noiseless
+.ends ihplogic34
+* sg13_lv_pmos w=3.36u l=130.00n ng=3 ad=8.064e-13 as=8.064e-13 pd=5.92e-06 ps=5.92e-06 m=1
+.subckt ihplogic35 d g s b
+.model ihpsc35 pmos level=1 vto=-0.343499277 kp=0.00191650573 lambda=0.109550259 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc35 w=100u l=100u
+Cgs g s 3.04099475e-15
+Cgd g d 1.38649079e-15
+Cdb d b 6.98602444e-16
+Csb s b 6.98602444e-16
+Rpath d s 1T noiseless
+.ends ihplogic35
+* sg13_lv_pmos w=300.0n l=700.0n ng=1 ad=1.02e-13 as=1.02e-13 pd=1.28e-06 ps=1.28e-06 m=1
+.subckt ihplogic36 d g s b
+.model ihpsc36 pmos level=1 vto=-0.304173086 kp=3.92471397e-05 lambda=5.57343691e-27 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc36 w=100u l=100u
+Cgs g s 1.76777543e-15
+Cgd g d 1.46561618e-16
+Cdb d b 1.00240774e-16
+Csb s b 1.00240774e-16
+Rpath d s 1T noiseless
+.ends ihplogic36
+* sg13_lv_pmos w=300n l=130.00n ng=1 ad=1.02e-13 as=1.02e-13 pd=1.28e-06 ps=1.28e-06 m=1
+.subckt ihplogic37 d g s b
+.model ihpsc37 pmos level=1 vto=-0.373034776 kp=0.000196553174 lambda=0.0682978862 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc37 w=100u l=100u
+Cgs g s 2.86278501e-16
+Cgd g d 1.40306002e-16
+Cdb d b 1.03163546e-16
+Csb s b 1.03163546e-16
+Rpath d s 1T noiseless
+.ends ihplogic37
+* sg13_lv_pmos w=4.48u l=130.00n ng=4 ad=8.512e-13 as=1.187e-12 pd=6e-06 ps=8.84e-06 m=1
+.subckt ihplogic38 d g s b
+.model ihpsc38 pmos level=1 vto=-0.343499278 kp=0.00255534097 lambda=0.109550259 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc38 w=100u l=100u
+Cgs g s 4.01682634e-15
+Cgd g d 1.81082105e-15
+Cdb d b 7.31839428e-16
+Csb s b 7.31839428e-16
+Rpath d s 1T noiseless
+.ends ihplogic38
+* sg13_lv_pmos w=420.00n l=130.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+.subckt ihplogic39 d g s b
+.model ihpsc39 pmos level=1 vto=-0.362658013 kp=0.00025987413 lambda=0.0841435116 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc39 w=100u l=100u
+Cgs g s 4.03733406e-16
+Cgd g d 1.98455386e-16
+Cdb d b 1.36770087e-16
+Csb s b 1.36770087e-16
+Rpath d s 1T noiseless
+.ends ihplogic39
+* sg13_lv_pmos w=450.00n l=130.00n ng=1 ad=1.53e-13 as=1.53e-13 pd=1.58e-06 ps=1.58e-06 m=1
+.subckt ihplogic40 d g s b
+.model ihpsc40 pmos level=1 vto=-0.360717333 kp=0.000276048926 lambda=0.0868328006 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc40 w=100u l=100u
+Cgs g s 4.33111146e-16
+Cgd g d 2.12995817e-16
+Cdb d b 1.4517094e-16
+Csb s b 1.4517094e-16
+Rpath d s 1T noiseless
+.ends ihplogic40
+* sg13_lv_pmos w=6.72u l=130.00n ng=6 ad=1.277e-12 as=1.613e-12 pd=9e-06 ps=1.184e-05 m=1
+.subckt ihplogic41 d g s b
+.model ihpsc41 pmos level=1 vto=-0.343499278 kp=0.00383301146 lambda=0.109550259 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc41 w=100u l=100u
+Cgs g s 5.9684895e-15
+Cgd g d 2.65948157e-15
+Cdb d b 1.09781801e-15
+Csb s b 1.09781801e-15
+Rpath d s 1T noiseless
+.ends ihplogic41
+* sg13_lv_pmos w=640.00n l=130.00n ng=1 ad=2.176e-13 as=2.176e-13 pd=1.96e-06 ps=1.96e-06 m=1
+.subckt ihplogic42 d g s b
+.model ihpsc42 pmos level=1 vto=-0.352305933 kp=0.000379166503 lambda=0.0981301912 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc42 w=100u l=100u
+Cgs g s 6.19198782e-16
+Cgd g d 3.05100642e-16
+Cdb d b 1.98371454e-16
+Csb s b 1.98371454e-16
+Rpath d s 1T noiseless
+.ends ihplogic42
+* sg13_lv_pmos w=660.0n l=130.00n ng=1 ad=2.244e-13 as=2.244e-13 pd=2e-06 ps=2e-06 m=1
+.subckt ihplogic43 d g s b
+.model ihpsc43 pmos level=1 vto=-0.351690575 kp=0.000390035735 lambda=0.0989471483 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc43 w=100u l=100u
+Cgs g s 6.38787708e-16
+Cgd g d 3.14796896e-16
+Cdb d b 2.03971148e-16
+Csb s b 2.03971148e-16
+Rpath d s 1T noiseless
+.ends ihplogic43
+* sg13_lv_pmos w=8.96u l=130.00n ng=8 ad=1.702e-12 as=2.038e-12 pd=1.2e-05 ps=1.484e-05 m=1
+.subckt ihplogic44 d g s b
+.model ihpsc44 pmos level=1 vto=-0.343499279 kp=0.00511068196 lambda=0.109550257 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc44 w=100u l=100u
+Cgs g s 7.92015267e-15
+Cgd g d 3.5081421e-15
+Cdb d b 1.46327324e-15
+Csb s b 1.46327324e-15
+Rpath d s 1T noiseless
+.ends ihplogic44
+* sg13_lv_pmos w=840.00n l=130.00n ng=1 ad=2.856e-13 as=2.856e-13 pd=2.36e-06 ps=2.36e-06 m=1
+.subckt ihplogic45 d g s b
+.model ihpsc45 pmos level=1 vto=-0.34740939 kp=0.000487662215 lambda=0.104523773 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc45 w=100u l=100u
+Cgs g s 8.150853e-16
+Cgd g d 4.02067664e-16
+Cdb d b 2.5436646e-16
+Csb s b 2.5436646e-16
+Rpath d s 1T noiseless
+.ends ihplogic45
+.include "sg13g2_logic_cells.lib"
+.endl sf
+.lib fs
+* sg13_lv_nmos w=1.44u l=130.00n ng=2 ad=2.736e-13 as=4.896e-13 pd=2.2e-06 ps=4.24e-06 m=1
+.subckt ihplogic0 d g s b
+.model ihpsc0 nmos level=1 vto=0.398743711 kp=0.00191957674 lambda=3.62987362e-13 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc0 w=100u l=100u
+Cgs g s 1.43141433e-15
+Cgd g d 7.63669869e-16
+Cdb d b 2.88792074e-16
+Csb s b 2.88792074e-16
+Rpath d s 1T noiseless
+.ends ihplogic0
+* sg13_lv_nmos w=1.48u l=130.00n ng=2 ad=2.812e-13 as=5.032e-13 pd=2.24e-06 ps=4.32e-06 m=1
+.subckt ihplogic1 d g s b
+.model ihpsc1 nmos level=1 vto=0.398527741 kp=0.00197605553 lambda=3.32954906e-14 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc1 w=100u l=100u
+Cgs g s 1.47147089e-15
+Cgd g d 7.84416618e-16
+Cdb d b 2.96541347e-16
+Csb s b 2.96541347e-16
+Rpath d s 1T noiseless
+.ends ihplogic1
+* sg13_lv_nmos w=11.84u l=130.00n ng=16 ad=2.25e-12 as=2.472e-12 pd=1.792e-05 ps=2e-05 m=1
+.subckt ihplogic2 d g s b
+.model ihpsc2 nmos level=1 vto=0.398527743 kp=0.0158084443 lambda=3.33091498e-14 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc2 w=100u l=100u
+Cgs g s 1.07497671e-14
+Cgd g d 5.25333295e-15
+Cdb d b 2.32450477e-15
+Csb s b 2.32450477e-15
+Rpath d s 1T noiseless
+.ends ihplogic2
+* sg13_lv_nmos w=2.22u l=130.00n ng=3 ad=5.328e-13 as=5.328e-13 pd=4.4e-06 ps=4.4e-06 m=1
+.subckt ihplogic3 d g s b
+.model ihpsc3 nmos level=1 vto=0.398527742 kp=0.0029640833 lambda=3.31294109e-14 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc3 w=100u l=100u
+Cgs g s 2.13420634e-15
+Cgd g d 1.10362493e-15
+Cdb d b 5.46252443e-16
+Csb s b 5.46252443e-16
+Rpath d s 1T noiseless
+.ends ihplogic3
+* sg13_lv_nmos w=2.96u l=130.00n ng=4 ad=5.624e-13 as=7.844e-13 pd=4.48e-06 ps=6.56e-06 m=1
+.subckt ihplogic4 d g s b
+.model ihpsc4 nmos level=1 vto=0.398527742 kp=0.00395211107 lambda=3.30863209e-14 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc4 w=100u l=100u
+Cgs g s 2.79694178e-15
+Cgd g d 1.42283324e-15
+Cdb d b 5.86207333e-16
+Csb s b 5.86207333e-16
+Rpath d s 1T noiseless
+.ends ihplogic4
+* sg13_lv_nmos w=300.0n l=130.00n ng=1 ad=1.02e-13 as=1.02e-13 pd=1.28e-06 ps=1.28e-06 m=1
+.subckt ihplogic5 d g s b
+.model ihpsc5 nmos level=1 vto=0.396047981 kp=0.000388673627 lambda=0.0177843371 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc5 w=100u l=100u
+Cgs g s 3.26008372e-16
+Cgd g d 1.9289421e-16
+Cdb d b 1.11428977e-16
+Csb s b 1.11428977e-16
+Rpath d s 1T noiseless
+.ends ihplogic5
+* sg13_lv_nmos w=300.0n l=700.0n ng=1 ad=1.02e-13 as=1.02e-13 pd=1.28e-06 ps=1.28e-06 m=1
+.subckt ihplogic6 d g s b
+.model ihpsc6 nmos level=1 vto=0.195509993 kp=0.000118196032 lambda=4.40591731e-25 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc6 w=100u l=100u
+Cgs g s 1.88214011e-15
+Cgd g d 2.27852956e-16
+Cdb d b 9.78973941e-17
+Csb s b 9.78973941e-17
+Rpath d s 1T noiseless
+.ends ihplogic6
+* sg13_lv_nmos w=300n l=130.00n ng=1 ad=1.02e-13 as=1.02e-13 pd=1.28e-06 ps=1.28e-06 m=1
+.subckt ihplogic7 d g s b
+.model ihpsc7 nmos level=1 vto=0.396047981 kp=0.000388673627 lambda=0.0177843371 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc7 w=100u l=100u
+Cgs g s 3.26008372e-16
+Cgd g d 1.9289421e-16
+Cdb d b 1.11428977e-16
+Csb s b 1.11428977e-16
+Rpath d s 1T noiseless
+.ends ihplogic7
+* sg13_lv_nmos w=385.00n l=130.00n ng=1 ad=1.309e-13 as=1.309e-13 pd=1.45e-06 ps=1.45e-06 m=1
+.subckt ihplogic8 d g s b
+.model ihpsc8 nmos level=1 vto=0.399784668 kp=0.000496050473 lambda=0.0128525232 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc8 w=100u l=100u
+Cgs g s 4.18693631e-16
+Cgd g d 2.45543274e-16
+Cdb d b 1.39177987e-16
+Csb s b 1.39177987e-16
+Rpath d s 1T noiseless
+.ends ihplogic8
+* sg13_lv_nmos w=4.44u l=130.00n ng=6 ad=8.436e-13 as=1.066e-12 pd=6.72e-06 ps=8.8e-06 m=1
+.subckt ihplogic9 d g s b
+.model ihpsc9 nmos level=1 vto=0.398527743 kp=0.00592816662 lambda=3.28346662e-14 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc9 w=100u l=100u
+Cgs g s 4.12241268e-15
+Cgd g d 2.06124985e-15
+Cdb d b 8.75873319e-16
+Csb s b 8.75873319e-16
+Rpath d s 1T noiseless
+.ends ihplogic9
+* sg13_lv_nmos w=420.00n l=1.000u ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+.subckt ihplogic10 d g s b
+.model ihpsc10 nmos level=1 vto=0.192530629 kp=0.000122814646 lambda=1.30278905e-29 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc10 w=100u l=100u
+Cgs g s 3.73121197e-15
+Cgd g d 3.12911779e-16
+Cdb d b 1.3209214e-16
+Csb s b 1.3209214e-16
+Rpath d s 1T noiseless
+.ends ihplogic10
+* sg13_lv_nmos w=420.00n l=130.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+.subckt ihplogic11 d g s b
+.model ihpsc11 nmos level=1 vto=0.400290465 kp=0.000542505762 lambda=0.0102877591 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc11 w=100u l=100u
+Cgs g s 4.57001775e-16
+Cgd g d 2.67209687e-16
+Cdb d b 1.50673258e-16
+Csb s b 1.50673258e-16
+Rpath d s 1T noiseless
+.ends ihplogic11
+* sg13_lv_nmos w=420.00n l=180.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+.subckt ihplogic12 d g s b
+.model ihpsc12 nmos level=1 vto=0.324443114 kp=0.000446736837 lambda=2.5680307e-18 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc12 w=100u l=100u
+Cgs g s 6.51270809e-16
+Cgd g d 2.75197053e-16
+Cdb d b 1.46314895e-16
+Csb s b 1.46314895e-16
+Rpath d s 1T noiseless
+.ends ihplogic12
+* sg13_lv_nmos w=420.00n l=500.0n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+.subckt ihplogic13 d g s b
+.model ihpsc13 nmos level=1 vto=0.217805905 kp=0.00022137483 lambda=3.96285602e-26 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc13 w=100u l=100u
+Cgs g s 1.85953408e-15
+Cgd g d 2.98751053e-16
+Cdb d b 1.35698087e-16
+Csb s b 1.35698087e-16
+Rpath d s 1T noiseless
+.ends ihplogic13
+* sg13_lv_nmos w=5.92u l=130.00n ng=8 ad=1.125e-12 as=1.347e-12 pd=8.96e-06 ps=1.104e-05 m=1
+.subckt ihplogic14 d g s b
+.model ihpsc14 nmos level=1 vto=0.398527743 kp=0.00790422216 lambda=3.30225153e-14 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc14 w=100u l=100u
+Cgs g s 5.44788357e-15
+Cgd g d 2.69966647e-15
+Cdb d b 1.16569007e-15
+Csb s b 1.16569007e-15
+Rpath d s 1T noiseless
+.ends ihplogic14
+* sg13_lv_nmos w=550.00n l=130.00n ng=1 ad=1.87e-13 as=1.87e-13 pd=1.78e-06 ps=1.78e-06 m=1
+.subckt ihplogic15 d g s b
+.model ihpsc15 nmos level=1 vto=0.400271228 kp=0.000721734913 lambda=0.0016209415 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc15 w=100u l=100u
+Cgs g s 5.99661998e-16
+Cgd g d 3.47657667e-16
+Cdb d b 1.93567276e-16
+Csb s b 1.93567276e-16
+Rpath d s 1T noiseless
+.ends ihplogic15
+* sg13_lv_nmos w=640.00n l=130.00n ng=1 ad=2.176e-13 as=2.176e-13 pd=1.96e-06 ps=1.96e-06 m=1
+.subckt ihplogic16 d g s b
+.model ihpsc16 nmos level=1 vto=0.39955624 kp=0.000847490244 lambda=1.28045189e-13 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc16 w=100u l=100u
+Cgs g s 6.98637363e-16
+Cgd g d 4.03341042e-16
+Cdb d b 2.23382589e-16
+Csb s b 2.23382589e-16
+Rpath d s 1T noiseless
+.ends ihplogic16
+* sg13_lv_nmos w=740.00n l=130.00n ng=1 ad=2.516e-13 as=2.516e-13 pd=2.16e-06 ps=2.16e-06 m=1
+.subckt ihplogic17 d g s b
+.model ihpsc17 nmos level=1 vto=0.398527738 kp=0.000988027762 lambda=3.32800825e-14 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc17 w=100u l=100u
+Cgs g s 8.08735446e-16
+Cgd g d 4.65208309e-16
+Cdb d b 2.56586457e-16
+Csb s b 2.56586457e-16
+Rpath d s 1T noiseless
+.ends ihplogic17
+* sg13_lv_nmos w=740.00n l=150.00n ng=1 ad=2.516e-13 as=2.516e-13 pd=2.16e-06 ps=2.16e-06 m=1
+.subckt ihplogic18 d g s b
+.model ihpsc18 nmos level=1 vto=0.3648432 kp=0.000903945295 lambda=1.15862392e-20 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc18 w=100u l=100u
+Cgs g s 9.42577241e-16
+Cgd g d 4.69588469e-16
+Cdb d b 2.53340211e-16
+Csb s b 2.53340211e-16
+Rpath d s 1T noiseless
+.ends ihplogic18
+* sg13_lv_nmos w=770.00n l=130.00n ng=1 ad=2.618e-13 as=2.618e-13 pd=2.22e-06 ps=2.22e-06 m=1
+.subckt ihplogic19 d g s b
+.model ihpsc19 nmos level=1 vto=0.398198324 kp=0.00103049347 lambda=2.54507514e-16 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc19 w=100u l=100u
+Cgs g s 8.41785031e-16
+Cgd g d 4.83768387e-16
+Cdb d b 2.66560075e-16
+Csb s b 2.66560075e-16
+Rpath d s 1T noiseless
+.ends ihplogic19
+* sg13_lv_nmos w=795.00n l=130.00n ng=1 ad=2.703e-13 as=2.703e-13 pd=2.27e-06 ps=2.27e-06 m=1
+.subckt ihplogic20 d g s b
+.model ihpsc20 nmos level=1 vto=0.39792033 kp=0.00106597174 lambda=9.63741644e-16 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc20 w=100u l=100u
+Cgs g s 8.69332513e-16
+Cgd g d 4.99235171e-16
+Cdb d b 2.74875265e-16
+Csb s b 2.74875265e-16
+Rpath d s 1T noiseless
+.ends ihplogic20
+* sg13_lv_nmos w=840.00n l=1.000u ng=2 ad=1.596e-13 as=2.856e-13 pd=1.6e-06 ps=3.04e-06 m=1
+.subckt ihplogic21 d g s b
+.model ihpsc21 nmos level=1 vto=0.19253062 kp=0.000245629268 lambda=1.0674561e-29 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc21 w=100u l=100u
+Cgs g s 7.38042393e-15
+Cgd g d 5.43823558e-16
+Cdb d b 1.39667831e-16
+Csb s b 1.39667831e-16
+Rpath d s 1T noiseless
+.ends ihplogic21
+* sg13_lv_nmos w=880.0n l=130.00n ng=1 ad=2.992e-13 as=2.992e-13 pd=2.44e-06 ps=2.44e-06 m=1
+.subckt ihplogic22 d g s b
+.model ihpsc22 nmos level=1 vto=0.396965902 kp=0.00118713253 lambda=8.78655094e-15 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc22 w=100u l=100u
+Cgs g s 9.63031625e-16
+Cgd g d 5.51822968e-16
+Cdb d b 3.03170472e-16
+Csb s b 3.03170472e-16
+Rpath d s 1T noiseless
+.ends ihplogic22
+* sg13_lv_pmos w=1.000u l=1.000u ng=1 ad=3.4e-13 as=3.4e-13 pd=2.68e-06 ps=2.68e-06 m=1
+.subckt ihplogic23 d g s b
+.model ihpsc23 pmos level=1 vto=-0.35208042 kp=8.0971817e-05 lambda=1.28873554e-21 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc23 w=100u l=100u
+Cgs g s 8.36939942e-15
+Cgd g d 4.90195646e-16
+Cdb d b 3.12416818e-16
+Csb s b 3.12416818e-16
+Rpath d s 1T noiseless
+.ends ihplogic23
+* sg13_lv_pmos w=1.000u l=130.00n ng=1 ad=3.4e-13 as=3.4e-13 pd=2.68e-06 ps=2.68e-06 m=1
+.subckt ihplogic24 d g s b
+.model ihpsc24 pmos level=1 vto=-0.406713866 kp=0.000512124546 lambda=0.134719285 rs=3.10815931 rd=3.10815931 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc24 w=100u l=100u
+Cgs g s 9.34091112e-16
+Cgd g d 4.6463508e-16
+Cdb d b 3.23102994e-16
+Csb s b 3.23102994e-16
+Rpath d s 1T noiseless
+.ends ihplogic24
+* sg13_lv_pmos w=1.000u l=250.00n ng=1 ad=3.4e-13 as=3.4e-13 pd=2.68e-06 ps=2.68e-06 m=1
+.subckt ihplogic25 d g s b
+.model ihpsc25 pmos level=1 vto=-0.382431668 kp=0.000291147684 lambda=2.29721206e-18 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc25 w=100u l=100u
+Cgs g s 2.01957815e-15
+Cgd g d 4.78185226e-16
+Cdb d b 3.17679303e-16
+Csb s b 3.17679303e-16
+Rpath d s 1T noiseless
+.ends ihplogic25
+* sg13_lv_pmos w=1.000u l=500.0n ng=1 ad=3.4e-13 as=3.4e-13 pd=2.68e-06 ps=2.68e-06 m=1
+.subckt ihplogic26 d g s b
+.model ihpsc26 pmos level=1 vto=-0.362149813 kp=0.000155500698 lambda=1.20210344e-23 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc26 w=100u l=100u
+Cgs g s 4.154893e-15
+Cgd g d 4.86405058e-16
+Cdb d b 3.13891602e-16
+Csb s b 3.13891602e-16
+Rpath d s 1T noiseless
+.ends ihplogic26
+* sg13_lv_pmos w=1.045u l=130.00n ng=1 ad=3.553e-13 as=3.553e-13 pd=2.77e-06 ps=2.77e-06 m=1
+.subckt ihplogic27 d g s b
+.model ihpsc27 pmos level=1 vto=-0.40622043 kp=0.000534610114 lambda=0.135070646 rs=5.02845735 rd=5.02845735 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc27 w=100u l=100u
+Cgs g s 9.76524723e-16
+Cgd g d 4.8575631e-16
+Cdb d b 3.36708531e-16
+Csb s b 3.36708531e-16
+Rpath d s 1T noiseless
+.ends ihplogic27
+* sg13_lv_pmos w=1.12u l=130.00n ng=1 ad=3.808e-13 as=3.808e-13 pd=2.92e-06 ps=2.92e-06 m=1
+.subckt ihplogic28 d g s b
+.model ihpsc28 pmos level=1 vto=-0.405484022 kp=0.000572014207 lambda=0.135529982 rs=7.52214313 rd=7.52214313 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc28 w=100u l=100u
+Cgs g s 1.04725166e-15
+Cgd g d 5.20958195e-16
+Cdb d b 3.59384357e-16
+Csb s b 3.59384357e-16
+Rpath d s 1T noiseless
+.ends ihplogic28
+* sg13_lv_pmos w=1.12u l=150.00n ng=1 ad=3.808e-13 as=3.808e-13 pd=2.92e-06 ps=2.92e-06 m=1
+.subckt ihplogic29 d g s b
+.model ihpsc29 pmos level=1 vto=-0.401324261 kp=0.000496850043 lambda=0.0792592282 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc29 w=100u l=100u
+Cgs g s 1.26185244e-15
+Cgd g d 5.24277768e-16
+Cdb d b 3.58380861e-16
+Csb s b 3.58380861e-16
+Rpath d s 1T noiseless
+.ends ihplogic29
+* sg13_lv_pmos w=1.155u l=130.00n ng=1 ad=3.927e-13 as=3.927e-13 pd=2.99e-06 ps=2.99e-06 m=1
+.subckt ihplogic30 d g s b
+.model ihpsc30 pmos level=1 vto=-0.405172094 kp=0.000589439539 lambda=0.13569884 rs=8.44032992 rd=8.44032992 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc30 w=100u l=100u
+Cgs g s 1.08025912e-15
+Cgd g d 5.37385673e-16
+Cdb d b 3.69966383e-16
+Csb s b 3.69966383e-16
+Rpath d s 1T noiseless
+.ends ihplogic30
+* sg13_lv_pmos w=1.68u l=130.00n ng=2 ad=3.192e-13 as=5.712e-13 pd=2.44e-06 ps=4.72e-06 m=1
+.subckt ihplogic31 d g s b
+.model ihpsc31 pmos level=1 vto=-0.409544849 kp=0.000868506801 lambda=0.132806001 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc31 w=100u l=100u
+Cgs g s 1.48097368e-15
+Cgd g d 6.93573555e-16
+Cdb d b 3.01577423e-16
+Csb s b 3.01577423e-16
+Rpath d s 1T noiseless
+.ends ihplogic31
+* sg13_lv_pmos w=17.92u l=130.00n ng=16 ad=3.405e-12 as=3.741e-12 pd=2.4e-05 ps=2.684e-05 m=1
+.subckt ihplogic32 d g s b
+.model ihpsc32 pmos level=1 vto=-0.405484033 kp=0.00915222769 lambda=0.13552998 rs=0.470135685 rd=0.470135685 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc32 w=100u l=100u
+Cgs g s 1.50535265e-14
+Cgd g d 6.63283112e-15
+Cdb d b 3.15405023e-15
+Csb s b 3.15405023e-15
+Rpath d s 1T noiseless
+.ends ihplogic32
+* sg13_lv_pmos w=2.000u l=1.000u ng=2 ad=3.8e-13 as=6.8e-13 pd=2.76e-06 ps=5.36e-06 m=1
+.subckt ihplogic33 d g s b
+.model ihpsc33 pmos level=1 vto=-0.352080457 kp=0.000161943647 lambda=1.28172015e-21 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc33 w=100u l=100u
+Cgs g s 1.66372988e-14
+Cgd g d 8.78891291e-16
+Cdb d b 3.33306618e-16
+Csb s b 3.33306618e-16
+Rpath d s 1T noiseless
+.ends ihplogic33
+* sg13_lv_pmos w=2.24u l=130.00n ng=2 ad=4.256e-13 as=7.616e-13 pd=3e-06 ps=5.84e-06 m=1
+.subckt ihplogic34 d g s b
+.model ihpsc34 pmos level=1 vto=-0.405484027 kp=0.00114402843 lambda=0.135529982 rs=3.76107516 rd=3.76107516 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc34 w=100u l=100u
+Cgs g s 1.98100332e-15
+Cgd g d 9.28416391e-16
+Cdb d b 3.9433589e-16
+Csb s b 3.9433589e-16
+Rpath d s 1T noiseless
+.ends ihplogic34
+* sg13_lv_pmos w=3.36u l=130.00n ng=3 ad=8.064e-13 as=8.064e-13 pd=5.92e-06 ps=5.92e-06 m=1
+.subckt ihplogic35 d g s b
+.model ihpsc35 pmos level=1 vto=-0.40548403 kp=0.00171604267 lambda=0.13552998 rs=2.50738683 rd=2.50738683 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc35 w=100u l=100u
+Cgs g s 2.91475497e-15
+Cgd g d 1.33587459e-15
+Cdb d b 7.53609013e-16
+Csb s b 7.53609013e-16
+Rpath d s 1T noiseless
+.ends ihplogic35
+* sg13_lv_pmos w=300.0n l=700.0n ng=1 ad=1.02e-13 as=1.02e-13 pd=1.28e-06 ps=1.28e-06 m=1
+.subckt ihplogic36 d g s b
+.model ihpsc36 pmos level=1 vto=-0.366698532 kp=3.937706e-05 lambda=2.13589058e-24 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc36 w=100u l=100u
+Cgs g s 1.70151674e-15
+Cgd g d 1.4110358e-16
+Cdb d b 1.08830774e-16
+Csb s b 1.08830774e-16
+Rpath d s 1T noiseless
+.ends ihplogic36
+* sg13_lv_pmos w=300n l=130.00n ng=1 ad=1.02e-13 as=1.02e-13 pd=1.28e-06 ps=1.28e-06 m=1
+.subckt ihplogic37 d g s b
+.model ihpsc37 pmos level=1 vto=-0.443379047 kp=0.000176445527 lambda=0.0968748113 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc37 w=100u l=100u
+Cgs g s 2.7457291e-16
+Cgd g d 1.36111102e-16
+Cdb d b 1.11443556e-16
+Csb s b 1.11443556e-16
+Rpath d s 1T noiseless
+.ends ihplogic37
+* sg13_lv_pmos w=4.48u l=130.00n ng=4 ad=8.512e-13 as=1.187e-12 pd=6e-06 ps=8.84e-06 m=1
+.subckt ihplogic38 d g s b
+.model ihpsc38 pmos level=1 vto=-0.405484031 kp=0.00228805691 lambda=0.135529982 rs=1.88054199 rd=1.88054199 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc38 w=100u l=100u
+Cgs g s 3.84850663e-15
+Cgd g d 1.74333278e-15
+Cdb d b 7.88560546e-16
+Csb s b 7.88560546e-16
+Rpath d s 1T noiseless
+.ends ihplogic38
+* sg13_lv_pmos w=420.00n l=130.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+.subckt ihplogic39 d g s b
+.model ihpsc39 pmos level=1 vto=-0.428783664 kp=0.000232355032 lambda=0.113130632 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc39 w=100u l=100u
+Cgs g s 3.87538156e-16
+Cgd g d 1.92413743e-16
+Cdb d b 1.4773344e-16
+Csb s b 1.4773344e-16
+Rpath d s 1T noiseless
+.ends ihplogic39
+* sg13_lv_pmos w=450.00n l=130.00n ng=1 ad=1.53e-13 as=1.53e-13 pd=1.58e-06 ps=1.58e-06 m=1
+.subckt ihplogic40 d g s b
+.model ihpsc40 pmos level=1 vto=-0.42623618 kp=0.000246669857 lambda=0.115848441 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc40 w=100u l=100u
+Cgs g s 4.1579287e-16
+Cgd g d 2.06491699e-16
+Cdb d b 1.56805302e-16
+Csb s b 1.56805302e-16
+Rpath d s 1T noiseless
+.ends ihplogic40
+* sg13_lv_pmos w=6.72u l=130.00n ng=6 ad=1.277e-12 as=1.613e-12 pd=9e-06 ps=1.184e-05 m=1
+.subckt ihplogic41 d g s b
+.model ihpsc41 pmos level=1 vto=-0.405484031 kp=0.00343208535 lambda=0.135529981 rs=1.25369376 rd=1.25369376 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc41 w=100u l=100u
+Cgs g s 5.71600995e-15
+Cgd g d 2.55824917e-15
+Cdb d b 1.18292694e-15
+Csb s b 1.18292694e-15
+Rpath d s 1T noiseless
+.ends ihplogic41
+* sg13_lv_pmos w=640.00n l=130.00n ng=1 ad=2.176e-13 as=2.176e-13 pd=1.96e-06 ps=1.96e-06 m=1
+.subckt ihplogic42 d g s b
+.model ihpsc42 pmos level=1 vto=-0.415571693 kp=0.000338062759 lambda=0.127119619 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc42 w=100u l=100u
+Cgs g s 5.94764807e-16
+Cgd g d 2.95663283e-16
+Cdb d b 2.14256611e-16
+Csb s b 2.14256611e-16
+Rpath d s 1T noiseless
+.ends ihplogic42
+* sg13_lv_pmos w=660.0n l=130.00n ng=1 ad=2.244e-13 as=2.244e-13 pd=2e-06 ps=2e-06 m=1
+.subckt ihplogic43 d g s b
+.model ihpsc43 pmos level=1 vto=-0.414811016 kp=0.000347705428 lambda=0.127925274 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc43 w=100u l=100u
+Cgs g s 6.13604548e-16
+Cgd g d 3.05050486e-16
+Cdb d b 2.20303836e-16
+Csb s b 2.20303836e-16
+Rpath d s 1T noiseless
+.ends ihplogic43
+* sg13_lv_pmos w=8.96u l=130.00n ng=8 ad=1.702e-12 as=2.038e-12 pd=1.2e-05 ps=1.484e-05 m=1
+.subckt ihplogic44 d g s b
+.model ihpsc44 pmos level=1 vto=-0.405484032 kp=0.00457611382 lambda=0.135529979 rs=0.940270847 rd=0.940270847 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc44 w=100u l=100u
+Cgs g s 7.58351326e-15
+Cgd g d 3.37316556e-15
+Cdb d b 1.57672638e-15
+Csb s b 1.57672638e-15
+Rpath d s 1T noiseless
+.ends ihplogic44
+* sg13_lv_pmos w=840.00n l=130.00n ng=1 ad=2.856e-13 as=2.856e-13 pd=2.36e-06 ps=2.36e-06 m=1
+.subckt ihplogic45 d g s b
+.model ihpsc45 pmos level=1 vto=-0.409544844 kp=0.000434253396 lambda=0.132806002 rs=0 rd=0 gamma=0.35 phi=0.7 tnom=27
+M1 d g s b ihpsc45 w=100u l=100u
+Cgs g s 7.83236839e-16
+Cgd g d 3.89536777e-16
+Cdb d b 2.74727427e-16
+Csb s b 2.74727427e-16
+Rpath d s 1T noiseless
+.ends ihplogic45
+.include "sg13g2_logic_cells.lib"
+.endl fs

@@ -79,6 +79,10 @@ PDK: IHP-Open-PDK `e73adb4045731ddec21634146d536380057f6a26` (local copy `63b8b4
 - `selft` is accepted and ignored: the library is isothermal (= PDK with `selft=0`).
 - `sw_nqs=1` (excess phase `td`) is passed to LTspice's VBIC unchanged; LTspice's help says its VBIC has no excess-phase network. Default `sw_nqs=0` gives `td=0` in both.
 
+## MOS
+
+- Quasi-static PSP with terminal charges and uncorrelated noise. The MOS clamps short gate, source and bulk to VSS.
+
 ## MOS capacitors
 
 - `sg13_moscap_n` and `sg13_moscap_p` use charge and gate-leakage fits to the typical PSP reference. The independent `typ` library does not vary with the active or R/C corner.
@@ -98,6 +102,10 @@ PDK: IHP-Open-PDK `e73adb4045731ddec21634146d536380057f6a26` (local copy `63b8b4
 - `rppd`: model card parameters outside the implemented set are at their R3-CMC defaults (asserted by the converter): no diode/junction terms (isa, isp, cja, cjp, vbv = 0), no length/width offsets other than xw, ats = 0, sw_accpo = 0, tegth = 0, tc1kfn = 0.
 - `rsil`: VrbEff = |V| exactly for |V(1,2)| below the model's Vsat; with ats = 0 the smoothing is sqrt(x^2). Vsat at leff >= 0.1 um is >= 1705 V (computed from the model card), so the Vsat quartic is not carried.
 - `rsil`: model card parameters outside the implemented set are at their R3-CMC defaults (asserted by the converter): no diode/junction terms (isa, isp, cja, cjp, vbv = 0), no length/width offsets other than xw, ats = 0, sw_accpo = 0, tegth = 0, tc1kfn = 0.
+
+## Standard cells
+
+- Original explicit-supply SPICE connectivity plus a native switching approximation fitted per geometry and corner. Select just one cell deck.
 
 ## Varactor
 

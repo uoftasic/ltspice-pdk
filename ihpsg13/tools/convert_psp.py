@@ -18,6 +18,7 @@ delvto = 0, factuo = 1.
 from __future__ import annotations
 
 import math
+import re
 from collections import Counter
 
 from common import lt_expr
@@ -304,13 +305,83 @@ def linear_conductance(v: Node, a: str, b: str, find):
     return None
 
 
-def subckt(device: str, section: str = "mos_tt", thresholds=(T_SHARED, T_SIZE), **options) -> list[str]:
-    model, wrapper, _ = compile_device(device, section)
+NOISE_KEYS = "MULT_i sqid sqidedge Sfl Sfledge EF_i EFEDGE_i shot_igs shot_igd jnoise_s jnoise_d".split()
+
+
+def noise_sources(em):
+    """Convert bias-dependent PSP current spectra to gains on independent Johnson sources."""
+    v = {k: em.text(em.m.noise_vars[k]) for k in NOISE_KEYS}
+    lines = [".param nscale={1/sqrt(4*1.380649e-23*(temp+273.15)*1000)}"]
+    mult = v["MULT_i"]
+    for key, a, b in [("sqid","d","s"), ("sqidedge","d","s"), ("shot_igs","g","s"),
+                      ("shot_igd","g","d"), ("jnoise_s","b","s"), ("jnoise_d","b","d")]:
+        if v[key] == "0":
+            continue
+        gain = v[key] if key.startswith("sqid") else f"sqrt(max({v[key]},0))"
+        # LTspice otherwise optimizes away an isolated resistor feeding only
+        # a behavioral expression. The 16 PHz pole is outside the test band.
+        lines += [f"Rn{key} n{key} 0 1k", f"Cn{key} n{key} 0 1e-20",
+                  f"Bn{key} {a} {b} I={{V(n{key})*nscale*sqrt({mult})*{gain}}}"]
+    # Log-spaced Lorentzians as in build_mos_ac.sources. The pole amplitudes
+    # depend only on the exponent. PSP sets their combined gain at each bias.
+    for tag,key,ef in [("nf","Sfl","EF_i"), ("ne","Sfledge","EFEDGE_i")]:
+        if v[key] == "0":
+            continue
+        e = float(v[ef])
+        scale = math.log(10)/3*2*math.sin(math.pi*e/2)/math.pi
+        lines.append(f"R{tag}sum {tag}sum 0 1 noiseless")
+        for i in range(55):
+            pole = 10**(-4+i/3)
+            n = f"{tag}{i}"
+            lines += [f"R{n} {n} 0 1k", f"C{n} {n} 0 {1/(2*math.pi*1000*pole):.15g}",
+                      f"G{n} 0 {tag}sum {n} 0 {math.sqrt(scale*pole**(-e)):.15g}"]
+        lines.append(f"B{tag} d s I={{V({tag}sum)*nscale*sqrt(abs({mult}*{v[key]}))}}")
+    return lines
+
+
+def initialize_helpers(lines):
+    """Let the Newton solver establish helper inputs before enabling their consumers.
+
+    The chain propagates a DC one through threshold expressions with zero slope.
+    It has no time constants and stays enabled during AC and transient analysis.
+    """
+    depths = {}
+    for index, line in enumerate(lines):
+        if line.startswith("Bh"):
+            inputs = re.findall(r"V\((h\d+)\)", line)
+            level = max((depths[n] for n in inputs), default=0)
+            depths[line.split()[1]] = level + 1
+            kind = "V"
+        elif line.startswith(("Bi", "Bq", "Bn")):
+            level = max(depths.values())
+            kind = "I"
+        else:
+            continue
+        prefix, expr = line.split(kind + "={", 1)
+        lines[index] = prefix + kind + "={" + f"if(V(st{level})>0.5,{expr[:-1]},0)" + "}"
+    lines.append("Vstart st0 0 1")
+    for i in range(1, max(depths.values()) + 1):
+        lines.append(f"Bst{i} st{i} 0 V=if(V(st{i-1})>0.5,1,0)")
+
+
+def subckt(device: str, section: str = "mos_tt", thresholds=(T_SHARED, T_SIZE),
+           *, lumped=False, charges=False, direct=False, **options) -> list[str]:
+    model, wrapper, _ = compile_device(device, section, spectra=direct)
     em = Emitter(model, wrapper, thresholds, **options)
-    contribs = [(a, b, v) for (a, b), v in model.currents.items()]
+    if lumped:
+        # Match PSP.terminal_charges(): neglect gate and bulk spreading resistance.
+        find = em.find
+        em.find = lambda name: find(name)[0] if name != "__gnd__" else name
+    contribs = [(a, b, v) for (a, b), v in model.currents.items() if em.find(a) != em.find(b)]
+    dynamic = [(a, b, v) for (a, b), v in model.charges.items()
+               if charges and em.find(a) != em.find(b)]
     linear = {k: linear_conductance(v, a, b, em.find) for k, (a, b, v) in enumerate(contribs)}
-    em.run([linear[k] or v for k, (_, _, v) in enumerate(contribs)])
-    lines = [f".subckt {device} d g s b {HEADER}", *WRAPPER_PARAMS]
+    roots = [linear[k] or v for k, (_, _, v) in enumerate(contribs)] + [v for _, _, v in dynamic]
+    if direct:
+        roots.extend(model.noise_vars[key] for key in NOISE_KEYS)
+    em.run(roots)
+    header = HEADER.replace("0.34u", "0.28u") if device.endswith("pmos") else HEADER
+    lines = [f".subckt {device} d g s b {header}", *WRAPPER_PARAMS]
     for k, e in sorted(wrapper.items()):
         lines.append(f".param card_{k}={{{lt_expr(e)}}}")
     lines += em.params
@@ -327,6 +398,12 @@ def subckt(device: str, section: str = "mos_tt", thresholds=(T_SHARED, T_SIZE), 
                 # bound the branch current at non-converged iterates (zero derivative when bounded)
                 body = f"max(min({body},{em.imax}),-{em.imax})"
             lines.append(f"Bi{k} {na} {nb} I={{{body}}}")
+    for k, (a, b, v) in enumerate(dynamic):
+        lines.append(f"Bq{k} {em.node_name(a)} {em.node_name(b)} I={{ddt({em.text(v)})}}")
+    if direct:
+        lines.extend(noise_sources(em))
+        lines.append("Rdcpath d s 1e15 noiseless")
+        initialize_helpers(lines)
     lines.append(f".ends {device}")
     return lines
 

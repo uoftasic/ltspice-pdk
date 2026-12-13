@@ -1,0 +1,12 @@
+* SG13G2 complementary common-source stages with different DC biases
+.lib ..\ihp_sg13g2_mos_qs.lib tt
+.param unit=1u
+Vdd rail 0 1.5
+Vin in 0 0.75 AC 1
+Rn rail out 4k
+Rp other 0 10k
+Xn out in 0 0 sg13_lv_nmos l={unit} w={2*unit} ng=2
+Xp other in rail rail sg13_lv_pmos l=0.5u w=2u
+.temp 27
+.ac dec 10 1Meg 100G
+.end

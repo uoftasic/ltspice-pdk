@@ -1,0 +1,30 @@
+Version 4
+SymbolType CELL
+RECTANGLE Normal 0 0 160 160
+WINDOW 0 168 -16 Left 1
+WINDOW 3 80 200 Center 1
+TEXT 80 80 Center 1 A22OI
+SYMATTR Value sg13g2_a22oi_1
+SYMATTR Prefix X
+SYMATTR Description IHP sg13g2_a22oi_1. Use .lib ihp-sg13g2/stdcells/sg13g2_logic.lib tt. Connect VDD and VSS.
+PIN 160 32 RIGHT 8
+PINATTR PinName Y
+PINATTR SpiceOrder 1
+PIN 0 32 LEFT 8
+PINATTR PinName A1
+PINATTR SpiceOrder 2
+PIN 0 64 LEFT 8
+PINATTR PinName A2
+PINATTR SpiceOrder 3
+PIN 0 96 LEFT 8
+PINATTR PinName B1
+PINATTR SpiceOrder 4
+PIN 0 128 LEFT 8
+PINATTR PinName B2
+PINATTR SpiceOrder 5
+PIN 80 0 TOP 8
+PINATTR PinName VDD
+PINATTR SpiceOrder 6
+PIN 80 160 BOTTOM 8
+PINATTR PinName VSS
+PINATTR SpiceOrder 7

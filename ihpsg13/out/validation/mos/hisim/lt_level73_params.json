@@ -32,6 +32,7 @@
   "coovlp",
   "coovlps",
   "copprv",
+  "coqovsm",
   "corbnet",
   "corg",
   "corsrd",
@@ -324,7 +325,6 @@
   "prdslp1",
   "prdvb",
   "prdvd",
-  "prdvg11",
   "prs",
   "prth0",
   "psc1",
@@ -421,6 +421,7 @@
   "scp3",
   "scsti1",
   "scsti2",
+  "shemax",
   "slg",
   "slgl",
   "slglp",
@@ -451,6 +452,7 @@
   "vbi",
   "vbisub",
   "vbsmin",
+  "vbsr_max",
   "vdiffj",
   "vdsti",
   "vfbc",
@@ -589,10 +591,8 @@
  ],
  "unknown": [
   "codfm",
-  "coqovsm",
   "nsubsub",
   "pvover",
-  "shemax",
   "vbd_max",
   "vbdr_max",
   "vbs_max",
@@ -601,7 +601,7 @@
   "vgbr_max",
   "vgd_max",
   "vgdr_max",
-  "vgsr_max",
-  "vbsr_max"
+  "vgs_max",
+  "vgsr_max"
  ]
 }

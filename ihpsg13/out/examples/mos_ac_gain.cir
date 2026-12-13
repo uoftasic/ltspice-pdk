@@ -1,0 +1,9 @@
+* Fixed bias HV nMOS. Plot dB(I(VD)/I(VG)) for short-circuit current gain.
+.include ..\ihp_sg13g2_mos_ac.lib
+.temp 27
+VD d 0 0
+VG g 0 AC 1
+X1 d g 0 0 sg13_hv_nmos_ac
+.ac dec 10 1Meg 100G
+.options threads=6
+.end

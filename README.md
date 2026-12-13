@@ -6,7 +6,7 @@ Community LTspice ports of SKY130A, GF180MCU-D, and IHP SG13G2. Download the ZIP
 | --- | --- | --- |
 | SKY130A | [Download ZIP](downloads/sky130.zip?raw=true) | Deterministic device corners, primitive symbols, and HD/HVL transistor-level standard cells. [Coverage and validation](sky130/README.md) |
 | GF180MCU-D | [Download ZIP](downloads/gf180.zip?raw=true) | Deterministic device corners, primitive symbols, and 7-track and 9-track 5 V standard cells. [Coverage and validation](gf180/README.md) |
-| IHP SG13G2 | [Download preview ZIP](downloads/ihpsg13.zip?raw=true) | Netlists for HBTs, diodes, passives, MOS capacitors, and an experimental varactor. MOSFETs and MOS ESD clamps are still in development. [Coverage and validation](ihpsg13/README.md) |
+| IHP SG13G2 | [Download preview ZIP](downloads/ihpsg13.zip?raw=true) | 38 device subcircuits and 84 [standard cells](ihpsg13/README.md#standard-cells) with explicit supplies and a native logic approximation. [Coverage and validation](ihpsg13/README.md) |
 
 ## Install on Windows
 
@@ -18,11 +18,13 @@ Community LTspice ports of SKY130A, GF180MCU-D, and IHP SG13G2. Download the ZIP
 | --- | --- |
 | SKY130A | `lib\sub\sky130\examples\inverter_tt.net` |
 | GF180MCU-D | `lib\sub\gf180\examples\inverter_tt.net` |
-| IHP SG13G2 | `lib\sub\ihp-sg13g2\examples\hbt_bias.cir` |
+| IHP SG13G2 | `lib\sub\ihp-sg13g2\examples\logic_divider.cir` |
+
+**IHP users** can open `IHP-USAGE.md` in the ZIP or read the [usage and convergence guide](ihpsg13/USAGE.md). For logic, load only the standard-cell library. For individual MOSFETs, choose the direct library for DC, AC and noise or the simplified QS library for switching. Both MOS libraries define the same four transistor names.
 
 ### Use in your own schematics
 
-Press **F2** and browse to the `sky130` or `gf180` component folder. If it doesn't appear, add the full path to the installed `lib\sym` folder under **Settings → Search Paths → Symbol Search Paths**.
+Press **F2** and browse to the `sky130`, `gf180` or `ihp-sg13g2` component folder. If it doesn't appear, add the full path to the installed `lib\sym` folder under **Settings → Search Paths → Symbol Search Paths**.
 
 Add a SPICE directive for each library your circuit uses, with one corner section per library. The following typical-corner directives use full paths. Substitute the path to your LTspice User Files folder.
 
@@ -36,11 +38,12 @@ Add a SPICE directive for each library your circuit uses, with one corner sectio
 
 * IHP SG13G2 preview
 .lib "C:\Users\<you>\Documents\LTspice\lib\sub\ihp-sg13g2\ihp_sg13g2.lib" tt
+.lib "C:\Users\<you>\Documents\LTspice\lib\sub\ihp-sg13g2\ihp_sg13g2_mos.lib" tt
 .lib "C:\Users\<you>\Documents\LTspice\lib\sub\ihp-sg13g2\ihp_sg13g2_passives.lib" typ
 .lib "C:\Users\<you>\Documents\LTspice\lib\sub\ihp-sg13g2\ihp_sg13g2_moscaps.lib" typ
 ```
 
-For standard cells, add an `.include` for the matching deck under the PDK's `stdcells` folder as well. SKY130 uses numerical micrometres and square micrometres for geometry. GF180 and IHP use SI units.
+For SKY130 and GF180 standard cells, add an `.include` for the matching deck under the PDK's `stdcells` folder. IHP logic can run on its own with `.lib "ihp-sg13g2\stdcells\sg13g2_logic.lib" tt`. Try `logic_divider.cir` in the IHP examples. SKY130 uses numerical micrometres and square micrometres for geometry. GF180 and IHP use SI units.
 
 ## Repository and packaging
 

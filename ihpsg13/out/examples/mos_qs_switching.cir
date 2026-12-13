@@ -1,0 +1,15 @@
+* LV inverter with 50 fF load
+.lib "../ihp_sg13g2_mos_qs.lib" tt
+.options plotwinsize=0
+.temp 27
+VDD vdd 0 1.5
+VIN in 0 PULSE(0 1.5 1n 2n 2n 2n 10n)
+XN out in 0 0 sg13_lv_nmos l=0.13u w=1u
+XP out in vdd vdd sg13_lv_pmos l=0.13u w=2u
+Rload out 0 1G
+Cload out 0 50f
+.ic V(out)=1.499999
+.options method=gear reltol=1e-4 abstol=1e-13 vntol=1e-6
+.tran 10p 9n 0 10p
+.options threads=6
+.end

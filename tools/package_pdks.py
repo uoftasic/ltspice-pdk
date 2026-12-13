@@ -32,12 +32,16 @@ def package_files(project, name, libraries, model_dirs):
         files[f"lib/sym/{name}/{relative.as_posix()}"] = file
 
     for file in (out / "examples").iterdir():
+        if project == "ihpsg13" and file.stem.startswith(("mos_qs_inverter", "mos_ac_", "mos_auto")):
+            continue  # Separate research libraries and Python-driven examples.
         if file.suffix.lower() in (".net", ".cir"):
             files[f"{models}/examples/{file.name}"] = file
 
     files[f"{models}/LICENSE.txt"] = ROOT / "licenses" / "Apache-2.0.txt"
     files[f"{models}/NOTICE.txt"] = ROOT / "licenses" / f"{name}.txt"
     files["INSTALL.txt"] = ROOT / "tools" / "INSTALL.txt"
+    if project == "ihpsg13":
+        files["IHP-USAGE.md"] = ROOT / project / "USAGE.md"
     return files
 
 
@@ -68,7 +72,7 @@ def write_package(archive, files):
     print(f"{archive.relative_to(ROOT)} ({len(files)} files)")
 
 
-def main():
+def main(only=None):
     packages = (
         ("sky130", "sky130", "sky130.zip", (
             "sky130_ltspice.lib", "sky130_passives.lib",
@@ -78,11 +82,14 @@ def main():
          ("gf180_ltspice.lib", "gf180_fullnoise.lib"),
          ("models", "stdcells")),
         ("ihpsg13", "ihp-sg13g2", "ihpsg13.zip", (
-            "ihp_sg13g2.lib", "ihp_sg13g2_passives.lib", "ihp_sg13g2_moscaps.lib",
-        ), ("models",)),
+            "ihp_sg13g2.lib", "ihp_sg13g2_passives.lib", "ihp_sg13g2_moscaps.lib", "ihp_sg13g2_mos.lib",
+            "ihp_sg13g2_mos_qs.lib",
+        ), ("models", "stdcells")),
     )
     DOWNLOADS.mkdir(exist_ok=True)
     for project, name, archive, libraries, model_dirs in packages:
+        if only and project != only:
+            continue
         files = package_files(project, name, libraries, model_dirs)
         write_package(DOWNLOADS / archive, files)
 

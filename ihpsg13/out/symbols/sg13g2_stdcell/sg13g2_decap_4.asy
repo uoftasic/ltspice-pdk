@@ -1,0 +1,15 @@
+Version 4
+SymbolType CELL
+RECTANGLE Normal 0 0 160 64
+WINDOW 0 168 -16 Left 1
+WINDOW 3 80 104 Center 1
+TEXT 80 32 Center 1 DECAP
+SYMATTR Value sg13g2_decap_4
+SYMATTR Prefix X
+SYMATTR Description IHP sg13g2_decap_4. Use .lib ihp-sg13g2/stdcells/sg13g2_logic.lib tt. Connect VDD and VSS.
+PIN 80 0 TOP 8
+PINATTR PinName VDD
+PINATTR SpiceOrder 1
+PIN 80 64 BOTTOM 8
+PINATTR PinName VSS
+PINATTR SpiceOrder 2

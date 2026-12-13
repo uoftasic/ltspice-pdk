@@ -13,10 +13,10 @@ from va_compile import evaluate
 
 
 class PSP:
-    def __init__(self, device: str, section: str = "mos_tt"):
+    def __init__(self, device: str, section: str = "mos_tt", *, spectra=False):
         self.device = device
         self.polarity = 1 if device.endswith("nmos") else -1
-        self.model, self.wrapper, self.deck_params = compile_device(device, section)
+        self.model, self.wrapper, self.deck_params = compile_device(device, section, spectra=spectra)
         self.term = self.model.terminal_currents()
         self.find = self.model.node_map()
         self.probes = {n.val for n in self.model.graph.nodes if n.op == "v"} | {"D", "G", "S", "B", "GP"}

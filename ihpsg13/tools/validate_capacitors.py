@@ -130,6 +130,12 @@ def report(rows):
 
 
 def main(argv):
+    if "--rescore" in argv:
+        global run_ltspice, run_ngspice
+        from sim import read_raw
+        def cached(deck_text, out, name):
+            return read_raw((out / f"{name}.raw").read_bytes())
+        run_ltspice = run_ngspice = cached
     quick = "--quick" in argv
     only = [a for a in argv if not a.startswith("--")]
     rows = []
