@@ -1,0 +1,11 @@
+* IHP SG13G2 divide by four. Plot V(clk), V(half) and V(quarter).
+.lib "../stdcells/sg13g2_logic.lib" tt
+VDD rail 0 1.5
+Vreset reset_b 0 PWL(0 0 1n 0 1.05n 1.5)
+Vclk clk 0 PULSE(0 1.5 2n 50p 50p 950p 2n)
+Xfirst half half_b clk half_b reset_b rail 0 sg13g2_dfrbp_1
+Xsecond quarter quarter_b half quarter_b reset_b rail 0 sg13g2_dfrbp_1
+Chalf half 0 5f
+Cquarter quarter 0 5f
+.tran 10p 34n 0 10p
+.end

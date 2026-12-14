@@ -1,0 +1,10 @@
+* sg13_lv_nmos ac sweep. Plot -im(I(VG))/(2*pi*frequency) for Cgg.
+.lib "../ihp_sg13g2_mos.lib" tt
+.temp 27
+.options reltol=1e-6 abstol=1e-15 vntol=1e-8
+.step param k list 1 2 3
+VG g 0 DC {1.5*(0.4+k*0.15)} AC 1
+VD d 0 1.5
+X1 d g 0 0 sg13_lv_nmos l=1u w=1u
+.ac dec 10 1Meg 100G
+.end

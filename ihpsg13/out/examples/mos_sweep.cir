@@ -1,0 +1,9 @@
+* IHP SG13G2 LV nMOS transfer sweep. Plot -I(VD).
+.lib "../ihp_sg13g2_mos.lib" tt
+.temp 27
+.step param width list 0.5u 1u 2u
+VG g 0 0
+VD d 0 1.5
+X1 d g 0 0 sg13_lv_nmos l=0.13u w={width} ng=1 m=1
+.dc VG 0 1.5 0.01
+.end

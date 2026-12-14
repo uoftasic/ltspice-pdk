@@ -3,6 +3,9 @@
   out/ihp_sg13g2.lib            sections tt ss ff sf fs  (HBTs, pnpMPA, diodes/ESD/Schottky, varactor)
   out/ihp_sg13g2_passives.lib   sections typ bcs wcs     (resistors, MIM, MOM, taps, parasitics)
   out/ihp_sg13g2_moscaps.lib    section typ              (fitted nMOS and pMOS capacitors)
+  out/ihp_sg13g2_mos.lib        sections tt ss ff sf fs  (PSP MOSFETs and clamps)
+  out/ihp_sg13g2_mos_qs.lib     sections tt ss ff sf fs  (simplified switching alternative)
+  out/stdcells/*.lib            native logic corners and original PSP cell connections
   out/models/*.lib              corner-independent device files
   out/models/MANIFEST.json      SHA-256 of every PDK source and output
   out/convert_log.md            every translation decision
@@ -78,6 +81,11 @@ def passive_lib(families: list[str]) -> list[str]:
 
 
 def main(argv):
+    import build_mos
+    import build_psp
+    import build_symbols
+    import build_stdcells
+    import symbol_gallery
     import convert_capacitors
     import convert_diodes
     import convert_hbt
@@ -95,9 +103,20 @@ def main(argv):
     outputs.append(write(OUT / "ihp_sg13g2.lib", active_lib(list(active))))
     outputs.append(write(OUT / "ihp_sg13g2_passives.lib", passive_lib(list(passive))))
     outputs.append(convert_moscap.build(log))
+    outputs.append(build_mos.build())
+    outputs.append(build_psp.build())
+    outputs.extend(build_symbols.build())
+    outputs.extend(build_stdcells.build())
+    symbol_gallery.main()
+    log.add("Standard cells", "Original explicit-supply SPICE connectivity plus a native switching "
+            "approximation fitted per geometry and corner. Select just one cell deck.")
+    log.add("MOS", "Quasi-static PSP with terminal charges and uncorrelated noise. "
+            "The MOS clamps short gate, source and bulk to VSS.")
     (OUT / "convert_log.md").write_text(log.render(), encoding="utf-8", newline="\n")
     sources = sorted(MODELS.glob("*.lib")) + sorted(VA.rglob("*.va")) + sorted(VA.rglob("*.include"))
     sources.append(convert_moscap.RELEASE_FIT)
+    sources.extend([build_stdcells.SOURCE, build_stdcells.FIT])
+    sources.extend(sorted(build_stdcells.SOURCE_DIR.glob("*.sym")))
     manifest(LIBDIR / "MANIFEST.json", sources, outputs + [OUT / "convert_log.md"])
     print("built:", ", ".join(str(p.relative_to(OUT)) for p in outputs))
 

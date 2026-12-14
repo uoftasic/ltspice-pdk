@@ -1,0 +1,122 @@
+{
+  "device": "sg13_lv_nmos",
+  "pdk_commit": "e73adb4045731ddec21634146d536380057f6a26",
+  "bins": [
+    {
+      "length_bounds_um": [
+        0.12999870000000002,
+        0.5528756384183772
+      ],
+      "device": "sg13_lv_nmos",
+      "pdk_commit": "e73adb4045731ddec21634146d536380057f6a26",
+      "reference_method": "ramp",
+      "opt_evaluations": 41,
+      "training_geometries": 7,
+      "held_out_geometries": 14,
+      "held_out_geometries_over_3_pct": 14,
+      "held_out_current_relative_p95": 0.45220375873721497,
+      "held_out_current_relative_max": 1.0019915951242897,
+      "model_card": [
+        ".model fit nmos level=54 version=4.6.1",
+        "+ toxe=2.25n",
+        "+ vth0=0.286789965155",
+        "+ nfactor=2.04736488491",
+        "+ voff=-0.151413426505",
+        "+ dvt0=1.94035314141e-11",
+        "+ dvt1=0.0829629792088",
+        "+ k3=12",
+        "+ w0=4.96560124889e-07",
+        "+ eta0=0.000874142786567",
+        "+ dsub=1.98963844759",
+        "+ u0=0.022249582877",
+        "+ ua=1.001663099e-11",
+        "+ ub=1.00020298863e-21",
+        "+ vsat=85626.3948194",
+        "+ lint=2.67681586784e-08",
+        "+ wint=-2.2594743879e-08",
+        "+ rdsw=400.334068568",
+        "+ pclm=0.030000000002",
+        "+ pdiblc1=0.00100000000126",
+        "+ pdiblc2=0.0503625410151"
+      ]
+    },
+    {
+      "length_bounds_um": [
+        0.5528756384183772,
+        2.3513425253985467
+      ],
+      "device": "sg13_lv_nmos",
+      "pdk_commit": "e73adb4045731ddec21634146d536380057f6a26",
+      "reference_method": "ramp",
+      "opt_evaluations": 39,
+      "training_geometries": 10,
+      "held_out_geometries": 18,
+      "held_out_geometries_over_3_pct": 18,
+      "held_out_current_relative_p95": 0.14897198696636926,
+      "held_out_current_relative_max": 0.38990753212929774,
+      "model_card": [
+        ".model fit nmos level=54 version=4.6.1",
+        "+ toxe=2.25n",
+        "+ vth0=0.244077190307",
+        "+ nfactor=1.03013269301",
+        "+ voff=-0.133681734422",
+        "+ dvt0=1.36223539919",
+        "+ dvt1=1.45744174965",
+        "+ k3=12",
+        "+ w0=1e-06",
+        "+ eta0=0.490111078935",
+        "+ dsub=1.97755239792",
+        "+ u0=0.0344116510521",
+        "+ ua=1.70495661179e-10",
+        "+ ub=5.18515674334e-19",
+        "+ vsat=113020.422677",
+        "+ lint=-1.49999999987e-08",
+        "+ wint=-1.62393735679e-09",
+        "+ rdsw=1.00000105727",
+        "+ pclm=0.0300000000223",
+        "+ pdiblc1=0.0010000001363",
+        "+ pdiblc2=0.023430497506"
+      ]
+    },
+    {
+      "length_bounds_um": [
+        2.3513425253985467,
+        10.0001
+      ],
+      "device": "sg13_lv_nmos",
+      "pdk_commit": "e73adb4045731ddec21634146d536380057f6a26",
+      "reference_method": "ramp",
+      "opt_evaluations": 43,
+      "training_geometries": 5,
+      "held_out_geometries": 9,
+      "held_out_geometries_over_3_pct": 9,
+      "held_out_current_relative_p95": 0.1398454792916944,
+      "held_out_current_relative_max": 0.4150820203027954,
+      "model_card": [
+        ".model fit nmos level=54 version=4.6.1",
+        "+ toxe=2.25n",
+        "+ vth0=0.208752215619",
+        "+ nfactor=0.546644790008",
+        "+ voff=-0.134041040896",
+        "+ dvt0=11.8434794034",
+        "+ dvt1=0.0500000001556",
+        "+ k3=12",
+        "+ w0=9.99999999996e-07",
+        "+ eta0=0.141198204708",
+        "+ dsub=0.400767027079",
+        "+ u0=0.03209273638",
+        "+ ua=3.79993474784e-11",
+        "+ ub=5.99771596918e-19",
+        "+ vsat=48844.9197361",
+        "+ lint=3.49999930385e-08",
+        "+ wint=1.92277226934e-09",
+        "+ rdsw=19.6545000979",
+        "+ pclm=0.0300000000244",
+        "+ pdiblc1=0.275439343929",
+        "+ pdiblc2=0.0111880282685"
+      ]
+    }
+  ],
+  "held_out_geometries_over_3_pct": 41,
+  "held_out_current_relative_max": 1.0019915951242897
+}

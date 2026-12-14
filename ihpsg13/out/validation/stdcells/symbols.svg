@@ -1,0 +1,1454 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1048" height="2920" viewBox="0 0 1048 2920" font-family="Arial,sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="32" y="39" font-size="23" font-weight="bold" fill="#16334b">IHP SG13G2  /  LTspice standard cells</text>
+<text x="32" y="65" fill="#47637b" font-size="14">49 families   &#183;   84 cells   &#183;   Teal dots mark schematic pins   &#183;   Supply pins are explicit</text>
+<text x="146" y="106" font-size="13" font-weight="bold" fill="#126e6c" text-anchor="middle">A21O</text>
+<g transform="translate(66.0 169.0)" stroke="#16334b" fill="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M80 0L80 10"/>
+<text x="84" y="7" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VDD</text>
+<path d="M80 128L80 118"/>
+<text x="84" y="127" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VSS</text>
+<path d="M16 32L40 32"/>
+<path d="M16 64L40 64"/>
+<path d="M84 40L90 40"/>
+<path d="M84 88L90 88"/>
+<path d="M40 24L48 24"/>
+<path d="M40 24L40 72"/>
+<path d="M40 72L48 72"/>
+<path d="M16 96L72 96"/>
+<path d="M70 48L88 48"/>
+<path d="M126 64L144 64"/>
+<path d="M72 80L72 96"/>
+<path d="M72 80L88 80"/>
+<path d="M84 88 A45.0 45.0 0 0 0 84 40"/>
+<path d="M46 72 A24.0 24.0 0 0 0 46 24"/>
+<path d="M126 64 A44.5 44.5 0 0 0 90 40"/>
+<path d="M90 88 A44.5 44.5 0 0 0 126 64"/>
+<path d="M0 32L16 32"/>
+<text x="4" y="27" text-anchor="start" font-size="10" stroke="none" fill="#25425b">A1</text>
+<path d="M0 64L16 64"/>
+<text x="4" y="59" text-anchor="start" font-size="10" stroke="none" fill="#25425b">A2</text>
+<path d="M0 96L16 96"/>
+<text x="4" y="91" text-anchor="start" font-size="10" stroke="none" fill="#25425b">B1</text>
+<path d="M144 64L150 64"/>
+<path d="M150 64L150 32"/>
+<path d="M150 32L160 32"/>
+<text x="157" y="27" text-anchor="end" font-size="10" stroke="none" fill="#25425b">X</text>
+<circle cx="160" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="64" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="96" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="0" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="128" r="2.2" fill="#00867c" stroke="none"/>
+</g>
+<text x="398" y="106" font-size="13" font-weight="bold" fill="#126e6c" text-anchor="middle">A21OI</text>
+<g transform="translate(318.0 169.0)" stroke="#16334b" fill="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M80 0L80 10"/>
+<text x="84" y="7" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VDD</text>
+<path d="M80 128L80 118"/>
+<text x="84" y="127" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VSS</text>
+<path d="M16 32L40 32"/>
+<path d="M16 64L40 64"/>
+<path d="M84 40L90 40"/>
+<path d="M84 88L90 88"/>
+<path d="M40 24L48 24"/>
+<path d="M40 24L40 72"/>
+<path d="M40 72L48 72"/>
+<path d="M16 96L72 96"/>
+<path d="M70 48L88 48"/>
+<path d="M72 80L72 96"/>
+<path d="M72 80L88 80"/>
+<path d="M134 64L144 64"/>
+<path d="M84 88 A45.0 45.0 0 0 0 84 40"/>
+<path d="M46 72 A24.0 24.0 0 0 0 46 24"/>
+<path d="M126 64 A44.5 44.5 0 0 0 90 40"/>
+<path d="M90 88 A44.5 44.5 0 0 0 126 64"/>
+<ellipse cx="130.0" cy="64.0" rx="4.0" ry="4.0"/>
+<path d="M0 32L16 32"/>
+<text x="4" y="27" text-anchor="start" font-size="10" stroke="none" fill="#25425b">A1</text>
+<path d="M0 64L16 64"/>
+<text x="4" y="59" text-anchor="start" font-size="10" stroke="none" fill="#25425b">A2</text>
+<path d="M0 96L16 96"/>
+<text x="4" y="91" text-anchor="start" font-size="10" stroke="none" fill="#25425b">B1</text>
+<path d="M144 64L150 64"/>
+<path d="M150 64L150 32"/>
+<path d="M150 32L160 32"/>
+<text x="157" y="27" text-anchor="end" font-size="10" stroke="none" fill="#25425b">Y</text>
+<circle cx="160" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="64" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="96" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="0" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="128" r="2.2" fill="#00867c" stroke="none"/>
+</g>
+<text x="650" y="106" font-size="13" font-weight="bold" fill="#126e6c" text-anchor="middle">A221OI</text>
+<g transform="translate(570.0 137.0)" stroke="#16334b" fill="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M80 0L80 10"/>
+<text x="84" y="7" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VDD</text>
+<path d="M80 192L80 182"/>
+<text x="84" y="191" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VSS</text>
+<path d="M16 32L40 32"/>
+<path d="M16 64L40 64"/>
+<path d="M84 72L90 72"/>
+<path d="M84 120L90 120"/>
+<path d="M40 24L48 24"/>
+<path d="M40 24L40 72"/>
+<path d="M40 72L48 72"/>
+<path d="M16 96L40 96"/>
+<path d="M16 128L40 128"/>
+<path d="M40 88L48 88"/>
+<path d="M40 88L40 136"/>
+<path d="M40 136L48 136"/>
+<path d="M70 48L74 48"/>
+<path d="M74 48L74 80"/>
+<path d="M74 80L88 80"/>
+<path d="M16 160L80 160"/>
+<path d="M80 112L80 160"/>
+<path d="M80 112L88 112"/>
+<path d="M70 112L74 112"/>
+<path d="M74 96L74 112"/>
+<path d="M74 96L91 96"/>
+<path d="M134 96L144 96"/>
+<path d="M84 120 A45.0 45.0 0 0 0 84 72"/>
+<path d="M46 72 A24.0 24.0 0 0 0 46 24"/>
+<path d="M126 96 A44.5 44.5 0 0 0 90 72"/>
+<path d="M90 120 A44.5 44.5 0 0 0 126 96"/>
+<path d="M46 136 A24.0 24.0 0 0 0 46 88"/>
+<ellipse cx="130.0" cy="96.0" rx="4.0" ry="4.0"/>
+<path d="M0 32L16 32"/>
+<text x="4" y="27" text-anchor="start" font-size="10" stroke="none" fill="#25425b">A1</text>
+<path d="M0 64L16 64"/>
+<text x="4" y="59" text-anchor="start" font-size="10" stroke="none" fill="#25425b">A2</text>
+<path d="M0 96L16 96"/>
+<text x="4" y="91" text-anchor="start" font-size="10" stroke="none" fill="#25425b">B1</text>
+<path d="M0 128L16 128"/>
+<text x="4" y="123" text-anchor="start" font-size="10" stroke="none" fill="#25425b">B2</text>
+<path d="M0 160L16 160"/>
+<text x="4" y="155" text-anchor="start" font-size="10" stroke="none" fill="#25425b">C1</text>
+<path d="M144 96L150 96"/>
+<path d="M150 96L150 32"/>
+<path d="M150 32L160 32"/>
+<text x="157" y="27" text-anchor="end" font-size="10" stroke="none" fill="#25425b">Y</text>
+<circle cx="160" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="64" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="96" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="128" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="160" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="0" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="192" r="2.2" fill="#00867c" stroke="none"/>
+</g>
+<text x="902" y="106" font-size="13" font-weight="bold" fill="#126e6c" text-anchor="middle">A22OI</text>
+<g transform="translate(822.0 153.0)" stroke="#16334b" fill="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M80 0L80 10"/>
+<text x="84" y="7" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VDD</text>
+<path d="M80 160L80 150"/>
+<text x="84" y="159" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VSS</text>
+<path d="M16 32L40 32"/>
+<path d="M16 64L40 64"/>
+<path d="M134 80L144 80"/>
+<path d="M84 56L90 56"/>
+<path d="M84 104L90 104"/>
+<path d="M40 24L52 24"/>
+<path d="M40 24L40 72"/>
+<path d="M40 72L52 72"/>
+<path d="M16 96L40 96"/>
+<path d="M16 128L40 128"/>
+<path d="M40 88L52 88"/>
+<path d="M40 88L40 136"/>
+<path d="M40 136L52 136"/>
+<path d="M76 48L80 48"/>
+<path d="M80 48L80 64"/>
+<path d="M80 64L88 64"/>
+<path d="M76 112L80 112"/>
+<path d="M80 96L80 112"/>
+<path d="M80 96L88 96"/>
+<ellipse cx="130.0" cy="80.0" rx="4.0" ry="4.0"/>
+<path d="M84 104 A45.0 45.0 0 0 0 84 56"/>
+<path d="M52 72 A24.0 24.0 0 0 0 52 24"/>
+<path d="M126 80 A44.5 44.5 0 0 0 90 56"/>
+<path d="M90 104 A44.5 44.5 0 0 0 126 80"/>
+<path d="M52 136 A24.0 24.0 0 0 0 52 88"/>
+<path d="M0 32L16 32"/>
+<text x="4" y="27" text-anchor="start" font-size="10" stroke="none" fill="#25425b">A1</text>
+<path d="M0 64L16 64"/>
+<text x="4" y="59" text-anchor="start" font-size="10" stroke="none" fill="#25425b">A2</text>
+<path d="M0 96L16 96"/>
+<text x="4" y="91" text-anchor="start" font-size="10" stroke="none" fill="#25425b">B1</text>
+<path d="M0 128L16 128"/>
+<text x="4" y="123" text-anchor="start" font-size="10" stroke="none" fill="#25425b">B2</text>
+<path d="M144 80L150 80"/>
+<path d="M150 80L150 32"/>
+<path d="M150 32L160 32"/>
+<text x="157" y="27" text-anchor="end" font-size="10" stroke="none" fill="#25425b">Y</text>
+<circle cx="160" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="64" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="96" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="128" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="0" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="160" r="2.2" fill="#00867c" stroke="none"/>
+</g>
+<path d="M24 358H1024" stroke="#cddce2"/>
+<text x="146" y="376" font-size="13" font-weight="bold" fill="#126e6c" text-anchor="middle">AND2</text>
+<g transform="translate(146.0 471.0)" stroke="#16334b" fill="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M-48 -16L-24 -16"/>
+<path d="M-48 16L-24 16"/>
+<path d="M-24 -24L-24 24"/>
+<path d="M-24 24L4 24"/>
+<path d="M-24 -24L4 -24"/>
+<path d="M28 0L48 0"/>
+<path d="M4 24 A24.0 24.0 0 0 0 4 -24"/>
+<text x="-45" y="-20" text-anchor="start" font-size="9" stroke="none" fill="#25425b">A</text>
+<text x="-45" y="12" text-anchor="start" font-size="9" stroke="none" fill="#25425b">B</text>
+<text x="45" y="-4" text-anchor="end" font-size="9" stroke="none" fill="#25425b">X</text>
+<path d="M-16 -48L-16 -38"/>
+<text x="-12" y="-41" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VDD</text>
+<path d="M-16 48L-16 38"/>
+<text x="-12" y="47" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VSS</text>
+<circle cx="48" cy="0" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-48" cy="-16" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-48" cy="16" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-16" cy="-48" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-16" cy="48" r="2.2" fill="#00867c" stroke="none"/>
+</g>
+<text x="398" y="376" font-size="13" font-weight="bold" fill="#126e6c" text-anchor="middle">AND3</text>
+<g transform="translate(398.0 471.0)" stroke="#16334b" fill="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M-48 -32L-32 -32"/>
+<path d="M-48 0L-24 0"/>
+<path d="M-24 -24L-24 24"/>
+<path d="M-24 24L4 24"/>
+<path d="M-24 -24L4 -24"/>
+<path d="M28 0L48 0"/>
+<path d="M-48 32L-32 32"/>
+<path d="M-32 16L-32 32"/>
+<path d="M-32 16L-24 16"/>
+<path d="M-32 -32L-32 -16"/>
+<path d="M-32 -16L-24 -16"/>
+<path d="M4 24 A24.0 24.0 0 0 0 4 -24"/>
+<text x="-45" y="-36" text-anchor="start" font-size="9" stroke="none" fill="#25425b">A</text>
+<text x="-45" y="-4" text-anchor="start" font-size="9" stroke="none" fill="#25425b">B</text>
+<text x="-45" y="28" text-anchor="start" font-size="9" stroke="none" fill="#25425b">C</text>
+<text x="45" y="-4" text-anchor="end" font-size="9" stroke="none" fill="#25425b">X</text>
+<path d="M-32 -48L-32 -38"/>
+<text x="-28" y="-41" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VDD</text>
+<path d="M-32 48L-32 38"/>
+<text x="-28" y="47" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VSS</text>
+<circle cx="48" cy="0" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-48" cy="-32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-48" cy="0" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-48" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-32" cy="-48" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-32" cy="48" r="2.2" fill="#00867c" stroke="none"/>
+</g>
+<text x="650" y="376" font-size="13" font-weight="bold" fill="#126e6c" text-anchor="middle">AND4</text>
+<g transform="translate(650.0 471.0)" stroke="#16334b" fill="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M-48 -48L-32 -48"/>
+<path d="M-48 -16L-36 -16"/>
+<path d="M-24 -24L-24 24"/>
+<path d="M-24 24L4 24"/>
+<path d="M-24 -24L4 -24"/>
+<path d="M28 0L48 0"/>
+<path d="M-48 48L-32 48"/>
+<path d="M-32 20L-32 48"/>
+<path d="M-32 20L-24 20"/>
+<path d="M-32 -48L-32 -20"/>
+<path d="M-32 -20L-24 -20"/>
+<path d="M-48 16L-36 16"/>
+<path d="M-36 8L-36 16"/>
+<path d="M-36 8L-24 8"/>
+<path d="M-36 -16L-36 -8"/>
+<path d="M-36 -8L-24 -8"/>
+<path d="M4 24 A24.0 24.0 0 0 0 4 -24"/>
+<text x="-45" y="-52" text-anchor="start" font-size="9" stroke="none" fill="#25425b">A</text>
+<text x="-45" y="-20" text-anchor="start" font-size="9" stroke="none" fill="#25425b">B</text>
+<text x="-45" y="12" text-anchor="start" font-size="9" stroke="none" fill="#25425b">C</text>
+<text x="-45" y="44" text-anchor="start" font-size="9" stroke="none" fill="#25425b">D</text>
+<text x="45" y="-4" text-anchor="end" font-size="9" stroke="none" fill="#25425b">X</text>
+<path d="M-32 -64L-32 -54"/>
+<text x="-28" y="-57" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VDD</text>
+<path d="M-32 64L-32 54"/>
+<text x="-28" y="63" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VSS</text>
+<circle cx="48" cy="0" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-48" cy="-48" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-48" cy="-16" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-48" cy="16" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-48" cy="48" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-32" cy="-64" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-32" cy="64" r="2.2" fill="#00867c" stroke="none"/>
+</g>
+<text x="902" y="376" font-size="13" font-weight="bold" fill="#126e6c" text-anchor="middle">ANTENNANP</text>
+<g transform="translate(862.0 439.0)" stroke="#16334b" fill="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M80 0L80 10"/>
+<text x="84" y="7" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VDD</text>
+<path d="M80 64L80 54"/>
+<text x="84" y="63" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VSS</text>
+<path d="M0 32L80 32"/>
+<text x="5" y="26" text-anchor="start" font-size="10" stroke="none" fill="#25425b">A</text>
+<path d="M80 14L80 24"/>
+<path d="M72 24L88 24"/>
+<path d="M88 24L80 14"/>
+<path d="M80 14L72 24"/>
+<path d="M72 14L88 14"/>
+<path d="M80 36L80 46"/>
+<path d="M72 46L88 46"/>
+<path d="M88 46L80 36"/>
+<path d="M80 36L72 46"/>
+<path d="M72 36L88 36"/>
+<path d="M80 10L80 14"/>
+<path d="M80 24L80 36"/>
+<path d="M80 46L80 54"/>
+<ellipse cx="80.0" cy="32.0" rx="2.0" ry="2.0"/>
+<circle cx="0" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="0" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="64" r="2.2" fill="#00867c" stroke="none"/>
+</g>
+<path d="M24 564H1024" stroke="#cddce2"/>
+<text x="146" y="582" font-size="13" font-weight="bold" fill="#126e6c" text-anchor="middle">BUF</text>
+<g transform="translate(146.0 648.0)" stroke="#16334b" fill="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M-16 -16L-16 16"/>
+<path d="M-16 -16L16 0"/>
+<path d="M-16 16L16 0"/>
+<path d="M16 0L32 0"/>
+<path d="M-32 0L-16 0"/>
+<text x="-29" y="-4" text-anchor="start" font-size="9" stroke="none" fill="#25425b">A</text>
+<text x="29" y="-4" text-anchor="end" font-size="9" stroke="none" fill="#25425b">X</text>
+<path d="M-16 -32L-16 -22"/>
+<text x="-12" y="-25" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VDD</text>
+<path d="M-16 32L-16 22"/>
+<text x="-12" y="31" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VSS</text>
+<circle cx="32" cy="0" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-32" cy="0" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-16" cy="-32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-16" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+</g>
+<text x="398" y="582" font-size="13" font-weight="bold" fill="#126e6c" text-anchor="middle">DECAP</text>
+<g transform="translate(318.0 616.0)" stroke="#16334b" fill="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M80 0L80 10"/>
+<text x="84" y="7" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VDD</text>
+<path d="M80 64L80 54"/>
+<text x="84" y="63" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VSS</text>
+<path d="M80 10L80 28"/>
+<path d="M55 28L105 28"/>
+<path d="M80 54L80 36"/>
+<path d="M55 36L105 36"/>
+<circle cx="80" cy="0" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="64" r="2.2" fill="#00867c" stroke="none"/>
+</g>
+<text x="650" y="582" font-size="13" font-weight="bold" fill="#126e6c" text-anchor="middle">DLYGATE4SD1</text>
+<g transform="translate(570.0 616.0)" stroke="#16334b" fill="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M80 0L80 10"/>
+<text x="84" y="7" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VDD</text>
+<path d="M80 64L80 54"/>
+<text x="84" y="63" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VSS</text>
+<path d="M64 16L64 48"/>
+<path d="M64 16L96 32"/>
+<path d="M64 48L96 32"/>
+<path d="M96 32L112 32"/>
+<path d="M48 32L64 32"/>
+<path d="M66 40L72 40"/>
+<path d="M72 36L72 40"/>
+<path d="M72 36L78 36"/>
+<path d="M70 32L76 32"/>
+<path d="M76 28L76 32"/>
+<path d="M76 28L82 28"/>
+<path d="M0 32L48 32"/>
+<text x="4" y="27" text-anchor="start" font-size="10" stroke="none" fill="#25425b">A</text>
+<path d="M112 32L128 32"/>
+<path d="M128 32L160 32"/>
+<text x="157" y="27" text-anchor="end" font-size="10" stroke="none" fill="#25425b">X</text>
+<circle cx="160" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="0" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="64" r="2.2" fill="#00867c" stroke="none"/>
+</g>
+<text x="902" y="582" font-size="13" font-weight="bold" fill="#126e6c" text-anchor="middle">DLYGATE4SD2</text>
+<g transform="translate(822.0 616.0)" stroke="#16334b" fill="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M80 0L80 10"/>
+<text x="84" y="7" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VDD</text>
+<path d="M80 64L80 54"/>
+<text x="84" y="63" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VSS</text>
+<path d="M64 16L64 48"/>
+<path d="M64 16L96 32"/>
+<path d="M64 48L96 32"/>
+<path d="M96 32L112 32"/>
+<path d="M48 32L64 32"/>
+<path d="M66 40L72 40"/>
+<path d="M72 36L72 40"/>
+<path d="M72 36L78 36"/>
+<path d="M70 32L76 32"/>
+<path d="M76 28L76 32"/>
+<path d="M76 28L82 28"/>
+<path d="M0 32L48 32"/>
+<text x="4" y="27" text-anchor="start" font-size="10" stroke="none" fill="#25425b">A</text>
+<path d="M112 32L128 32"/>
+<path d="M128 32L160 32"/>
+<text x="157" y="27" text-anchor="end" font-size="10" stroke="none" fill="#25425b">X</text>
+<circle cx="160" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="0" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="64" r="2.2" fill="#00867c" stroke="none"/>
+</g>
+<path d="M24 712H1024" stroke="#cddce2"/>
+<text x="146" y="730" font-size="13" font-weight="bold" fill="#126e6c" text-anchor="middle">DLYGATE4SD3</text>
+<g transform="translate(66.0 777.0)" stroke="#16334b" fill="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M80 0L80 10"/>
+<text x="84" y="7" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VDD</text>
+<path d="M80 64L80 54"/>
+<text x="84" y="63" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VSS</text>
+<path d="M64 16L64 48"/>
+<path d="M64 16L96 32"/>
+<path d="M64 48L96 32"/>
+<path d="M96 32L112 32"/>
+<path d="M48 32L64 32"/>
+<path d="M66 40L72 40"/>
+<path d="M72 36L72 40"/>
+<path d="M72 36L78 36"/>
+<path d="M70 32L76 32"/>
+<path d="M76 28L76 32"/>
+<path d="M76 28L82 28"/>
+<path d="M0 32L48 32"/>
+<text x="4" y="27" text-anchor="start" font-size="10" stroke="none" fill="#25425b">A</text>
+<path d="M112 32L128 32"/>
+<path d="M128 32L160 32"/>
+<text x="157" y="27" text-anchor="end" font-size="10" stroke="none" fill="#25425b">X</text>
+<circle cx="160" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="0" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="64" r="2.2" fill="#00867c" stroke="none"/>
+</g>
+<text x="398" y="730" font-size="13" font-weight="bold" fill="#126e6c" text-anchor="middle">EBUFN</text>
+<g transform="translate(318.0 761.0)" stroke="#16334b" fill="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M80 0L80 10"/>
+<text x="84" y="7" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VDD</text>
+<path d="M80 96L80 86"/>
+<text x="84" y="95" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VSS</text>
+<path d="M64 16L64 48"/>
+<path d="M64 16L96 32"/>
+<path d="M64 48L96 32"/>
+<path d="M96 32L112 32"/>
+<path d="M48 32L64 32"/>
+<path d="M48 64L80 64"/>
+<path d="M80 48L80 64"/>
+<ellipse cx="80.0" cy="44.0" rx="4.0" ry="4.0"/>
+<path d="M0 32L48 32"/>
+<text x="4" y="27" text-anchor="start" font-size="10" stroke="none" fill="#25425b">A</text>
+<path d="M0 64L48 64"/>
+<text x="4" y="59" text-anchor="start" font-size="10" stroke="none" fill="#25425b">TE_B</text>
+<path d="M112 32L128 32"/>
+<path d="M128 32L160 32"/>
+<text x="157" y="27" text-anchor="end" font-size="10" stroke="none" fill="#25425b">Z</text>
+<circle cx="160" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="64" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="0" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="96" r="2.2" fill="#00867c" stroke="none"/>
+</g>
+<text x="650" y="730" font-size="13" font-weight="bold" fill="#126e6c" text-anchor="middle">EINVN</text>
+<g transform="translate(570.0 761.0)" stroke="#16334b" fill="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M80 0L80 10"/>
+<text x="84" y="7" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VDD</text>
+<path d="M80 96L80 86"/>
+<text x="84" y="95" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VSS</text>
+<path d="M64 16L64 48"/>
+<path d="M64 16L96 32"/>
+<path d="M64 48L96 32"/>
+<path d="M48 32L64 32"/>
+<path d="M48 64L80 64"/>
+<path d="M80 48L80 64"/>
+<path d="M104 32L112 32"/>
+<ellipse cx="80.0" cy="44.0" rx="4.0" ry="4.0"/>
+<ellipse cx="100.0" cy="32.0" rx="4.0" ry="4.0"/>
+<path d="M0 32L48 32"/>
+<text x="4" y="27" text-anchor="start" font-size="10" stroke="none" fill="#25425b">A</text>
+<path d="M0 64L48 64"/>
+<text x="4" y="59" text-anchor="start" font-size="10" stroke="none" fill="#25425b">TE_B</text>
+<path d="M112 32L128 32"/>
+<path d="M128 32L160 32"/>
+<text x="157" y="27" text-anchor="end" font-size="10" stroke="none" fill="#25425b">Z</text>
+<circle cx="160" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="64" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="0" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="96" r="2.2" fill="#00867c" stroke="none"/>
+</g>
+<text x="902" y="730" font-size="13" font-weight="bold" fill="#126e6c" text-anchor="middle">FILL</text>
+<g transform="translate(822.0 777.0)" stroke="#16334b" fill="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M80 0L80 10"/>
+<text x="84" y="7" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VDD</text>
+<path d="M80 64L80 54"/>
+<text x="84" y="63" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VSS</text>
+<rect x="40" y="14" width="80.0" height="36.0"/>
+<path d="M46 44L58 20"/>
+<path d="M53 44L65 20"/>
+<path d="M94 44L106 20"/>
+<path d="M101 44L113 20"/>
+<text x="80" y="35" text-anchor="middle" font-size="9" stroke="none" fill="#25425b">FILL</text>
+<circle cx="80" cy="0" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="64" r="2.2" fill="#00867c" stroke="none"/>
+</g>
+<path d="M24 886H1024" stroke="#cddce2"/>
+<text x="146" y="904" font-size="13" font-weight="bold" fill="#126e6c" text-anchor="middle">INV</text>
+<g transform="translate(146.0 1047.0)" stroke="#16334b" fill="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M-16 -16L-16 16"/>
+<path d="M-16 -16L16 0"/>
+<path d="M-16 16L16 0"/>
+<path d="M24 0L32 0"/>
+<path d="M-32 0L-16 0"/>
+<ellipse cx="20.0" cy="0.0" rx="4.0" ry="4.0"/>
+<text x="-29" y="-4" text-anchor="start" font-size="9" stroke="none" fill="#25425b">A</text>
+<text x="29" y="-4" text-anchor="end" font-size="9" stroke="none" fill="#25425b">Y</text>
+<path d="M-16 -32L-16 -22"/>
+<text x="-12" y="-25" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VDD</text>
+<path d="M-16 32L-16 22"/>
+<text x="-12" y="31" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VSS</text>
+<circle cx="32" cy="0" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-32" cy="0" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-16" cy="-32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-16" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+</g>
+<text x="398" y="904" font-size="13" font-weight="bold" fill="#126e6c" text-anchor="middle">MUX2</text>
+<g transform="translate(318.0 983.0)" stroke="#16334b" fill="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M80 0L80 10"/>
+<text x="84" y="7" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VDD</text>
+<path d="M80 128L80 118"/>
+<text x="84" y="127" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VSS</text>
+<path d="M94 48L112 48"/>
+<path d="M48 32L64 32"/>
+<path d="M48 64L64 64"/>
+<path d="M48 96L80 96"/>
+<path d="M64 24L64 72"/>
+<path d="M64 72L94 60"/>
+<path d="M94 36L94 60"/>
+<path d="M64 24L94 36"/>
+<path d="M80 66L80 96"/>
+<path d="M0 32L48 32"/>
+<text x="4" y="27" text-anchor="start" font-size="10" stroke="none" fill="#25425b">A0</text>
+<path d="M0 64L48 64"/>
+<text x="4" y="59" text-anchor="start" font-size="10" stroke="none" fill="#25425b">A1</text>
+<path d="M0 96L48 96"/>
+<text x="4" y="91" text-anchor="start" font-size="10" stroke="none" fill="#25425b">S</text>
+<path d="M112 48L128 48"/>
+<path d="M128 48L128 32"/>
+<path d="M128 32L160 32"/>
+<text x="157" y="27" text-anchor="end" font-size="10" stroke="none" fill="#25425b">X</text>
+<text x="79" y="51" text-anchor="middle" font-size="9" stroke="none" fill="#25425b">MUX</text>
+<circle cx="160" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="64" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="96" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="0" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="128" r="2.2" fill="#00867c" stroke="none"/>
+</g>
+<text x="650" y="904" font-size="13" font-weight="bold" fill="#126e6c" text-anchor="middle">MUX4</text>
+<g transform="translate(570.0 935.0)" stroke="#16334b" fill="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M80 0L80 10"/>
+<text x="84" y="7" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VDD</text>
+<path d="M80 224L80 214"/>
+<text x="84" y="223" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VSS</text>
+<path d="M94 80L112 80"/>
+<path d="M48 32L64 32"/>
+<path d="M48 64L64 64"/>
+<path d="M48 160L72 160"/>
+<path d="M64 24L64 136"/>
+<path d="M64 136L94 124"/>
+<path d="M94 36L94 124"/>
+<path d="M64 24L94 36"/>
+<path d="M72 133L72 160"/>
+<path d="M48 96L64 96"/>
+<path d="M48 128L64 128"/>
+<path d="M48 184L88 184"/>
+<path d="M88 126L88 184"/>
+<path d="M0 32L48 32"/>
+<text x="4" y="27" text-anchor="start" font-size="10" stroke="none" fill="#25425b">A0</text>
+<path d="M0 64L48 64"/>
+<text x="4" y="59" text-anchor="start" font-size="10" stroke="none" fill="#25425b">A1</text>
+<path d="M0 96L48 96"/>
+<text x="4" y="91" text-anchor="start" font-size="10" stroke="none" fill="#25425b">A2</text>
+<path d="M0 128L48 128"/>
+<text x="4" y="123" text-anchor="start" font-size="10" stroke="none" fill="#25425b">A3</text>
+<path d="M0 160L48 160"/>
+<text x="4" y="155" text-anchor="start" font-size="10" stroke="none" fill="#25425b">S0</text>
+<path d="M0 192L32 192"/>
+<path d="M32 192L32 184"/>
+<path d="M32 184L48 184"/>
+<text x="4" y="187" text-anchor="start" font-size="10" stroke="none" fill="#25425b">S1</text>
+<path d="M112 80L128 80"/>
+<path d="M128 80L128 32"/>
+<path d="M128 32L160 32"/>
+<text x="157" y="27" text-anchor="end" font-size="10" stroke="none" fill="#25425b">X</text>
+<text x="79" y="83" text-anchor="middle" font-size="9" stroke="none" fill="#25425b">MUX</text>
+<circle cx="160" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="64" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="96" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="128" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="160" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="192" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="0" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="224" r="2.2" fill="#00867c" stroke="none"/>
+</g>
+<text x="902" y="904" font-size="13" font-weight="bold" fill="#126e6c" text-anchor="middle">NAND2</text>
+<g transform="translate(902.0 1047.0)" stroke="#16334b" fill="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M-48 -16L-24 -16"/>
+<path d="M-48 16L-24 16"/>
+<path d="M-24 -24L-24 24"/>
+<path d="M-24 24L4 24"/>
+<path d="M-24 -24L4 -24"/>
+<path d="M36 0L48 0"/>
+<path d="M4 24 A24.0 24.0 0 0 0 4 -24"/>
+<ellipse cx="32.0" cy="0.0" rx="4.0" ry="4.0"/>
+<text x="-45" y="-20" text-anchor="start" font-size="9" stroke="none" fill="#25425b">A</text>
+<text x="-45" y="12" text-anchor="start" font-size="9" stroke="none" fill="#25425b">B</text>
+<text x="45" y="-4" text-anchor="end" font-size="9" stroke="none" fill="#25425b">Y</text>
+<path d="M-16 -48L-16 -38"/>
+<text x="-12" y="-41" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VDD</text>
+<path d="M-16 48L-16 38"/>
+<text x="-12" y="47" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VSS</text>
+<circle cx="48" cy="0" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-48" cy="-16" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-48" cy="16" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-16" cy="-48" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-16" cy="48" r="2.2" fill="#00867c" stroke="none"/>
+</g>
+<path d="M24 1188H1024" stroke="#cddce2"/>
+<text x="146" y="1206" font-size="13" font-weight="bold" fill="#126e6c" text-anchor="middle">NAND2B</text>
+<g transform="translate(66.0 1253.0)" stroke="#16334b" fill="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M80 0L80 10"/>
+<text x="84" y="7" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VDD</text>
+<path d="M80 96L80 86"/>
+<text x="84" y="95" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VSS</text>
+<path d="M32 64L56 64"/>
+<path d="M56 24L56 72"/>
+<path d="M56 72L84 72"/>
+<path d="M56 24L84 24"/>
+<path d="M116 48L128 48"/>
+<path d="M32 32L48 32"/>
+<path d="M84 72 A24.0 24.0 0 0 0 84 24"/>
+<ellipse cx="112.0" cy="48.0" rx="4.0" ry="4.0"/>
+<ellipse cx="52.0" cy="32.0" rx="4.0" ry="4.0"/>
+<path d="M0 32L32 32"/>
+<text x="4" y="27" text-anchor="start" font-size="10" stroke="none" fill="#25425b">A_N</text>
+<path d="M0 64L32 64"/>
+<text x="4" y="59" text-anchor="start" font-size="10" stroke="none" fill="#25425b">B</text>
+<path d="M128 48L150 48"/>
+<path d="M150 48L150 32"/>
+<path d="M150 32L160 32"/>
+<text x="157" y="27" text-anchor="end" font-size="10" stroke="none" fill="#25425b">Y</text>
+<circle cx="160" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="64" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="0" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="96" r="2.2" fill="#00867c" stroke="none"/>
+</g>
+<text x="398" y="1206" font-size="13" font-weight="bold" fill="#126e6c" text-anchor="middle">NAND3</text>
+<g transform="translate(398.0 1301.0)" stroke="#16334b" fill="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M-48 -32L-32 -32"/>
+<path d="M-48 0L-24 0"/>
+<path d="M-24 -24L-24 24"/>
+<path d="M-24 24L4 24"/>
+<path d="M-24 -24L4 -24"/>
+<path d="M36 0L48 0"/>
+<path d="M-48 32L-32 32"/>
+<path d="M-32 16L-32 32"/>
+<path d="M-32 16L-24 16"/>
+<path d="M-32 -32L-32 -16"/>
+<path d="M-32 -16L-24 -16"/>
+<path d="M4 24 A24.0 24.0 0 0 0 4 -24"/>
+<ellipse cx="32.0" cy="0.0" rx="4.0" ry="4.0"/>
+<text x="-45" y="-36" text-anchor="start" font-size="9" stroke="none" fill="#25425b">A</text>
+<text x="-45" y="-4" text-anchor="start" font-size="9" stroke="none" fill="#25425b">B</text>
+<text x="-45" y="28" text-anchor="start" font-size="9" stroke="none" fill="#25425b">C</text>
+<text x="45" y="-4" text-anchor="end" font-size="9" stroke="none" fill="#25425b">Y</text>
+<path d="M-16 -48L-16 -38"/>
+<text x="-12" y="-41" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VDD</text>
+<path d="M-16 48L-16 38"/>
+<text x="-12" y="47" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VSS</text>
+<circle cx="48" cy="0" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-48" cy="-32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-48" cy="0" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-48" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-16" cy="-48" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-16" cy="48" r="2.2" fill="#00867c" stroke="none"/>
+</g>
+<text x="650" y="1206" font-size="13" font-weight="bold" fill="#126e6c" text-anchor="middle">NAND3B</text>
+<g transform="translate(570.0 1237.0)" stroke="#16334b" fill="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M80 0L80 10"/>
+<text x="84" y="7" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VDD</text>
+<path d="M80 128L80 118"/>
+<text x="84" y="127" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VSS</text>
+<path d="M32 32L48 32"/>
+<path d="M32 64L56 64"/>
+<path d="M56 40L56 88"/>
+<path d="M56 88L84 88"/>
+<path d="M56 40L84 40"/>
+<path d="M116 64L128 64"/>
+<path d="M32 96L48 96"/>
+<path d="M48 80L48 96"/>
+<path d="M48 80L56 80"/>
+<path d="M48 32L48 48"/>
+<path d="M84 88 A24.0 24.0 0 0 0 84 40"/>
+<ellipse cx="112.0" cy="64.0" rx="4.0" ry="4.0"/>
+<ellipse cx="52.0" cy="48.0" rx="4.0" ry="4.0"/>
+<path d="M0 32L32 32"/>
+<text x="4" y="27" text-anchor="start" font-size="10" stroke="none" fill="#25425b">A_N</text>
+<path d="M0 64L32 64"/>
+<text x="4" y="59" text-anchor="start" font-size="10" stroke="none" fill="#25425b">B</text>
+<path d="M0 96L32 96"/>
+<text x="4" y="91" text-anchor="start" font-size="10" stroke="none" fill="#25425b">C</text>
+<path d="M128 64L150 64"/>
+<path d="M150 64L150 32"/>
+<path d="M150 32L160 32"/>
+<text x="157" y="27" text-anchor="end" font-size="10" stroke="none" fill="#25425b">Y</text>
+<circle cx="160" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="64" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="96" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="0" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="128" r="2.2" fill="#00867c" stroke="none"/>
+</g>
+<text x="902" y="1206" font-size="13" font-weight="bold" fill="#126e6c" text-anchor="middle">NAND4</text>
+<g transform="translate(902.0 1301.0)" stroke="#16334b" fill="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M-48 -48L-32 -48"/>
+<path d="M-24 -24L-24 24"/>
+<path d="M-24 24L4 24"/>
+<path d="M-24 -24L4 -24"/>
+<path d="M36 0L48 0"/>
+<path d="M-48 16L-36 16"/>
+<path d="M-36 8L-36 16"/>
+<path d="M-36 8L-24 8"/>
+<path d="M-32 -48L-32 -20"/>
+<path d="M-32 -20L-24 -20"/>
+<path d="M-48 -16L-36 -16"/>
+<path d="M-36 -16L-36 -8"/>
+<path d="M-36 -8L-24 -8"/>
+<path d="M-48 48L-32 48"/>
+<path d="M-32 20L-32 48"/>
+<path d="M-32 20L-24 20"/>
+<path d="M4 24 A24.0 24.0 0 0 0 4 -24"/>
+<ellipse cx="32.0" cy="0.0" rx="4.0" ry="4.0"/>
+<text x="-45" y="-52" text-anchor="start" font-size="9" stroke="none" fill="#25425b">A</text>
+<text x="-45" y="-20" text-anchor="start" font-size="9" stroke="none" fill="#25425b">B</text>
+<text x="-45" y="12" text-anchor="start" font-size="9" stroke="none" fill="#25425b">C</text>
+<text x="-45" y="44" text-anchor="start" font-size="9" stroke="none" fill="#25425b">D</text>
+<text x="45" y="-4" text-anchor="end" font-size="9" stroke="none" fill="#25425b">Y</text>
+<path d="M-16 -64L-16 -54"/>
+<text x="-12" y="-57" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VDD</text>
+<path d="M-16 64L-16 54"/>
+<text x="-12" y="63" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VSS</text>
+<circle cx="48" cy="0" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-48" cy="-48" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-48" cy="-16" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-48" cy="16" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-48" cy="48" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-16" cy="-64" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-16" cy="64" r="2.2" fill="#00867c" stroke="none"/>
+</g>
+<path d="M24 1394H1024" stroke="#cddce2"/>
+<text x="146" y="1412" font-size="13" font-weight="bold" fill="#126e6c" text-anchor="middle">NOR2</text>
+<g transform="translate(146.0 1507.0)" stroke="#16334b" fill="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M-48 -16L-20 -16"/>
+<path d="M-48 16L-20 16"/>
+<path d="M36 0L48 0"/>
+<path d="M-24 -24L-12 -24"/>
+<path d="M-24 24L-12 24"/>
+<ellipse cx="32.0" cy="0.0" rx="4.0" ry="4.0"/>
+<path d="M-24 24 A45.0 45.0 0 0 0 -24 -24"/>
+<path d="M28 0 A54.0 53.5 0 0 0 -12 -24"/>
+<path d="M-12 24 A54.0 53.5 0 0 0 28 0"/>
+<text x="-45" y="-20" text-anchor="start" font-size="9" stroke="none" fill="#25425b">A</text>
+<text x="-45" y="12" text-anchor="start" font-size="9" stroke="none" fill="#25425b">B</text>
+<text x="45" y="-4" text-anchor="end" font-size="9" stroke="none" fill="#25425b">Y</text>
+<path d="M-16 -48L-16 -38"/>
+<text x="-12" y="-41" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VDD</text>
+<path d="M-16 48L-16 38"/>
+<text x="-12" y="47" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VSS</text>
+<circle cx="48" cy="0" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-48" cy="-16" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-48" cy="16" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-16" cy="-48" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-16" cy="48" r="2.2" fill="#00867c" stroke="none"/>
+</g>
+<text x="398" y="1412" font-size="13" font-weight="bold" fill="#126e6c" text-anchor="middle">NOR2B</text>
+<g transform="translate(318.0 1459.0)" stroke="#16334b" fill="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M80 0L80 10"/>
+<text x="84" y="7" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VDD</text>
+<path d="M80 96L80 86"/>
+<text x="84" y="95" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VSS</text>
+<path d="M32 32L60 32"/>
+<path d="M32 64L52 64"/>
+<path d="M116 48L128 48"/>
+<path d="M56 24L68 24"/>
+<path d="M56 72L68 72"/>
+<ellipse cx="112.0" cy="48.0" rx="4.0" ry="4.0"/>
+<path d="M56 72 A45.0 45.0 0 0 0 56 24"/>
+<path d="M108 48 A54.0 53.5 0 0 0 68 24"/>
+<path d="M68 72 A54.0 53.5 0 0 0 108 48"/>
+<ellipse cx="56.0" cy="64.0" rx="4.0" ry="4.0"/>
+<path d="M0 32L32 32"/>
+<text x="4" y="27" text-anchor="start" font-size="10" stroke="none" fill="#25425b">A</text>
+<path d="M0 64L32 64"/>
+<text x="4" y="59" text-anchor="start" font-size="10" stroke="none" fill="#25425b">B_N</text>
+<path d="M128 48L150 48"/>
+<path d="M150 48L150 32"/>
+<path d="M150 32L160 32"/>
+<text x="157" y="27" text-anchor="end" font-size="10" stroke="none" fill="#25425b">Y</text>
+<circle cx="160" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="64" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="0" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="96" r="2.2" fill="#00867c" stroke="none"/>
+</g>
+<text x="650" y="1412" font-size="13" font-weight="bold" fill="#126e6c" text-anchor="middle">NOR3</text>
+<g transform="translate(650.0 1507.0)" stroke="#16334b" fill="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M-48 -32L-32 -32"/>
+<path d="M-48 0L-17 0"/>
+<path d="M36 0L48 0"/>
+<path d="M-24 -24L-12 -24"/>
+<path d="M-24 24L-12 24"/>
+<path d="M-32 -32L-32 -16"/>
+<path d="M-32 -16L-20 -16"/>
+<path d="M-48 32L-32 32"/>
+<path d="M-32 16L-32 32"/>
+<path d="M-32 16L-20 16"/>
+<ellipse cx="32.0" cy="0.0" rx="4.0" ry="4.0"/>
+<path d="M-24 24 A45.0 45.0 0 0 0 -24 -24"/>
+<path d="M28 0 A54.0 53.5 0 0 0 -12 -24"/>
+<path d="M-12 24 A54.0 53.5 0 0 0 28 0"/>
+<text x="-45" y="-36" text-anchor="start" font-size="9" stroke="none" fill="#25425b">A</text>
+<text x="-45" y="-4" text-anchor="start" font-size="9" stroke="none" fill="#25425b">B</text>
+<text x="-45" y="28" text-anchor="start" font-size="9" stroke="none" fill="#25425b">C</text>
+<text x="45" y="-4" text-anchor="end" font-size="9" stroke="none" fill="#25425b">Y</text>
+<path d="M-16 -48L-16 -38"/>
+<text x="-12" y="-41" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VDD</text>
+<path d="M-16 48L-16 38"/>
+<text x="-12" y="47" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VSS</text>
+<circle cx="48" cy="0" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-48" cy="-32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-48" cy="0" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-48" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-16" cy="-48" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-16" cy="48" r="2.2" fill="#00867c" stroke="none"/>
+</g>
+<text x="902" y="1412" font-size="13" font-weight="bold" fill="#126e6c" text-anchor="middle">NOR4</text>
+<g transform="translate(902.0 1507.0)" stroke="#16334b" fill="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M36 0L48 0"/>
+<path d="M-24 -24L-12 -24"/>
+<path d="M-24 24L-12 24"/>
+<path d="M-48 -48L-32 -48"/>
+<path d="M-48 16L-36 16"/>
+<path d="M-36 8L-36 16"/>
+<path d="M-36 8L-18 8"/>
+<path d="M-32 -48L-32 -20"/>
+<path d="M-32 -20L-22 -20"/>
+<path d="M-48 -16L-36 -16"/>
+<path d="M-36 -16L-36 -8"/>
+<path d="M-36 -8L-18 -8"/>
+<path d="M-48 48L-32 48"/>
+<path d="M-32 20L-32 48"/>
+<path d="M-32 20L-22 20"/>
+<ellipse cx="32.0" cy="0.0" rx="4.0" ry="4.0"/>
+<path d="M-24 24 A45.0 45.0 0 0 0 -24 -24"/>
+<path d="M28 0 A54.0 53.5 0 0 0 -12 -24"/>
+<path d="M-12 24 A54.0 53.5 0 0 0 28 0"/>
+<text x="-45" y="-52" text-anchor="start" font-size="9" stroke="none" fill="#25425b">A</text>
+<text x="-45" y="-20" text-anchor="start" font-size="9" stroke="none" fill="#25425b">B</text>
+<text x="-45" y="12" text-anchor="start" font-size="9" stroke="none" fill="#25425b">C</text>
+<text x="-45" y="44" text-anchor="start" font-size="9" stroke="none" fill="#25425b">D</text>
+<text x="45" y="-4" text-anchor="end" font-size="9" stroke="none" fill="#25425b">Y</text>
+<path d="M-16 -64L-16 -54"/>
+<text x="-12" y="-57" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VDD</text>
+<path d="M-16 64L-16 54"/>
+<text x="-12" y="63" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VSS</text>
+<circle cx="48" cy="0" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-48" cy="-48" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-48" cy="-16" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-48" cy="16" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-48" cy="48" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-16" cy="-64" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-16" cy="64" r="2.2" fill="#00867c" stroke="none"/>
+</g>
+<path d="M24 1600H1024" stroke="#cddce2"/>
+<text x="146" y="1618" font-size="13" font-weight="bold" fill="#126e6c" text-anchor="middle">O21AI</text>
+<g transform="translate(66.0 1649.0)" stroke="#16334b" fill="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M80 0L80 10"/>
+<text x="84" y="7" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VDD</text>
+<path d="M80 128L80 118"/>
+<text x="84" y="127" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VSS</text>
+<path d="M16 32L38 32"/>
+<path d="M16 64L38 64"/>
+<path d="M34 24L40 24"/>
+<path d="M34 72L40 72"/>
+<path d="M88 40L102 40"/>
+<path d="M88 40L88 88"/>
+<path d="M88 88L102 88"/>
+<path d="M76 48L88 48"/>
+<path d="M66 80L88 80"/>
+<path d="M66 80L66 96"/>
+<path d="M16 96L66 96"/>
+<path d="M134 64L144 64"/>
+<path d="M34 72 A45.0 45.0 0 0 0 34 24"/>
+<path d="M102 88 A24.0 24.0 0 0 0 102 40"/>
+<path d="M76 48 A44.5 44.5 0 0 0 40 24"/>
+<path d="M40 72 A44.5 44.5 0 0 0 76 48"/>
+<ellipse cx="130.0" cy="64.0" rx="4.0" ry="4.0"/>
+<path d="M0 32L16 32"/>
+<text x="4" y="27" text-anchor="start" font-size="10" stroke="none" fill="#25425b">A1</text>
+<path d="M0 64L16 64"/>
+<text x="4" y="59" text-anchor="start" font-size="10" stroke="none" fill="#25425b">A2</text>
+<path d="M0 96L16 96"/>
+<text x="4" y="91" text-anchor="start" font-size="10" stroke="none" fill="#25425b">B1</text>
+<path d="M144 64L150 64"/>
+<path d="M150 64L150 32"/>
+<path d="M150 32L160 32"/>
+<text x="157" y="27" text-anchor="end" font-size="10" stroke="none" fill="#25425b">Y</text>
+<circle cx="160" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="64" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="96" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="0" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="128" r="2.2" fill="#00867c" stroke="none"/>
+</g>
+<text x="398" y="1618" font-size="13" font-weight="bold" fill="#126e6c" text-anchor="middle">OR2</text>
+<g transform="translate(398.0 1713.0)" stroke="#16334b" fill="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M-48 -16L-20 -16"/>
+<path d="M-48 16L-20 16"/>
+<path d="M-24 -24L-12 -24"/>
+<path d="M-24 24L-12 24"/>
+<path d="M28 0L48 0"/>
+<path d="M-24 24 A45.0 45.0 0 0 0 -24 -24"/>
+<path d="M28 0 A54.0 53.5 0 0 0 -12 -24"/>
+<path d="M-12 24 A54.0 53.5 0 0 0 28 0"/>
+<text x="-45" y="-20" text-anchor="start" font-size="9" stroke="none" fill="#25425b">A</text>
+<text x="-45" y="12" text-anchor="start" font-size="9" stroke="none" fill="#25425b">B</text>
+<text x="45" y="-4" text-anchor="end" font-size="9" stroke="none" fill="#25425b">X</text>
+<path d="M-16 -48L-16 -38"/>
+<text x="-12" y="-41" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VDD</text>
+<path d="M-16 48L-16 38"/>
+<text x="-12" y="47" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VSS</text>
+<circle cx="48" cy="0" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-48" cy="-16" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-48" cy="16" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-16" cy="-48" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-16" cy="48" r="2.2" fill="#00867c" stroke="none"/>
+</g>
+<text x="650" y="1618" font-size="13" font-weight="bold" fill="#126e6c" text-anchor="middle">OR3</text>
+<g transform="translate(650.0 1713.0)" stroke="#16334b" fill="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M-48 -32L-28 -32"/>
+<path d="M-48 0L-17 0"/>
+<path d="M-24 -24L-12 -24"/>
+<path d="M-24 24L-12 24"/>
+<path d="M28 0L48 0"/>
+<path d="M-48 32L-28 32"/>
+<path d="M-28 -32L-28 -16"/>
+<path d="M-28 -16L-20 -16"/>
+<path d="M-28 16L-28 32"/>
+<path d="M-28 16L-20 16"/>
+<path d="M-24 24 A45.0 45.0 0 0 0 -24 -24"/>
+<path d="M28 0 A54.0 53.5 0 0 0 -12 -24"/>
+<path d="M-12 24 A54.0 53.5 0 0 0 28 0"/>
+<text x="-45" y="-36" text-anchor="start" font-size="9" stroke="none" fill="#25425b">A</text>
+<text x="-45" y="-4" text-anchor="start" font-size="9" stroke="none" fill="#25425b">B</text>
+<text x="-45" y="28" text-anchor="start" font-size="9" stroke="none" fill="#25425b">C</text>
+<text x="45" y="-4" text-anchor="end" font-size="9" stroke="none" fill="#25425b">X</text>
+<path d="M-16 -48L-16 -38"/>
+<text x="-12" y="-41" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VDD</text>
+<path d="M-16 48L-16 38"/>
+<text x="-12" y="47" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VSS</text>
+<circle cx="48" cy="0" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-48" cy="-32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-48" cy="0" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-48" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-16" cy="-48" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-16" cy="48" r="2.2" fill="#00867c" stroke="none"/>
+</g>
+<text x="902" y="1618" font-size="13" font-weight="bold" fill="#126e6c" text-anchor="middle">OR4</text>
+<g transform="translate(902.0 1713.0)" stroke="#16334b" fill="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M28 0L48 0"/>
+<path d="M-24 -24L-12 -24"/>
+<path d="M-24 24L-12 24"/>
+<path d="M-48 -48L-32 -48"/>
+<path d="M-48 16L-36 16"/>
+<path d="M-36 8L-36 16"/>
+<path d="M-36 8L-18 8"/>
+<path d="M-32 -48L-32 -20"/>
+<path d="M-32 -20L-22 -20"/>
+<path d="M-48 -16L-36 -16"/>
+<path d="M-36 -16L-36 -8"/>
+<path d="M-36 -8L-18 -8"/>
+<path d="M-48 48L-32 48"/>
+<path d="M-32 20L-32 48"/>
+<path d="M-32 20L-22 20"/>
+<path d="M-24 24 A45.0 45.0 0 0 0 -24 -24"/>
+<path d="M28 0 A54.0 53.5 0 0 0 -12 -24"/>
+<path d="M-12 24 A54.0 53.5 0 0 0 28 0"/>
+<text x="-45" y="-52" text-anchor="start" font-size="9" stroke="none" fill="#25425b">A</text>
+<text x="-45" y="-20" text-anchor="start" font-size="9" stroke="none" fill="#25425b">B</text>
+<text x="-45" y="12" text-anchor="start" font-size="9" stroke="none" fill="#25425b">C</text>
+<text x="-45" y="44" text-anchor="start" font-size="9" stroke="none" fill="#25425b">D</text>
+<text x="45" y="-4" text-anchor="end" font-size="9" stroke="none" fill="#25425b">X</text>
+<path d="M-32 -64L-32 -54"/>
+<text x="-28" y="-57" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VDD</text>
+<path d="M-32 64L-32 54"/>
+<text x="-28" y="63" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VSS</text>
+<circle cx="48" cy="0" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-48" cy="-48" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-48" cy="-16" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-48" cy="16" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-48" cy="48" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-32" cy="-64" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-32" cy="64" r="2.2" fill="#00867c" stroke="none"/>
+</g>
+<path d="M24 1806H1024" stroke="#cddce2"/>
+<text x="146" y="1824" font-size="13" font-weight="bold" fill="#126e6c" text-anchor="middle">SIGHOLD</text>
+<g transform="translate(26.0 1871.0)" stroke="#16334b" fill="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M80 0L80 10"/>
+<text x="84" y="7" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VDD</text>
+<path d="M80 64L80 54"/>
+<text x="84" y="63" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VSS</text>
+<text x="156" y="27" text-anchor="end" font-size="10" stroke="none" fill="#25425b">SH</text>
+<path d="M160 32L116 32"/>
+<path d="M38 32L38 20"/>
+<path d="M38 20L62 20"/>
+<path d="M62 11L62 29"/>
+<path d="M62 29L82 20"/>
+<path d="M82 20L62 11"/>
+<ellipse cx="86.0" cy="20.0" rx="4.0" ry="4.0"/>
+<path d="M90 20L116 20"/>
+<path d="M116 20L116 32"/>
+<path d="M116 32L116 44"/>
+<path d="M116 44L94 44"/>
+<path d="M94 35L94 53"/>
+<path d="M94 53L74 44"/>
+<path d="M74 44L94 35"/>
+<ellipse cx="70.0" cy="44.0" rx="4.0" ry="4.0"/>
+<path d="M66 44L38 44"/>
+<path d="M38 44L38 32"/>
+<circle cx="160" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="0" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="64" r="2.2" fill="#00867c" stroke="none"/>
+</g>
+<text x="398" y="1824" font-size="13" font-weight="bold" fill="#126e6c" text-anchor="middle">TIEHI</text>
+<g transform="translate(278.0 1871.0)" stroke="#16334b" fill="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M80 0L80 10"/>
+<text x="84" y="7" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VDD</text>
+<path d="M80 64L80 54"/>
+<text x="84" y="63" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VSS</text>
+<path d="M80 32L160 32"/>
+<path d="M80 32L80 20"/>
+<path d="M69 20L91 20"/>
+<text x="154" y="26" text-anchor="end" font-size="10" stroke="none" fill="#25425b">L_HI</text>
+<circle cx="160" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="0" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="64" r="2.2" fill="#00867c" stroke="none"/>
+</g>
+<text x="650" y="1824" font-size="13" font-weight="bold" fill="#126e6c" text-anchor="middle">TIELO</text>
+<g transform="translate(530.0 1871.0)" stroke="#16334b" fill="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M80 0L80 10"/>
+<text x="84" y="7" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VDD</text>
+<path d="M80 64L80 54"/>
+<text x="84" y="63" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VSS</text>
+<path d="M80 32L160 32"/>
+<path d="M80 32L80 44"/>
+<path d="M69 44L91 44"/>
+<path d="M73 48L87 48"/>
+<path d="M77 52L83 52"/>
+<text x="154" y="26" text-anchor="end" font-size="10" stroke="none" fill="#25425b">L_LO</text>
+<circle cx="160" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="0" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="64" r="2.2" fill="#00867c" stroke="none"/>
+</g>
+<text x="902" y="1824" font-size="13" font-weight="bold" fill="#126e6c" text-anchor="middle">XNOR2</text>
+<g transform="translate(902.0 1903.0)" stroke="#16334b" fill="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M-48 -16L-28 -16"/>
+<path d="M-48 16L-28 16"/>
+<path d="M36 0L48 0"/>
+<path d="M-24 -24L-12 -24"/>
+<path d="M-24 24L-12 24"/>
+<ellipse cx="32.0" cy="0.0" rx="4.0" ry="4.0"/>
+<path d="M-24 24 A45.0 45.0 0 0 0 -24 -24"/>
+<path d="M28 0 A54.0 53.5 0 0 0 -12 -24"/>
+<path d="M-12 24 A54.0 53.5 0 0 0 28 0"/>
+<path d="M-32 24 A45.0 45.0 0 0 0 -32 -24"/>
+<text x="-45" y="-20" text-anchor="start" font-size="9" stroke="none" fill="#25425b">A</text>
+<text x="-45" y="12" text-anchor="start" font-size="9" stroke="none" fill="#25425b">B</text>
+<text x="45" y="-4" text-anchor="end" font-size="9" stroke="none" fill="#25425b">Y</text>
+<path d="M-16 -48L-16 -38"/>
+<text x="-12" y="-41" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VDD</text>
+<path d="M-16 48L-16 38"/>
+<text x="-12" y="47" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VSS</text>
+<circle cx="48" cy="0" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-48" cy="-16" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-48" cy="16" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-16" cy="-48" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-16" cy="48" r="2.2" fill="#00867c" stroke="none"/>
+</g>
+<path d="M24 1980H1024" stroke="#cddce2"/>
+<text x="146" y="1998" font-size="13" font-weight="bold" fill="#126e6c" text-anchor="middle">XOR2</text>
+<g transform="translate(146.0 2093.0)" stroke="#16334b" fill="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M-48 -16L-28 -16"/>
+<path d="M-48 16L-28 16"/>
+<path d="M28 0L48 0"/>
+<path d="M-24 -24L-12 -24"/>
+<path d="M-24 24L-12 24"/>
+<path d="M-24 24 A45.0 45.0 0 0 0 -24 -24"/>
+<path d="M28 0 A54.0 53.5 0 0 0 -12 -24"/>
+<path d="M-12 24 A54.0 53.5 0 0 0 28 0"/>
+<path d="M-32 24 A45.0 45.0 0 0 0 -32 -24"/>
+<text x="-45" y="-20" text-anchor="start" font-size="9" stroke="none" fill="#25425b">A</text>
+<text x="-45" y="12" text-anchor="start" font-size="9" stroke="none" fill="#25425b">B</text>
+<text x="45" y="-4" text-anchor="end" font-size="9" stroke="none" fill="#25425b">X</text>
+<path d="M-32 -48L-32 -38"/>
+<text x="-28" y="-41" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VDD</text>
+<path d="M-32 48L-32 38"/>
+<text x="-28" y="47" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VSS</text>
+<circle cx="48" cy="0" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-48" cy="-16" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-48" cy="16" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-32" cy="-48" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="-32" cy="48" r="2.2" fill="#00867c" stroke="none"/>
+</g>
+<text x="398" y="1998" font-size="13" font-weight="bold" fill="#126e6c" text-anchor="middle">DFRBP</text>
+<g transform="translate(318.0 2029.0)" stroke="#16334b" fill="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M80 0L80 10"/>
+<text x="84" y="7" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VDD</text>
+<path d="M80 128L80 118"/>
+<text x="84" y="127" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VSS</text>
+<rect x="24" y="12" width="112.0" height="104.0"/>
+<path d="M0 32L24 32"/>
+<path d="M24 25L34 32"/>
+<path d="M34 32L24 39"/>
+<text x="39" y="35" text-anchor="start" font-size="10" stroke="none" fill="#25425b">CLK</text>
+<path d="M0 64L24 64"/>
+<text x="30" y="67" text-anchor="start" font-size="10" stroke="none" fill="#25425b">D</text>
+<path d="M0 96L16 96"/>
+<ellipse cx="20.0" cy="96.0" rx="4.0" ry="4.0"/>
+<text x="30" y="99" text-anchor="start" font-size="10" stroke="none" fill="#25425b">RESET_B</text>
+<path d="M160 32L136 32"/>
+<text x="130" y="35" text-anchor="end" font-size="10" stroke="none" fill="#25425b">Q</text>
+<path d="M160 64L144 64"/>
+<ellipse cx="140.0" cy="64.0" rx="4.0" ry="4.0"/>
+<text x="130" y="67" text-anchor="end" font-size="10" stroke="none" fill="#25425b">Q_N</text>
+<circle cx="160" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="160" cy="64" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="64" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="96" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="0" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="128" r="2.2" fill="#00867c" stroke="none"/>
+</g>
+<text x="650" y="1998" font-size="13" font-weight="bold" fill="#126e6c" text-anchor="middle">DFRBPQ</text>
+<g transform="translate(570.0 2029.0)" stroke="#16334b" fill="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M80 0L80 10"/>
+<text x="84" y="7" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VDD</text>
+<path d="M80 128L80 118"/>
+<text x="84" y="127" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VSS</text>
+<rect x="24" y="12" width="112.0" height="104.0"/>
+<path d="M0 32L24 32"/>
+<path d="M24 25L34 32"/>
+<path d="M34 32L24 39"/>
+<text x="39" y="35" text-anchor="start" font-size="10" stroke="none" fill="#25425b">CLK</text>
+<path d="M0 64L24 64"/>
+<text x="30" y="67" text-anchor="start" font-size="10" stroke="none" fill="#25425b">D</text>
+<path d="M0 96L16 96"/>
+<ellipse cx="20.0" cy="96.0" rx="4.0" ry="4.0"/>
+<text x="30" y="99" text-anchor="start" font-size="10" stroke="none" fill="#25425b">RESET_B</text>
+<path d="M160 32L136 32"/>
+<text x="130" y="35" text-anchor="end" font-size="10" stroke="none" fill="#25425b">Q</text>
+<circle cx="160" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="64" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="96" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="0" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="128" r="2.2" fill="#00867c" stroke="none"/>
+</g>
+<text x="902" y="1998" font-size="13" font-weight="bold" fill="#126e6c" text-anchor="middle">DLHQ</text>
+<g transform="translate(822.0 2045.0)" stroke="#16334b" fill="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M80 0L80 10"/>
+<text x="84" y="7" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VDD</text>
+<path d="M80 96L80 86"/>
+<text x="84" y="95" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VSS</text>
+<rect x="24" y="12" width="112.0" height="72.0"/>
+<path d="M0 32L24 32"/>
+<text x="30" y="35" text-anchor="start" font-size="10" stroke="none" fill="#25425b">D</text>
+<path d="M0 64L24 64"/>
+<text x="30" y="67" text-anchor="start" font-size="10" stroke="none" fill="#25425b">GATE</text>
+<path d="M160 32L136 32"/>
+<text x="130" y="35" text-anchor="end" font-size="10" stroke="none" fill="#25425b">Q</text>
+<text x="106" y="73" text-anchor="middle" font-size="9" stroke="none" fill="#25425b">LATCH</text>
+<circle cx="160" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="64" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="0" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="96" r="2.2" fill="#00867c" stroke="none"/>
+</g>
+<path d="M24 2186H1024" stroke="#cddce2"/>
+<text x="146" y="2204" font-size="13" font-weight="bold" fill="#126e6c" text-anchor="middle">DLHR</text>
+<g transform="translate(66.0 2235.0)" stroke="#16334b" fill="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M80 0L80 10"/>
+<text x="84" y="7" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VDD</text>
+<path d="M80 128L80 118"/>
+<text x="84" y="127" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VSS</text>
+<rect x="24" y="12" width="112.0" height="104.0"/>
+<path d="M0 32L24 32"/>
+<text x="30" y="35" text-anchor="start" font-size="10" stroke="none" fill="#25425b">D</text>
+<path d="M0 64L24 64"/>
+<text x="30" y="67" text-anchor="start" font-size="10" stroke="none" fill="#25425b">GATE</text>
+<path d="M0 96L16 96"/>
+<ellipse cx="20.0" cy="96.0" rx="4.0" ry="4.0"/>
+<text x="30" y="99" text-anchor="start" font-size="10" stroke="none" fill="#25425b">RESET_B</text>
+<path d="M160 32L136 32"/>
+<text x="130" y="35" text-anchor="end" font-size="10" stroke="none" fill="#25425b">Q</text>
+<path d="M160 64L144 64"/>
+<ellipse cx="140.0" cy="64.0" rx="4.0" ry="4.0"/>
+<text x="130" y="67" text-anchor="end" font-size="10" stroke="none" fill="#25425b">Q_N</text>
+<text x="106" y="105" text-anchor="middle" font-size="9" stroke="none" fill="#25425b">LATCH</text>
+<circle cx="160" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="160" cy="64" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="64" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="96" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="0" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="128" r="2.2" fill="#00867c" stroke="none"/>
+</g>
+<text x="398" y="2204" font-size="13" font-weight="bold" fill="#126e6c" text-anchor="middle">DLHRQ</text>
+<g transform="translate(318.0 2235.0)" stroke="#16334b" fill="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M80 0L80 10"/>
+<text x="84" y="7" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VDD</text>
+<path d="M80 128L80 118"/>
+<text x="84" y="127" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VSS</text>
+<rect x="24" y="12" width="112.0" height="104.0"/>
+<path d="M0 32L24 32"/>
+<text x="30" y="35" text-anchor="start" font-size="10" stroke="none" fill="#25425b">D</text>
+<path d="M0 64L24 64"/>
+<text x="30" y="67" text-anchor="start" font-size="10" stroke="none" fill="#25425b">GATE</text>
+<path d="M0 96L16 96"/>
+<ellipse cx="20.0" cy="96.0" rx="4.0" ry="4.0"/>
+<text x="30" y="99" text-anchor="start" font-size="10" stroke="none" fill="#25425b">RESET_B</text>
+<path d="M160 32L136 32"/>
+<text x="130" y="35" text-anchor="end" font-size="10" stroke="none" fill="#25425b">Q</text>
+<text x="106" y="105" text-anchor="middle" font-size="9" stroke="none" fill="#25425b">LATCH</text>
+<circle cx="160" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="64" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="96" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="0" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="128" r="2.2" fill="#00867c" stroke="none"/>
+</g>
+<text x="650" y="2204" font-size="13" font-weight="bold" fill="#126e6c" text-anchor="middle">DLLR</text>
+<g transform="translate(570.0 2235.0)" stroke="#16334b" fill="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M80 0L80 10"/>
+<text x="84" y="7" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VDD</text>
+<path d="M80 128L80 118"/>
+<text x="84" y="127" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VSS</text>
+<rect x="24" y="12" width="112.0" height="104.0"/>
+<path d="M0 32L24 32"/>
+<text x="30" y="35" text-anchor="start" font-size="10" stroke="none" fill="#25425b">D</text>
+<path d="M0 64L16 64"/>
+<ellipse cx="20.0" cy="64.0" rx="4.0" ry="4.0"/>
+<text x="30" y="67" text-anchor="start" font-size="10" stroke="none" fill="#25425b">GATE_N</text>
+<path d="M0 96L16 96"/>
+<ellipse cx="20.0" cy="96.0" rx="4.0" ry="4.0"/>
+<text x="30" y="99" text-anchor="start" font-size="10" stroke="none" fill="#25425b">RESET_B</text>
+<path d="M160 32L136 32"/>
+<text x="130" y="35" text-anchor="end" font-size="10" stroke="none" fill="#25425b">Q</text>
+<path d="M160 64L144 64"/>
+<ellipse cx="140.0" cy="64.0" rx="4.0" ry="4.0"/>
+<text x="130" y="67" text-anchor="end" font-size="10" stroke="none" fill="#25425b">Q_N</text>
+<text x="106" y="105" text-anchor="middle" font-size="9" stroke="none" fill="#25425b">LATCH</text>
+<circle cx="160" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="160" cy="64" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="64" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="96" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="0" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="128" r="2.2" fill="#00867c" stroke="none"/>
+</g>
+<text x="902" y="2204" font-size="13" font-weight="bold" fill="#126e6c" text-anchor="middle">DLLRQ</text>
+<g transform="translate(822.0 2235.0)" stroke="#16334b" fill="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M80 0L80 10"/>
+<text x="84" y="7" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VDD</text>
+<path d="M80 128L80 118"/>
+<text x="84" y="127" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VSS</text>
+<rect x="24" y="12" width="112.0" height="104.0"/>
+<path d="M0 32L24 32"/>
+<text x="30" y="35" text-anchor="start" font-size="10" stroke="none" fill="#25425b">D</text>
+<path d="M0 64L16 64"/>
+<ellipse cx="20.0" cy="64.0" rx="4.0" ry="4.0"/>
+<text x="30" y="67" text-anchor="start" font-size="10" stroke="none" fill="#25425b">GATE_N</text>
+<path d="M0 96L16 96"/>
+<ellipse cx="20.0" cy="96.0" rx="4.0" ry="4.0"/>
+<text x="30" y="99" text-anchor="start" font-size="10" stroke="none" fill="#25425b">RESET_B</text>
+<path d="M160 32L136 32"/>
+<text x="130" y="35" text-anchor="end" font-size="10" stroke="none" fill="#25425b">Q</text>
+<text x="106" y="105" text-anchor="middle" font-size="9" stroke="none" fill="#25425b">LATCH</text>
+<circle cx="160" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="64" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="96" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="0" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="128" r="2.2" fill="#00867c" stroke="none"/>
+</g>
+<path d="M24 2392H1024" stroke="#cddce2"/>
+<text x="146" y="2410" font-size="13" font-weight="bold" fill="#126e6c" text-anchor="middle">LGCP</text>
+<g transform="translate(66.0 2505.0)" stroke="#16334b" fill="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M80 0L80 10"/>
+<text x="84" y="7" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VDD</text>
+<path d="M80 96L80 86"/>
+<text x="84" y="95" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VSS</text>
+<rect x="24" y="12" width="112.0" height="72.0"/>
+<path d="M0 32L24 32"/>
+<text x="30" y="35" text-anchor="start" font-size="10" stroke="none" fill="#25425b">CLK</text>
+<path d="M0 64L24 64"/>
+<text x="30" y="67" text-anchor="start" font-size="10" stroke="none" fill="#25425b">GATE</text>
+<path d="M160 32L136 32"/>
+<text x="130" y="35" text-anchor="end" font-size="10" stroke="none" fill="#25425b">GCLK</text>
+<path d="M69 70L76 70"/>
+<path d="M76 70L76 60"/>
+<path d="M76 60L84 60"/>
+<path d="M84 60L84 70"/>
+<path d="M84 70L91 70"/>
+<circle cx="160" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="64" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="0" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="96" r="2.2" fill="#00867c" stroke="none"/>
+</g>
+<text x="398" y="2410" font-size="13" font-weight="bold" fill="#126e6c" text-anchor="middle">SDFBBP</text>
+<g transform="translate(318.0 2441.0)" stroke="#16334b" fill="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M80 0L80 10"/>
+<text x="84" y="7" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VDD</text>
+<path d="M80 224L80 214"/>
+<text x="84" y="223" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VSS</text>
+<rect x="24" y="12" width="112.0" height="200.0"/>
+<path d="M0 32L24 32"/>
+<path d="M24 25L34 32"/>
+<path d="M34 32L24 39"/>
+<text x="39" y="35" text-anchor="start" font-size="10" stroke="none" fill="#25425b">CLK</text>
+<path d="M0 64L24 64"/>
+<text x="30" y="67" text-anchor="start" font-size="10" stroke="none" fill="#25425b">D</text>
+<path d="M0 96L16 96"/>
+<ellipse cx="20.0" cy="96.0" rx="4.0" ry="4.0"/>
+<text x="30" y="99" text-anchor="start" font-size="10" stroke="none" fill="#25425b">RESET_B</text>
+<path d="M0 128L24 128"/>
+<text x="30" y="131" text-anchor="start" font-size="10" stroke="none" fill="#25425b">SCD</text>
+<path d="M0 160L24 160"/>
+<text x="30" y="163" text-anchor="start" font-size="10" stroke="none" fill="#25425b">SCE</text>
+<path d="M0 192L16 192"/>
+<ellipse cx="20.0" cy="192.0" rx="4.0" ry="4.0"/>
+<text x="30" y="195" text-anchor="start" font-size="10" stroke="none" fill="#25425b">SET_B</text>
+<path d="M160 32L136 32"/>
+<text x="130" y="35" text-anchor="end" font-size="10" stroke="none" fill="#25425b">Q</text>
+<path d="M160 64L144 64"/>
+<ellipse cx="140.0" cy="64.0" rx="4.0" ry="4.0"/>
+<text x="130" y="67" text-anchor="end" font-size="10" stroke="none" fill="#25425b">Q_N</text>
+<text x="108" y="201" text-anchor="middle" font-size="9" stroke="none" fill="#25425b">SCAN</text>
+<circle cx="160" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="160" cy="64" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="64" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="96" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="128" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="160" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="192" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="0" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="224" r="2.2" fill="#00867c" stroke="none"/>
+</g>
+<text x="650" y="2410" font-size="13" font-weight="bold" fill="#126e6c" text-anchor="middle">SDFRBP</text>
+<g transform="translate(570.0 2457.0)" stroke="#16334b" fill="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M80 0L80 10"/>
+<text x="84" y="7" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VDD</text>
+<path d="M80 192L80 182"/>
+<text x="84" y="191" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VSS</text>
+<rect x="24" y="12" width="112.0" height="168.0"/>
+<path d="M0 32L24 32"/>
+<path d="M24 25L34 32"/>
+<path d="M34 32L24 39"/>
+<text x="39" y="35" text-anchor="start" font-size="10" stroke="none" fill="#25425b">CLK</text>
+<path d="M0 64L24 64"/>
+<text x="30" y="67" text-anchor="start" font-size="10" stroke="none" fill="#25425b">D</text>
+<path d="M0 96L16 96"/>
+<ellipse cx="20.0" cy="96.0" rx="4.0" ry="4.0"/>
+<text x="30" y="99" text-anchor="start" font-size="10" stroke="none" fill="#25425b">RESET_B</text>
+<path d="M0 128L24 128"/>
+<text x="30" y="131" text-anchor="start" font-size="10" stroke="none" fill="#25425b">SCD</text>
+<path d="M0 160L24 160"/>
+<text x="30" y="163" text-anchor="start" font-size="10" stroke="none" fill="#25425b">SCE</text>
+<path d="M160 32L136 32"/>
+<text x="130" y="35" text-anchor="end" font-size="10" stroke="none" fill="#25425b">Q</text>
+<path d="M160 64L144 64"/>
+<ellipse cx="140.0" cy="64.0" rx="4.0" ry="4.0"/>
+<text x="130" y="67" text-anchor="end" font-size="10" stroke="none" fill="#25425b">Q_N</text>
+<text x="108" y="169" text-anchor="middle" font-size="9" stroke="none" fill="#25425b">SCAN</text>
+<circle cx="160" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="160" cy="64" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="64" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="96" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="128" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="160" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="0" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="192" r="2.2" fill="#00867c" stroke="none"/>
+</g>
+<text x="902" y="2410" font-size="13" font-weight="bold" fill="#126e6c" text-anchor="middle">SDFRBPQ</text>
+<g transform="translate(822.0 2457.0)" stroke="#16334b" fill="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M80 0L80 10"/>
+<text x="84" y="7" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VDD</text>
+<path d="M80 192L80 182"/>
+<text x="84" y="191" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VSS</text>
+<rect x="24" y="12" width="112.0" height="168.0"/>
+<path d="M0 32L24 32"/>
+<path d="M24 25L34 32"/>
+<path d="M34 32L24 39"/>
+<text x="39" y="35" text-anchor="start" font-size="10" stroke="none" fill="#25425b">CLK</text>
+<path d="M0 64L24 64"/>
+<text x="30" y="67" text-anchor="start" font-size="10" stroke="none" fill="#25425b">D</text>
+<path d="M0 96L16 96"/>
+<ellipse cx="20.0" cy="96.0" rx="4.0" ry="4.0"/>
+<text x="30" y="99" text-anchor="start" font-size="10" stroke="none" fill="#25425b">RESET_B</text>
+<path d="M0 128L24 128"/>
+<text x="30" y="131" text-anchor="start" font-size="10" stroke="none" fill="#25425b">SCD</text>
+<path d="M0 160L24 160"/>
+<text x="30" y="163" text-anchor="start" font-size="10" stroke="none" fill="#25425b">SCE</text>
+<path d="M160 32L136 32"/>
+<text x="130" y="35" text-anchor="end" font-size="10" stroke="none" fill="#25425b">Q</text>
+<text x="108" y="169" text-anchor="middle" font-size="9" stroke="none" fill="#25425b">SCAN</text>
+<circle cx="160" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="64" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="96" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="128" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="160" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="0" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="192" r="2.2" fill="#00867c" stroke="none"/>
+</g>
+<path d="M24 2694H1024" stroke="#cddce2"/>
+<text x="146" y="2712" font-size="13" font-weight="bold" fill="#126e6c" text-anchor="middle">SLGCP</text>
+<g transform="translate(66.0 2743.0)" stroke="#16334b" fill="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M80 0L80 10"/>
+<text x="84" y="7" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VDD</text>
+<path d="M80 128L80 118"/>
+<text x="84" y="127" text-anchor="start" font-size="9" stroke="none" fill="#25425b">VSS</text>
+<rect x="24" y="12" width="112.0" height="104.0"/>
+<path d="M0 32L24 32"/>
+<text x="30" y="35" text-anchor="start" font-size="10" stroke="none" fill="#25425b">CLK</text>
+<path d="M0 64L24 64"/>
+<text x="30" y="67" text-anchor="start" font-size="10" stroke="none" fill="#25425b">GATE</text>
+<path d="M0 96L24 96"/>
+<text x="30" y="99" text-anchor="start" font-size="10" stroke="none" fill="#25425b">SCE</text>
+<path d="M160 32L136 32"/>
+<text x="130" y="35" text-anchor="end" font-size="10" stroke="none" fill="#25425b">GCLK</text>
+<path d="M69 102L76 102"/>
+<path d="M76 102L76 92"/>
+<path d="M76 92L84 92"/>
+<path d="M84 92L84 102"/>
+<path d="M84 102L91 102"/>
+<circle cx="160" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="32" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="64" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="0" cy="96" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="0" r="2.2" fill="#00867c" stroke="none"/>
+<circle cx="80" cy="128" r="2.2" fill="#00867c" stroke="none"/>
+</g>
+<path d="M24 2900H1024" stroke="#cddce2"/>
+</svg>

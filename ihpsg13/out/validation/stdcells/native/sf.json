@@ -1,0 +1,422 @@
+{
+ "sg13g2_a21o_1": {
+  "vectors": 8,
+  "peak_A": 0.0002099670236930251,
+  "worst_rail_error": 2.5828679395267784e-07
+ },
+ "sg13g2_a21o_2": {
+  "vectors": 8,
+  "peak_A": 0.00031453280826099217,
+  "worst_rail_error": 2.5828679395267784e-07
+ },
+ "sg13g2_a21oi_1": {
+  "vectors": 8,
+  "peak_A": 0.00011918232485186309,
+  "worst_rail_error": 6.881098064089505e-05
+ },
+ "sg13g2_a21oi_2": {
+  "vectors": 8,
+  "peak_A": 0.00023478888033423573,
+  "worst_rail_error": 4.291309475471887e-05
+ },
+ "sg13g2_and3_1": {
+  "vectors": 8,
+  "peak_A": 0.00012820684059988707,
+  "worst_rail_error": 1.836094890942756e-07
+ },
+ "sg13g2_and3_2": {
+  "vectors": 8,
+  "peak_A": 0.00015300347877200693,
+  "worst_rail_error": 1.587526080963168e-07
+ },
+ "sg13g2_ebufn_2": {
+  "vectors": 8,
+  "peak_A": 0.00034818306448869407,
+  "worst_rail_error": 0.08887644608815504
+ },
+ "sg13g2_ebufn_4": {
+  "vectors": 8,
+  "peak_A": 0.00048706954112276435,
+  "worst_rail_error": 0.061370293299356726
+ },
+ "sg13g2_ebufn_8": {
+  "vectors": 8,
+  "peak_A": 0.0007542747189290822,
+  "worst_rail_error": 0.1580840945243831
+ },
+ "sg13g2_einvn_2": {
+  "vectors": 8,
+  "peak_A": 0.00015019139391370118,
+  "worst_rail_error": 0.08887644608815504
+ },
+ "sg13g2_einvn_4": {
+  "vectors": 8,
+  "peak_A": 0.00025855228886939585,
+  "worst_rail_error": 0.060112833976745605
+ },
+ "sg13g2_einvn_8": {
+  "vectors": 8,
+  "peak_A": 0.000302704080240801,
+  "worst_rail_error": 0.1573991378148396
+ },
+ "sg13g2_mux2_1": {
+  "vectors": 8,
+  "peak_A": 0.0001907067053252831,
+  "worst_rail_error": 1.5894571936403423e-07
+ },
+ "sg13g2_mux2_2": {
+  "vectors": 8,
+  "peak_A": 0.0002007933653658256,
+  "worst_rail_error": 1.5894571936403423e-07
+ },
+ "sg13g2_nand3_1": {
+  "vectors": 8,
+  "peak_A": 5.8964382333215326e-05,
+  "worst_rail_error": 4.83393669128418e-05
+ },
+ "sg13g2_nand3b_1": {
+  "vectors": 8,
+  "peak_A": 0.0004957516794092953,
+  "worst_rail_error": 4.814068476355349e-05
+ },
+ "sg13g2_nor3_1": {
+  "vectors": 8,
+  "peak_A": 2.2804804757470265e-05,
+  "worst_rail_error": 8.355988029506974e-05
+ },
+ "sg13g2_nor3_2": {
+  "vectors": 8,
+  "peak_A": 4.8084573791129515e-05,
+  "worst_rail_error": 5.7966184006848584e-05
+ },
+ "sg13g2_o21ai_1": {
+  "vectors": 8,
+  "peak_A": 0.00021427424508146942,
+  "worst_rail_error": 6.265991639035432e-05
+ },
+ "sg13g2_or3_1": {
+  "vectors": 8,
+  "peak_A": 0.0001787602377589792,
+  "worst_rail_error": 4.5696894324098736e-07
+ },
+ "sg13g2_or3_2": {
+  "vectors": 8,
+  "peak_A": 0.000267985335085541,
+  "worst_rail_error": 3.5762786865234375e-07
+ },
+ "sg13g2_a221oi_1": {
+  "vectors": 32,
+  "peak_A": 0.00013506427058018744,
+  "worst_rail_error": 0.0005465613018410942
+ },
+ "sg13g2_and2_1": {
+  "vectors": 4,
+  "peak_A": 0.0001572954934090376,
+  "worst_rail_error": 3.9736429924275285e-08
+ },
+ "sg13g2_and2_2": {
+  "vectors": 4,
+  "peak_A": 0.00018679980712477118,
+  "worst_rail_error": 3.9736429924275285e-08
+ },
+ "sg13g2_nand2_1": {
+  "vectors": 4,
+  "peak_A": 3.8273508835118264e-05,
+  "worst_rail_error": 8.205572764041769e-06
+ },
+ "sg13g2_nand2_2": {
+  "vectors": 4,
+  "peak_A": 7.198107050498948e-05,
+  "worst_rail_error": 4.331270853641378e-06
+ },
+ "sg13g2_nand2b_1": {
+  "vectors": 4,
+  "peak_A": 0.0003081424511037767,
+  "worst_rail_error": 3.9736429924275285e-08
+ },
+ "sg13g2_nand2b_2": {
+  "vectors": 4,
+  "peak_A": 0.0004979418008588254,
+  "worst_rail_error": 5.821386973026144e-06
+ },
+ "sg13g2_nor2_1": {
+  "vectors": 4,
+  "peak_A": 2.7934363970416598e-05,
+  "worst_rail_error": 1.7161038764849448e-05
+ },
+ "sg13g2_nor2_2": {
+  "vectors": 4,
+  "peak_A": 6.0173191741341725e-05,
+  "worst_rail_error": 1.119449583105354e-05
+ },
+ "sg13g2_nor2b_1": {
+  "vectors": 4,
+  "peak_A": 0.00012335377687122673,
+  "worst_rail_error": 5.960464477539063e-08
+ },
+ "sg13g2_nor2b_2": {
+  "vectors": 4,
+  "peak_A": 0.0002324466040590778,
+  "worst_rail_error": 5.960464477539063e-08
+ },
+ "sg13g2_or2_1": {
+  "vectors": 4,
+  "peak_A": 0.00019816339772660285,
+  "worst_rail_error": 5.960464477539063e-08
+ },
+ "sg13g2_or2_2": {
+  "vectors": 4,
+  "peak_A": 0.000254238722845912,
+  "worst_rail_error": 5.960464477539063e-08
+ },
+ "sg13g2_xnor2_1": {
+  "vectors": 4,
+  "peak_A": 0.0001569074229337275,
+  "worst_rail_error": 3.54093632874234e-05
+ },
+ "sg13g2_xor2_1": {
+  "vectors": 4,
+  "peak_A": 0.00010768942593131214,
+  "worst_rail_error": 7.667322885633136e-05
+ },
+ "sg13g2_and4_1": {
+  "vectors": 16,
+  "peak_A": 0.0001017887843772769,
+  "worst_rail_error": 3.7128901434850076e-07
+ },
+ "sg13g2_and4_2": {
+  "vectors": 16,
+  "peak_A": 0.0001219746918650344,
+  "worst_rail_error": 6.556510925292969e-07
+ },
+ "sg13g2_nand4_1": {
+  "vectors": 16,
+  "peak_A": 0.00011419520888011903,
+  "worst_rail_error": 0.00011152029037475586
+ },
+ "sg13g2_nor4_1": {
+  "vectors": 16,
+  "peak_A": 1.7364376617479138e-05,
+  "worst_rail_error": 0.00018775288481265306
+ },
+ "sg13g2_nor4_2": {
+  "vectors": 16,
+  "peak_A": 3.67521024600137e-05,
+  "worst_rail_error": 0.00011305074925379208
+ },
+ "sg13g2_or4_1": {
+  "vectors": 16,
+  "peak_A": 0.00018206099048256874,
+  "worst_rail_error": 7.549921671179405e-07
+ },
+ "sg13g2_or4_2": {
+  "vectors": 16,
+  "peak_A": 0.00026465606060810387,
+  "worst_rail_error": 6.556510925292969e-07
+ },
+ "sg13g2_a22oi_1": {
+  "vectors": 16,
+  "peak_A": 0.00015739010996185243,
+  "worst_rail_error": 0.00014785912450558143
+ },
+ "sg13g2_antennanp": {
+  "vectors": 3,
+  "peak_A": 1.0771416782517917e-05,
+  "worst_rail_error": 0.0
+ },
+ "sg13g2_decap_4": {
+  "vectors": 3,
+  "peak_A": 6.271710299188271e-05,
+  "worst_rail_error": 0.0
+ },
+ "sg13g2_decap_8": {
+  "vectors": 3,
+  "peak_A": 0.00012367260933388025,
+  "worst_rail_error": 0.0
+ },
+ "sg13g2_sighold": {
+  "vectors": 7,
+  "peak_A": 0.00017443779506720603,
+  "worst_rail_error": 1.5894571936403423e-07
+ },
+ "sg13g2_tiehi": {
+  "vectors": 2,
+  "peak_A": 2.2059748883931674e-18,
+  "worst_rail_error": 3.9736429924275285e-08
+ },
+ "sg13g2_tielo": {
+  "vectors": 2,
+  "peak_A": 4.336808689942018e-19,
+  "worst_rail_error": 5.646886315028669e-21
+ },
+ "sg13g2_fill_1": {
+  "vectors": 3,
+  "peak_A": 0.0,
+  "worst_rail_error": 0.0
+ },
+ "sg13g2_fill_2": {
+  "vectors": 3,
+  "peak_A": 0.0,
+  "worst_rail_error": 0.0
+ },
+ "sg13g2_fill_4": {
+  "vectors": 3,
+  "peak_A": 0.0,
+  "worst_rail_error": 0.0
+ },
+ "sg13g2_fill_8": {
+  "vectors": 3,
+  "peak_A": 0.0,
+  "worst_rail_error": 0.0
+ },
+ "sg13g2_buf_1": {
+  "vectors": 2,
+  "peak_A": 0.00020589763880707324,
+  "worst_rail_error": 3.9736429924275285e-08
+ },
+ "sg13g2_buf_16": {
+  "vectors": 2,
+  "peak_A": 0.001285625621676445,
+  "worst_rail_error": 3.9736429924275285e-08
+ },
+ "sg13g2_buf_2": {
+  "vectors": 2,
+  "peak_A": 0.000297187187243253,
+  "worst_rail_error": 3.9736429924275285e-08
+ },
+ "sg13g2_buf_4": {
+  "vectors": 2,
+  "peak_A": 0.00036824739072471857,
+  "worst_rail_error": 3.9736429924275285e-08
+ },
+ "sg13g2_buf_8": {
+  "vectors": 2,
+  "peak_A": 0.0007803526241332293,
+  "worst_rail_error": 3.9736429924275285e-08
+ },
+ "sg13g2_dlygate4sd1_1": {
+  "vectors": 2,
+  "peak_A": 0.0001687785843387246,
+  "worst_rail_error": 3.9736429924275285e-08
+ },
+ "sg13g2_dlygate4sd2_1": {
+  "vectors": 2,
+  "peak_A": 0.00016850717656780034,
+  "worst_rail_error": 3.9736429924275285e-08
+ },
+ "sg13g2_dlygate4sd3_1": {
+  "vectors": 2,
+  "peak_A": 0.00013766538177151233,
+  "worst_rail_error": 5.960464477539063e-08
+ },
+ "sg13g2_inv_1": {
+  "vectors": 2,
+  "peak_A": 3.867556733894162e-05,
+  "worst_rail_error": 3.9736429924275285e-08
+ },
+ "sg13g2_inv_16": {
+  "vectors": 2,
+  "peak_A": 0.0006524489726871252,
+  "worst_rail_error": 3.9736429924275285e-08
+ },
+ "sg13g2_inv_2": {
+  "vectors": 2,
+  "peak_A": 7.918388291727751e-05,
+  "worst_rail_error": 3.9736429924275285e-08
+ },
+ "sg13g2_inv_4": {
+  "vectors": 2,
+  "peak_A": 0.00016148213762789965,
+  "worst_rail_error": 3.9736429924275285e-08
+ },
+ "sg13g2_inv_8": {
+  "vectors": 2,
+  "peak_A": 0.00032566196750849485,
+  "worst_rail_error": 3.9736429924275285e-08
+ },
+ "sg13g2_dfrbp_1": {
+  "vectors": 14,
+  "peak_A": 0.00036479035043157637,
+  "worst_rail_error": 3.5762786865234375e-07
+ },
+ "sg13g2_dfrbp_2": {
+  "vectors": 14,
+  "peak_A": 0.0003660550864879042,
+  "worst_rail_error": 1.6490618387487999e-06
+ },
+ "sg13g2_dlhq_1": {
+  "vectors": 10,
+  "peak_A": 0.00020343816140666604,
+  "worst_rail_error": 5.960464477539063e-08
+ },
+ "sg13g2_dlhr_1": {
+  "vectors": 11,
+  "peak_A": 0.00023871124722063541,
+  "worst_rail_error": 5.960464477539063e-08
+ },
+ "sg13g2_dlhrq_1": {
+  "vectors": 11,
+  "peak_A": 0.00015855298261158168,
+  "worst_rail_error": 5.960464477539063e-08
+ },
+ "sg13g2_dllr_1": {
+  "vectors": 11,
+  "peak_A": 0.00023866396804805845,
+  "worst_rail_error": 5.960464477539063e-08
+ },
+ "sg13g2_dllrq_1": {
+  "vectors": 11,
+  "peak_A": 0.0001552390167489648,
+  "worst_rail_error": 5.960464477539063e-08
+ },
+ "sg13g2_lgcp_1": {
+  "vectors": 11,
+  "peak_A": 0.0002548512420617044,
+  "worst_rail_error": 6.58081707645882e-08
+ },
+ "sg13g2_sdfbbp_1": {
+  "vectors": 17,
+  "peak_A": 0.000527658557984978,
+  "worst_rail_error": 5.960464477539063e-08
+ },
+ "sg13g2_slgcp_1": {
+  "vectors": 11,
+  "peak_A": 0.0003545999061316252,
+  "worst_rail_error": 6.65789912090986e-08
+ },
+ "sg13g2_sdfrbpq_1": {
+  "vectors": 14,
+  "peak_A": 0.0003960739413741976,
+  "worst_rail_error": 5.960464477539063e-08
+ },
+ "sg13g2_sdfrbpq_2": {
+  "vectors": 14,
+  "peak_A": 0.000396003044443205,
+  "worst_rail_error": 5.960464477539063e-08
+ },
+ "sg13g2_sdfrbp_2": {
+  "vectors": 14,
+  "peak_A": 0.0003901928139384836,
+  "worst_rail_error": 3.7341294500947507e-07
+ },
+ "sg13g2_sdfrbp_1": {
+  "vectors": 14,
+  "peak_A": 0.0003915466950275004,
+  "worst_rail_error": 2.8000099424237474e-07
+ },
+ "sg13g2_dfrbpq_2": {
+  "vectors": 14,
+  "peak_A": 0.00035826300154440105,
+  "worst_rail_error": 3.9736429924275285e-08
+ },
+ "sg13g2_dfrbpq_1": {
+  "vectors": 14,
+  "peak_A": 0.0003598674084059894,
+  "worst_rail_error": 3.9736429924275285e-08
+ },
+ "sg13g2_mux4_1": {
+  "vectors": 64,
+  "peak_A": 0.0006035949336364865,
+  "worst_rail_error": 2.5828679395267784e-07
+ }
+}

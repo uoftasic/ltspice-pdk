@@ -8,6 +8,7 @@ Per case, corner (tt ss ff sf fs) and temperature (-40/27/125 C):
   * at 27 C: noise voltage at G1 fed through 1 kOhm, G2/W at bias, 1 Hz - 100 GHz (V3)
 Report: out/validation/varactor/report.md and summary.json.
 """
+
 from __future__ import annotations
 
 import json
@@ -15,8 +16,8 @@ import sys
 
 import numpy as np
 
-from common import MOS_SECTION, OUT, PDK_COMMIT
-from sim import ng_lib, run_ltspice, run_ngspice
+from common import MOS_SECTION, OUT, PDK_COMMIT, lt_test_deck
+from sim import ng_lib, run_ltspice, run_ngspice, read_raw
 
 VD = OUT / "validation" / "varactor"
 LIB = (OUT / "ihp_sg13g2.lib").resolve().as_posix()
@@ -39,7 +40,7 @@ CASES = [
 
 def deck(body, ng, corner, temp):
     inc = ng_lib({"cornerMOShv.lib": MOS_SECTION[corner]}) if ng else [f'.lib "{LIB}" {corner}']
-    options = OPTS if ng else OPTS + " noopiter gminsteps=0"
+    options = OPTS
     return "\n".join(["* varactor validation", *inc, f".temp {temp}", options, *body, ".end", ""])
 
 
@@ -59,8 +60,14 @@ def ac_body(par):
 
 
 def noise_body(par, v):
-    return [f"VS s 0 {VW + v} ac 1", "RS s g 1k", f"VH h 0 {VW + v}", f"VW w 0 {VW}",
-            f"X0 g w h 0 sg13_hv_svaricap {par}", ".noise v(g) VS dec 5 1 1e11"]
+    return [
+        f"VS s 0 {VW + v} ac 1",
+        "RS s g 1k",
+        f"VH h 0 {VW + v}",
+        f"VW w 0 {VW}",
+        f"X0 g w h 0 sg13_hv_svaricap {par}",
+        ".noise v(g) VS dec 5 1 1e11",
+    ]
 
 
 def score_ac(al, an):
@@ -74,7 +81,9 @@ def score_ac(al, an):
         if np.any(ng.imag == 0) or np.any(lt[rf].real == 0) or np.any(ng[rf].real == 0):
             raise ValueError(f"Cannot measure relative capacitance or Q at V(G)-V(W)={VGW[i]:g} V")
         c_error = max(c_error, float(np.max(np.abs(lt.imag / ng.imag - 1))))
-        q_error = max(q_error, float(np.max(np.abs((lt[rf].imag / lt[rf].real) / (ng[rf].imag / ng[rf].real) - 1))))
+        q_error = max(
+            q_error, float(np.max(np.abs((lt[rf].imag / lt[rf].real) / (ng[rf].imag / ng[rf].real) - 1)))
+        )
         for k in range(4):
             keys = [f"i(v{pin}_{i}_{k})" for pin in "gwhb"]
             col = np.array([an[key] for key in keys])
@@ -86,31 +95,55 @@ def score_ac(al, an):
     return {"c": c_error, "q": q_error, "y": y_error}
 
 
-def compare(case, corner, temp):
-    name, par = case
-    out = VD / name
-    tag = f"{corner}_T{temp}"
-    m = {}
-    dl = run_ltspice(deck(dc_body(par), False, corner, temp), out / "lt", f"dc_{tag}")
-    dn = run_ngspice(deck(dc_body(par), True, corner, temp), out / "ng", f"dc_{tag}")
+def score_dc(dl, dn):
+    for data in (dl, dn):
+        np.testing.assert_allclose(data["v(w)"], np.linspace(-0.8, 5, 59), atol=1e-7, rtol=1e-6)
     rel, ab = 0.0, 0.0
     for src in ("vw", "vb"):
         a, b = dl[f"i({src})"], dn[f"i({src})"]
+        if not np.isfinite([a, b]).all():
+            raise ValueError("Invalid well current")
         big = np.abs(b) > I_FLOOR
         if big.any():
             rel = max(rel, float(np.max(np.abs(a[big] / b[big] - 1))))
         if (~big).any():
             ab = max(ab, float(np.max(np.abs(a[~big] - b[~big]))))
-    m["dc"], m["dc_abs"] = rel, ab
-    al = run_ltspice(deck(ac_body(par), False, corner, temp), out / "lt", f"ac_{tag}")
-    an = run_ngspice(deck(ac_body(par), True, corner, temp), out / "ng", f"ac_{tag}")
+    return {"dc": rel, "dc_abs": ab}
+
+
+def compare(case, corner, temp, cached=False):
+    name, par = case
+    out = VD / name
+    tag = f"{corner}_T{temp}"
+
+    def run(body, ng, mode):
+        path = out / ("ng" if ng else "lt")
+        stem = f"{mode}_{tag}"
+        text = deck(body, ng, corner, temp)
+        if cached:
+            actual = (path / (stem + (".cir" if ng else ".net"))).read_text()
+            if actual != (text if ng else lt_test_deck(text)):
+                raise ValueError("Stale raw deck " + stem)
+            return read_raw((path / f"{stem}.raw").read_bytes())
+        return (run_ngspice if ng else run_ltspice)(text, path, stem)
+
+    dl, dn = [run(dc_body(par), ng, "dc") for ng in (False, True)]
+    m = score_dc(dl, dn)
+    al, an = [run(ac_body(par), ng, "ac") for ng in (False, True)]
     m.update(score_ac(al, an))
     if temp == 27:
         nz = 0.0
         for v in (-1.0, 0.3):
-            nl = run_ltspice(deck(noise_body(par, v), False, corner, temp), out / "lt", f"n{v:+g}_{tag}")
-            nn = run_ngspice(deck(noise_body(par, v), True, corner, temp), out / "ng", f"n{v:+g}_{tag}")
-            nz = max(nz, float(np.max(np.abs(np.abs(nl["v(onoise)"]) / np.abs(nn["v(onoise_spectrum)"]) - 1))))
+            nl, nn = [run(noise_body(par, v), ng, f"n{v:+g}") for ng in (False, True)]
+            for data in (nl, nn):
+                np.testing.assert_allclose(data["frequency"].real, np.logspace(0, 11, 56), rtol=1e-6)
+            if not np.isfinite([nl["v(onoise)"], nn["v(onoise_spectrum)"]]).all() or not np.all(
+                nn["v(onoise_spectrum)"] > 0
+            ):
+                raise ValueError("Invalid noise comparison")
+            nz = max(
+                nz, float(np.max(np.abs(np.abs(nl["v(onoise)"]) / np.abs(nn["v(onoise_spectrum)"]) - 1)))
+            )
         m["noise"] = nz
     return m
 
@@ -118,30 +151,51 @@ def compare(case, corner, temp):
 def report(rows):
     keys = list(TARGET)
     worst = {k: max(r[k] for r in rows if k in r) for k in keys if any(k in r for r in rows)}
-    lines = ["# Varactor validation: LTspice library vs ngspice PDK", "",
-             f"PDK commit `{PDK_COMMIT}`. Reference: ngspice-47, PDK `cornerMOShv.lib` (mosvar: PDK OSDI).", "",
-             "## Worst case against targets", "", "| metric | worst | target | pass |", "|---|---|---|---|"]
+    lines = [
+        "# Varactor validation: LTspice library vs ngspice PDK",
+        "",
+        f"PDK commit `{PDK_COMMIT}`. Reference: ngspice-47, PDK `cornerMOShv.lib` (mosvar: PDK OSDI).",
+        "",
+        "## Worst case against targets",
+        "",
+        "| metric | worst | target | pass |",
+        "|---|---|---|---|",
+    ]
     for k in keys:
         if k not in worst:
             lines.append(f"| {k} | -- | {TARGET[k]:.0e} | not measured |")
             continue
         ok = worst[k] <= TARGET[k]
-        lines.append(f"| {k} | {worst[k]:.2e} | {TARGET[k]:.0e} | "
-                     f"{'yes' if ok else ('named exception' if k in EXCEPTIONS else '**no**')} |")
-    lines += ["",
-              f"- `dc`: I(W), I(bn) for V(W) = -0.8..5 V with both gates tied to W; relative above {I_FLOOR:.0e} A, absolute below (`dc_abs`).",
-              "- `c`: gate-1 capacitance from the imaginary part of Y11, 1 mHz - 100 GHz.",
-              "- `q`: gate-1 quality factor from the ratio of imaginary and real parts of Y11, 1 - 100 GHz.",
-              f"- `y`: 4x4 admittance (G1, W, G2, bn) at V(G)-V(W) = {', '.join(f'{v:g}' for v in VGW)} V, "
-              f"V(W) = {VW:g} V, 1 mHz - 100 GHz; each entry relative to the largest of its column.",
-              "- `noise`: noise voltage at G1 through 1 kOhm at V(G)-V(W) = -1 and 0.3 V, 1 Hz - 100 GHz.",
-              "", "## Named exceptions", ""]
+        lines.append(
+            f"| {k} | {worst[k]:.2e} | {TARGET[k]:.0e} | "
+            f"{'yes' if ok else ('named exception' if k in EXCEPTIONS else '**no**')} |"
+        )
+    lines += [
+        "",
+        f"- `dc`: I(W), I(bn) for V(W) = -0.8..5 V with both gates tied to W; relative above {I_FLOOR:.0e} A, absolute below (`dc_abs`).",
+        "- `c`: gate-1 capacitance from the imaginary part of Y11, 1 mHz - 100 GHz.",
+        "- `q`: gate-1 quality factor from the ratio of imaginary and real parts of Y11, 1 - 100 GHz.",
+        f"- `y`: 4x4 admittance (G1, W, G2, bn) at V(G)-V(W) = {', '.join(f'{v:g}' for v in VGW)} V, "
+        f"V(W) = {VW:g} V, 1 mHz - 100 GHz; each entry relative to the largest of its column.",
+        "- `noise`: noise voltage at G1 through 1 kOhm at V(G)-V(W) = -1 and 0.3 V, 1 Hz - 100 GHz.",
+        "",
+        "## Named exceptions",
+        "",
+    ]
     lines += [f"- `{k}`: {v}" for k, v in EXCEPTIONS.items()] or ["None."]
-    lines += ["", "## All runs", "", "| case | corner | T | " + " | ".join(keys) + " |",
-              "|---|---|---|" + "---|" * len(keys)]
+    lines += [
+        "",
+        "## All runs",
+        "",
+        "| case | corner | T | " + " | ".join(keys) + " |",
+        "|---|---|---|" + "---|" * len(keys),
+    ]
     for r in rows:
-        lines.append(f"| {r['case']} | {r['corner']} | {r['temp']} | " +
-                     " | ".join(f"{r[k]:.1e}" if k in r else "" for k in keys) + " |")
+        lines.append(
+            f"| {r['case']} | {r['corner']} | {r['temp']} | "
+            + " | ".join(f"{r[k]:.1e}" if k in r else "" for k in keys)
+            + " |"
+        )
     VD.mkdir(parents=True, exist_ok=True)
     (VD / "report.md").write_text("\n".join(lines) + "\n", encoding="ascii", newline="\n")
     return worst
@@ -156,7 +210,7 @@ def main(argv):
             continue
         for c in (("tt",) if quick else CORNERS):
             for t in ((27,) if quick else (-40, 27, 125)):
-                m = compare(case, c, t)
+                m = compare(case, c, t, "--cached" in argv)
                 rows.append({"case": case[0], "corner": c, "temp": t, **m})
                 print(case[0], c, t, " ".join(f"{k}={v:.1e}" for k, v in m.items()), flush=True)
     VD.mkdir(parents=True, exist_ok=True)

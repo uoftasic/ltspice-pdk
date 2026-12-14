@@ -1,0 +1,1548 @@
+* IHP SG13G2 libs.ref/sg13g2_stdcell at e73adb4045731ddec21634146d536380057f6a26
+.subckt ihpsc_dantenna a k l=780n w=780n
+.model ihpsc_darea D(tnom=27 is=2.315E-019 n=1.009 rs=2.193E+005 cj0=9.371E-016 m=0.3036 vj=0.696 fc=0.5 xti=5.039 eg=1.20 tt=7.009E-007)
+Ddarea a k ihpsc_darea {l*w/1p}
+.model ihpsc_dperim D(tnom=27 is=3.851E-021 n=1.022 rs=1.688E+006 cj0=1.821E-017 m=0.01923 vj=0.598 xti=3 eg=1.20 tt=7.009E-007)
+Ddperim a k ihpsc_dperim {(l+w)/0.5u}
+.model ihpsc_dcorner D(tnom=27 is=6.502E-021 n=1 rs=4.857E+005 cj0=5e-18 m=0.5 vj=0.7 xti=3 eg=1.20)
+Ddcorner a k ihpsc_dcorner {4}
+.ends ihpsc_dantenna
+.subckt ihpsc_dpantenna a k l=780n w=780n
+.model ihpsc_dparea D(tnom=27 is=8.569E-020 n=1.003 rs=1.728E+005 cj0=8.252E-016 m=0.3171 vj=0.6628 fc=0.5 xti=4.56 eg=1.20 tt=1E-012)
+Ddparea a k ihpsc_dparea {l*w/1p}
+.model ihpsc_dpperim D(tnom=27 is=1.186E-020 n=1.006 rs=1.577E+006 cj0=3.657E-017 m=0.1512 vj=0.5241 xti=4.118 eg=1.20 tt=1E-012)
+Ddpperim a k ihpsc_dpperim {(l+w)/0.5u}
+.model ihpsc_dpcorner D(tnom=27 is=6.965E-021 n=1 rs=4.734E+005 cj0=3e-18 m=0.5 vj=0.7 xti=3 eg=1.20)
+Ddpcorner a k ihpsc_dpcorner {4}
+.ends ihpsc_dpantenna
+************************************************************************
+*
+* Copyright 2023 IHP PDK Authors
+*
+* Licensed under the Apache License, Version 2.0 (the "License");
+* you may not use this file except in compliance with the License.
+* You may obtain a copy of the License at
+*
+*    https://www.apache.org/licenses/LICENSE-2.0
+*
+* Unless required by applicable law or agreed to in writing, software
+* distributed under the License is distributed on an "AS IS" BASIS,
+* WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+* See the License for the specific language governing permissions and
+* limitations under the License.
+*
+************************************************************************
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_a21o_1
+* View name: schematic
+.subckt sg13g2_a21o_1 X A1 A2 B1 VDD VSS
+XN0 net1 A1 net2 VSS ihplogic16
+XN1 net2 A2 VSS VSS ihplogic16
+XN2 net1 B1 VSS VSS ihplogic16
+XN3 X net1 VSS VSS ihplogic17
+XP2 net1 B1 net3 VDD ihplogic24
+XP0 net3 A1 VDD VDD ihplogic24
+XP1 net3 A2 VDD VDD ihplogic24
+XP3 X net1 VDD VDD ihplogic28
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_a21o_2
+* View name: schematic
+.subckt sg13g2_a21o_2 X A1 A2 B1 VDD VSS
+XN0 net1 A1 net2 VSS ihplogic17
+XN1 net2 A2 VSS VSS ihplogic17
+XN2 net1 B1 VSS VSS ihplogic17
+XN3 X net1 VSS VSS ihplogic1
+XP2 net1 B1 net3 VDD ihplogic24
+XP0 net3 A1 VDD VDD ihplogic24
+XP1 net3 A2 VDD VDD ihplogic24
+XP3 X net1 VDD VDD ihplogic34
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_a21oi_1
+* View name: schematic
+.subckt sg13g2_a21oi_1 Y A1 A2 B1 VDD VSS
+XN0 Y B1 VSS VSS ihplogic17
+XN2 net1 A2 VSS VSS ihplogic17
+XN1 Y A1 net1 VSS ihplogic17
+XP2 Y B1 net2 VDD ihplogic28
+XP1 net2 A2 VDD VDD ihplogic28
+XP0 net2 A1 VDD VDD ihplogic28
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_a21oi_2
+* View name: schematic
+.subckt sg13g2_a21oi_2 Y A1 A2 B1 VDD VSS
+XN0 Y B1 VSS VSS ihplogic1
+XN2 net2 A2 VSS VSS ihplogic1
+XN1 Y A1 net2 VSS ihplogic1
+XP2 Y B1 net1 VDD ihplogic34
+XP1 net1 A2 VDD VDD ihplogic34
+XP0 net1 A1 VDD VDD ihplogic34
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_a221oi_1
+* View name: schematic
+.subckt sg13g2_a221oi_1 Y A1 A2 B1 B2 C1 VDD VSS
+XP2 Y C1 net3 VDD ihplogic28
+XP4 net3 B2 net1 VDD ihplogic28
+XP1 net3 B1 net1 VDD ihplogic28
+XP3 net1 A2 VDD VDD ihplogic28
+XP0 net1 A1 VDD VDD ihplogic28
+XN4 Y C1 VSS VSS ihplogic17
+XN3 net4 B2 VSS VSS ihplogic17
+XN2 Y B1 net4 VSS ihplogic17
+XN1 net2 A2 VSS VSS ihplogic17
+XN0 Y A1 net2 VSS ihplogic17
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_and2_1
+* View name: schematic
+.subckt sg13g2_and2_1 X A B VDD VSS
+XN0 net4 A net2 VSS ihplogic16
+XN2 X net4 VSS VSS ihplogic17
+XN1 net2 B VSS VSS ihplogic16
+XP0 net4 B VDD VDD ihplogic45
+XP2 X net4 VDD VDD ihplogic28
+XP1 net4 A VDD VDD ihplogic45
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_and2_2
+* View name: schematic
+.subckt sg13g2_and2_2 X A B VDD VSS
+XN0 net1 A net2 VSS ihplogic16
+XN2 X net1 VSS VSS ihplogic1
+XN1 net2 B VSS VSS ihplogic16
+XP0 net1 B VDD VDD ihplogic45
+XP2 X net1 VDD VDD ihplogic34
+XP1 net1 A VDD VDD ihplogic45
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_and3_1
+* View name: schematic
+.subckt sg13g2_and3_1 X A B C VDD VSS
+XN2 net3 C VSS VSS ihplogic16
+XN3 X net2 VSS VSS ihplogic17
+XN0 net2 A net1 VSS ihplogic16
+XN1 net1 B net3 VSS ihplogic16
+XP3 X net2 VDD VDD ihplogic28
+XP1 net2 B VDD VDD ihplogic45
+XP2 net2 A VDD VDD ihplogic45
+XP0 net2 C VDD VDD ihplogic45
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_and3_2
+* View name: schematic
+.subckt sg13g2_and3_2 X A B C VDD VSS
+XN2 net3 C VSS VSS ihplogic16
+XN3 X net2 VSS VSS ihplogic1
+XN0 net2 A net1 VSS ihplogic16
+XN1 net1 B net3 VSS ihplogic16
+XP3 X net2 VDD VDD ihplogic34
+XP1 net2 B VDD VDD ihplogic45
+XP2 net2 A VDD VDD ihplogic45
+XP0 net2 C VDD VDD ihplogic45
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_and4_1
+* View name: schematic
+.subckt sg13g2_and4_1 X A B C D VDD VSS
+XN3 net17 D VSS VSS ihplogic16
+XN2 net16 C net17 VSS ihplogic16
+XN1 net15 B net16 VSS ihplogic16
+XN0 net1 A net15 VSS ihplogic16
+XN4 X net1 VSS VSS ihplogic17
+XP3 net1 A VDD VDD ihplogic45
+XP4 X net1 VDD VDD ihplogic28
+XP0 net1 D VDD VDD ihplogic45
+XP1 net1 C VDD VDD ihplogic45
+XP2 net1 B VDD VDD ihplogic45
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_and4_2
+* View name: schematic
+.subckt sg13g2_and4_2 X A B C D VDD VSS
+XN3 net17 D VSS VSS ihplogic16
+XN2 net16 C net17 VSS ihplogic16
+XN1 net15 B net16 VSS ihplogic16
+XN0 net1 A net15 VSS ihplogic16
+XN4 X net1 VSS VSS ihplogic1
+XP3 net1 A VDD VDD ihplogic45
+XP4 X net1 VDD VDD ihplogic34
+XP0 net1 D VDD VDD ihplogic45
+XP1 net1 C VDD VDD ihplogic45
+XP2 net1 B VDD VDD ihplogic45
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_antennanp
+* View name: schematic
+.subckt sg13g2_antennanp A VDD VSS
+XD1 VSS A ihpsc_dantenna l=780n w=780n
+XD0 A VDD ihpsc_dpantenna l=1.34u w=1.05u
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_buf_1
+* View name: schematic
+.subckt sg13g2_buf_1 X A VDD VSS
+XN0 net1 A VSS VSS ihplogic15
+XN1 X net1 VSS VSS ihplogic17
+XP1 X net1 VDD VDD ihplogic28
+XP0 net1 A VDD VDD ihplogic45
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_buf_16
+* View name: schematic
+.subckt sg13g2_buf_16 X A VDD VSS
+XN0 net1 A VSS VSS ihplogic9
+XN1 X net1 VSS VSS ihplogic2
+XP1 X net1 VDD VDD ihplogic32
+XP0 net1 A VDD VDD ihplogic41
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_buf_2
+* View name: schematic
+.subckt sg13g2_buf_2 X A VDD VSS
+XN0 net1 A VSS VSS ihplogic16
+XN1 X net1 VSS VSS ihplogic1
+XP1 X net1 VDD VDD ihplogic34
+XP0 net1 A VDD VDD ihplogic24
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_buf_4
+* View name: schematic
+.subckt sg13g2_buf_4 X A VDD VSS
+XN0 net1 A VSS VSS ihplogic17
+XN1 X net1 VSS VSS ihplogic4
+XP1 X net1 VDD VDD ihplogic38
+XP0 net1 A VDD VDD ihplogic31
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_buf_8
+* View name: schematic
+.subckt sg13g2_buf_8 X A VDD VSS
+XN0 net1 A VSS VSS ihplogic3
+XN1 X net1 VSS VSS ihplogic14
+XP1 X net1 VDD VDD ihplogic44
+XP0 net1 A VDD VDD ihplogic35
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_decap_4
+* View name: schematic
+.subckt sg13g2_decap_4 VDD VSS
+XN0 VSS VDD VSS VSS ihplogic10
+XP0 VDD VSS VDD VDD ihplogic23
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_decap_8
+* View name: schematic
+.subckt sg13g2_decap_8 VDD VSS
+XN0 VSS VDD VSS VSS ihplogic21
+XP0 VDD VSS VDD VDD ihplogic33
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_dfrbp_1
+* View name: schematic
+.subckt sg13g2_dfrbp_1 Q Q_N CLK D RESET_B VDD VSS
+XN11 net12 net2 VSS VSS ihplogic11
+XN10 net5 clkneg net12 VSS ihplogic11
+XN12 net2 net5 net11 VSS ihplogic11
+XN13 net11 RESET_B VSS VSS ihplogic11
+XN14 Q_N net5 VSS VSS ihplogic17
+XN0 Db D net10 VSS ihplogic11
+XN1 net10 RESET_B VSS VSS ihplogic11
+XN4 Db clkneg net6 VSS ihplogic11
+XN5 net6 clkpos net9 VSS ihplogic11
+XN6 net9 net4 net8 VSS ihplogic11
+XN7 net8 RESET_B VSS VSS ihplogic11
+XN8 net4 net6 VSS VSS ihplogic17
+XN2 clkneg CLK VSS VSS ihplogic17
+XN9 net4 clkpos net5 VSS ihplogic17
+XN3 clkpos clkneg VSS VSS ihplogic17
+XN16 Q net1 VSS VSS ihplogic17
+XN15 net1 net5 VSS VSS ihplogic17
+XP11 net5 clkpos net3 VDD ihplogic39
+XP12 net2 net5 VDD VDD ihplogic39
+XP13 net2 RESET_B VDD VDD ihplogic39
+XP14 Q_N net5 VDD VDD ihplogic28
+XP4 Db clkpos net6 VDD ihplogic39
+XP0 Db RESET_B VDD VDD ihplogic39
+XP1 Db D VDD VDD ihplogic39
+XP5 net7 net4 VDD VDD ihplogic39
+XP6 net6 clkneg net7 VDD ihplogic39
+XP7 net6 RESET_B VDD VDD ihplogic39
+XP2 clkneg CLK VDD VDD ihplogic28
+XP3 clkpos clkneg VDD VDD ihplogic28
+XP8 net4 net6 VDD VDD ihplogic24
+XP9 net4 clkneg net5 VDD ihplogic24
+XP16 Q net1 VDD VDD ihplogic28
+XP10 net3 net2 VDD VDD ihplogic39
+XP15 net1 net5 VDD VDD ihplogic28
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_dfrbp_2
+* View name: schematic
+.subckt sg13g2_dfrbp_2 Q Q_N CLK D RESET_B VDD VSS
+XN11 net12 net2 VSS VSS ihplogic11
+XN10 net5 clkneg net12 VSS ihplogic11
+XN12 net2 net5 net11 VSS ihplogic11
+XN13 net11 RESET_B VSS VSS ihplogic11
+XN14 Q_N net5 VSS VSS ihplogic1
+XN0 Db D net10 VSS ihplogic11
+XN1 net10 RESET_B VSS VSS ihplogic11
+XN4 Db clkneg net6 VSS ihplogic11
+XN5 net6 clkpos net9 VSS ihplogic11
+XN6 net9 net4 net8 VSS ihplogic11
+XN7 net8 RESET_B VSS VSS ihplogic11
+XN8 net4 net6 VSS VSS ihplogic17
+XN2 clkneg CLK VSS VSS ihplogic17
+XN9 net4 clkpos net5 VSS ihplogic17
+XN3 clkpos clkneg VSS VSS ihplogic17
+XN16 Q net1 VSS VSS ihplogic1
+XN15 net1 net5 VSS VSS ihplogic16
+XP11 net5 clkpos net3 VDD ihplogic39
+XP12 net2 net5 VDD VDD ihplogic39
+XP13 net2 RESET_B VDD VDD ihplogic39
+XP14 Q_N net5 VDD VDD ihplogic34
+XP4 Db clkpos net6 VDD ihplogic39
+XP0 Db RESET_B VDD VDD ihplogic39
+XP1 Db D VDD VDD ihplogic39
+XP5 net7 net4 VDD VDD ihplogic39
+XP6 net6 clkneg net7 VDD ihplogic39
+XP7 net6 RESET_B VDD VDD ihplogic39
+XP2 clkneg CLK VDD VDD ihplogic28
+XP3 clkpos clkneg VDD VDD ihplogic28
+XP8 net4 net6 VDD VDD ihplogic24
+XP9 net4 clkneg net5 VDD ihplogic24
+XP16 Q net1 VDD VDD ihplogic34
+XP10 net3 net2 VDD VDD ihplogic39
+XP15 net1 net5 VDD VDD ihplogic24
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_dlhq_1
+* View name: schematic
+.subckt sg13g2_dlhq_1 Q D GATE VDD VSS
+XP8 Q qint_b VDD VDD ihplogic28
+XP6 qint GATE_BB net8 VDD ihplogic39
+XP7 qint_b qint VDD VDD ihplogic28
+XP2 Db D VDD VDD ihplogic45
+XP0 GATE_B GATE VDD VDD ihplogic45
+XP1 GATE_BB GATE_B VDD VDD ihplogic45
+XP5 net8 qint_b VDD VDD ihplogic39
+XP4 net4 GATE_B qint VDD ihplogic24
+XP3 net4 Db VDD VDD ihplogic24
+XN0 GATE_B GATE VSS VSS ihplogic17
+XN1 GATE_BB GATE_B VSS VSS ihplogic17
+XN5 qint GATE_B net9 VSS ihplogic11
+XN8 Q qint_b VSS VSS ihplogic17
+XN4 net7 Db VSS VSS ihplogic17
+XN6 net9 qint_b VSS VSS ihplogic11
+XN7 qint_b qint VSS VSS ihplogic17
+XN3 qint GATE_BB net7 VSS ihplogic17
+XN2 Db D VSS VSS ihplogic15
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_dlhr_1
+* View name: schematic
+.subckt sg13g2_dlhr_1 Q Q_N D GATE RESET_B VDD VSS
+XP8 qint_b RESET_B VDD VDD ihplogic28
+XP9 Q qint_b VDD VDD ihplogic28
+XP6 qint GATE_BB net11 VDD ihplogic39
+XP5 net11 qint_b VDD VDD ihplogic39
+XP4 qint GATE_B net2 VDD ihplogic24
+XP3 net2 Db VDD VDD ihplogic24
+XP2 Db D VDD VDD ihplogic45
+XP0 GATE_B GATE VDD VDD ihplogic45
+XP11 Q_N qintn_b VDD VDD ihplogic28
+XP7 qint_b qint VDD VDD ihplogic28
+XP1 GATE_BB GATE_B VDD VDD ihplogic45
+XP10 qintn_b qint_b VDD VDD ihplogic45
+XN7 qint_b qint net9 VSS ihplogic17
+XN8 net9 RESET_B VSS VSS ihplogic17
+XN5 qint GATE_B net7 VSS ihplogic11
+XN6 net7 qint_b VSS VSS ihplogic11
+XN9 Q qint_b VSS VSS ihplogic17
+XN3 qint GATE_BB net1 VSS ihplogic16
+XN4 net1 Db VSS VSS ihplogic16
+XN2 Db D VSS VSS ihplogic15
+XN0 GATE_B GATE VSS VSS ihplogic17
+XN11 Q_N qintn_b VSS VSS ihplogic17
+XN1 GATE_BB GATE_B VSS VSS ihplogic17
+XN10 qintn_b qint_b VSS VSS ihplogic15
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_dlhrq_1
+* View name: schematic
+.subckt sg13g2_dlhrq_1 Q D GATE RESET_B VDD VSS
+XN8 net116 RESET_B VSS VSS ihplogic17
+XN9 Q qint_b VSS VSS ihplogic17
+XN1 GATE_BB GATE_B VSS VSS ihplogic17
+XN5 qint GATE_B net89 VSS ihplogic11
+XN7 qint_b qint net116 VSS ihplogic17
+XN2 Db D VSS VSS ihplogic15
+XN4 net61 Db VSS VSS ihplogic16
+XN3 qint GATE_BB net61 VSS ihplogic16
+XN6 net89 qint_b VSS VSS ihplogic11
+XN0 GATE_B GATE VSS VSS ihplogic17
+XP3 net60 Db VDD VDD ihplogic24
+XP8 qint_b RESET_B VDD VDD ihplogic24
+XP6 qint GATE_BB net92 VDD ihplogic39
+XP9 Q qint_b VDD VDD ihplogic28
+XP5 net92 qint_b VDD VDD ihplogic39
+XP0 GATE_B GATE VDD VDD ihplogic45
+XP2 Db D VDD VDD ihplogic45
+XP4 qint GATE_B net60 VDD ihplogic24
+XP1 GATE_BB GATE_B VDD VDD ihplogic45
+XP7 qint_b qint VDD VDD ihplogic24
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_dllr_1
+* View name: schematic
+.subckt sg13g2_dllr_1 Q Q_N D GATE_N RESET_B VDD VSS
+XN2 Db D VSS VSS ihplogic15
+XN0 gnb GATE_N VSS VSS ihplogic17
+XN1 gnbb gnb VSS VSS ihplogic17
+XN6 net89 qint_b VSS VSS ihplogic11
+XN7 qint_b qint net116 VSS ihplogic17
+XN8 net116 RESET_B VSS VSS ihplogic17
+XN5 qint gnbb net89 VSS ihplogic11
+XN11 Q_N qintn_b VSS VSS ihplogic17
+XN3 qint gnb net61 VSS ihplogic16
+XN10 qintn_b qint_b VSS VSS ihplogic15
+XN4 net61 Db VSS VSS ihplogic16
+XN9 Q qint_b VSS VSS ihplogic17
+XP1 gnbb gnb VDD VDD ihplogic45
+XP4 qint gnbb net60 VDD ihplogic24
+XP10 qintn_b qint_b VDD VDD ihplogic45
+XP11 Q_N qintn_b VDD VDD ihplogic28
+XP3 net60 Db VDD VDD ihplogic24
+XP5 net92 qint_b VDD VDD ihplogic39
+XP8 qint_b RESET_B VDD VDD ihplogic28
+XP2 Db D VDD VDD ihplogic45
+XP0 gnb GATE_N VDD VDD ihplogic45
+XP9 Q qint_b VDD VDD ihplogic28
+XP6 qint gnb net92 VDD ihplogic39
+XP7 qint_b qint VDD VDD ihplogic28
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_dllrq_1
+* View name: schematic
+.subckt sg13g2_dllrq_1 Q D GATE_N RESET_B VDD VSS
+XN5 qint gnbb net89 VSS ihplogic11
+XN3 qint gnb net61 VSS ihplogic16
+XN8 net116 RESET_B VSS VSS ihplogic17
+XN9 Q qint_b VSS VSS ihplogic17
+XN4 net61 Db VSS VSS ihplogic16
+XN6 net89 qint_b VSS VSS ihplogic11
+XN7 qint_b qint net116 VSS ihplogic17
+XN2 Db D VSS VSS ihplogic15
+XN0 gnb GATE_N VSS VSS ihplogic17
+XN1 gnbb gnb VSS VSS ihplogic17
+XP3 net59 Db VDD VDD ihplogic24
+XP8 qint_b RESET_B VDD VDD ihplogic24
+XP0 gnb GATE_N VDD VDD ihplogic45
+XP5 net92 qint_b VDD VDD ihplogic39
+XP7 qint_b qint VDD VDD ihplogic24
+XP9 Q qint_b VDD VDD ihplogic28
+XP4 qint gnbb net59 VDD ihplogic24
+XP2 Db D VDD VDD ihplogic45
+XP1 gnbb gnb VDD VDD ihplogic45
+XP6 qint gnb net92 VDD ihplogic39
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_dlygate4sd1_1
+* View name: schematic
+.subckt sg13g2_dlygate4sd1_1 X A VDD VSS
+XP3 X net3 VDD VDD ihplogic28
+XP2 net3 net2 VDD VDD ihplogic24
+XP1 net2 net1 VDD VDD ihplogic24
+XP0 net1 A VDD VDD ihplogic39
+XN3 X net3 VSS VSS ihplogic17
+XN2 net3 net2 VSS VSS ihplogic11
+XN1 net2 net1 VSS VSS ihplogic11
+XN0 net1 A VSS VSS ihplogic11
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_dlygate4sd2_1
+* View name: schematic
+.subckt sg13g2_dlygate4sd2_1 X A VDD VSS
+XP3 X net3 VDD VDD ihplogic28
+XP2 net3 net2 VDD VDD ihplogic25
+XP1 net2 net1 VDD VDD ihplogic25
+XP0 net1 A VDD VDD ihplogic39
+XN3 X net3 VSS VSS ihplogic17
+XN2 net3 net2 VSS VSS ihplogic12
+XN1 net2 net1 VSS VSS ihplogic12
+XN0 net1 A VSS VSS ihplogic11
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_dlygate4sd3_1
+* View name: schematic
+.subckt sg13g2_dlygate4sd3_1 X A VDD VSS
+XP3 X net3 VDD VDD ihplogic28
+XP2 net3 net2 VDD VDD ihplogic26
+XP1 net2 net1 VDD VDD ihplogic26
+XP0 net1 A VDD VDD ihplogic39
+XN3 X net3 VSS VSS ihplogic17
+XN2 net3 net2 VSS VSS ihplogic13
+XN1 net2 net1 VSS VSS ihplogic13
+XN0 net1 A VSS VSS ihplogic11
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_ebufn_2
+* View name: schematic
+.subckt sg13g2_ebufn_2 Z A TE_B VDD VSS
+XN3 net4 net3 VSS VSS ihplogic1
+XN2 Z net1 net4 VSS ihplogic1
+XN1 net3 TE_B VSS VSS ihplogic16
+XN0 net1 A VSS VSS ihplogic16
+XP2 net2 TE_B VDD VDD ihplogic34
+XP3 Z net1 net2 VDD ihplogic34
+XP1 net3 TE_B VDD VDD ihplogic24
+XP0 net1 A VDD VDD ihplogic24
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_ebufn_4
+* View name: schematic
+.subckt sg13g2_ebufn_4 Z A TE_B VDD VSS
+XN0 net23 A VSS VSS ihplogic17
+XN1 net21 TE_B VSS VSS ihplogic17
+XN2 Z net23 net22 VSS ihplogic4
+XN3 net22 net21 VSS VSS ihplogic4
+XP0 net23 A VDD VDD ihplogic28
+XP1 net21 TE_B VDD VDD ihplogic28
+XP3 Z net23 net24 VDD ihplogic38
+XP2 net24 TE_B VDD VDD ihplogic38
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_ebufn_8
+* View name: schematic
+.subckt sg13g2_ebufn_8 Z A TE_B VDD VSS
+XN3 net23 net22 VSS VSS ihplogic14
+XN2 Z net21 net23 VSS ihplogic14
+XN1 net22 TE_B VSS VSS ihplogic17
+XN0 net21 A VSS VSS ihplogic1
+XP2 net24 TE_B VDD VDD ihplogic44
+XP3 Z net21 net24 VDD ihplogic44
+XP1 net22 TE_B VDD VDD ihplogic28
+XP0 net21 A VDD VDD ihplogic34
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_einvn_2
+* View name: schematic
+.subckt sg13g2_einvn_2 Z A TE_B VDD VSS
+XN0 TE TE_B VSS VSS ihplogic11
+XN2 net1 TE VSS VSS ihplogic1
+XN1 Z A net1 VSS ihplogic1
+XP0 TE TE_B VDD VDD ihplogic42
+XP1 net2 TE_B VDD VDD ihplogic34
+XP2 Z A net2 VDD ihplogic34
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_einvn_4
+* View name: schematic
+.subckt sg13g2_einvn_4 Z A TE_B VDD VSS
+XN2 net16 TE VSS VSS ihplogic4
+XN0 TE TE_B VSS VSS ihplogic17
+XN1 Z A net16 VSS ihplogic4
+XP0 TE TE_B VDD VDD ihplogic28
+XP1 net17 TE_B VDD VDD ihplogic38
+XP2 Z A net17 VDD ihplogic38
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_einvn_8
+* View name: schematic
+.subckt sg13g2_einvn_8 Z A TE_B VDD VSS
+XN1 Z A net29 VSS ihplogic14
+XN0 TE TE_B VSS VSS ihplogic17
+XN2 net29 TE VSS VSS ihplogic14
+XP1 net28 TE_B VDD VDD ihplogic44
+XP2 Z A net28 VDD ihplogic44
+XP0 TE TE_B VDD VDD ihplogic28
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_inv_1
+* View name: schematic
+.subckt sg13g2_inv_1 Y A VDD VSS
+XN0 Y A VSS VSS ihplogic17
+XP0 Y A VDD VDD ihplogic28
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_inv_16
+* View name: schematic
+.subckt sg13g2_inv_16 Y A VDD VSS
+XN0 Y A VSS VSS ihplogic2
+XP0 Y A VDD VDD ihplogic32
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_inv_2
+* View name: schematic
+.subckt sg13g2_inv_2 Y A VDD VSS
+XN0 Y A VSS VSS ihplogic1
+XP0 Y A VDD VDD ihplogic34
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_inv_4
+* View name: schematic
+.subckt sg13g2_inv_4 Y A VDD VSS
+XP0 Y A VDD VDD ihplogic38
+XN0 Y A VSS VSS ihplogic4
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_inv_8
+* View name: schematic
+.subckt sg13g2_inv_8 Y A VDD VSS
+XN0 Y A VSS VSS ihplogic14
+XP0 Y A VDD VDD ihplogic44
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_lgcp_1
+* View name: schematic
+.subckt sg13g2_lgcp_1 GCLK CLK GATE VDD VSS
+XP1 CLKBB CLKB VDD VDD ihplogic45
+XP3 net1 CLKBB net4 VDD ihplogic24
+XP4 int_GATE net1 VDD VDD ihplogic28
+XP2 net4 GATE VDD VDD ihplogic24
+XP8 net3 int_GATE VDD VDD ihplogic45
+XP9 GCLK net3 VDD VDD ihplogic28
+XP6 net1 CLKB net6 VDD ihplogic39
+XP0 CLKB CLK VDD VDD ihplogic45
+XP7 net3 CLK VDD VDD ihplogic45
+XP5 net6 int_GATE VDD VDD ihplogic39
+XN9 GCLK net3 VSS VSS ihplogic17
+XN7 net3 int_GATE net5 VSS ihplogic16
+XN4 int_GATE net1 VSS VSS ihplogic17
+XN1 CLKBB CLKB VSS VSS ihplogic17
+XN6 net7 int_GATE VSS VSS ihplogic11
+XN3 net2 GATE VSS VSS ihplogic16
+XN5 net1 CLKBB net7 VSS ihplogic11
+XN0 CLKB CLK VSS VSS ihplogic17
+XN8 net5 CLK VSS VSS ihplogic16
+XN2 net1 CLKB net2 VSS ihplogic16
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_mux2_1
+* View name: schematic
+.subckt sg13g2_mux2_1 X A0 A1 S VDD VSS
+XP1 net4 S VDD VDD ihplogic24
+XP5 X net6 VDD VDD ihplogic28
+XP4 net6 A1 net5 VDD ihplogic24
+XP0 Sb S VDD VDD ihplogic45
+XP3 net5 Sb VDD VDD ihplogic24
+XP2 net6 A0 net4 VDD ihplogic24
+XN4 net3 S VSS VSS ihplogic17
+XN2 net1 Sb VSS VSS ihplogic17
+XN5 X net6 VSS VSS ihplogic17
+XN0 Sb S VSS VSS ihplogic15
+XN3 net6 A1 net3 VSS ihplogic17
+XN1 net6 A0 net1 VSS ihplogic17
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_mux2_2
+* View name: schematic
+.subckt sg13g2_mux2_2 X A0 A1 S VDD VSS
+XP1 net4 S VDD VDD ihplogic24
+XP5 X net6 VDD VDD ihplogic34
+XP4 net6 A1 net5 VDD ihplogic24
+XP0 Sb S VDD VDD ihplogic45
+XP3 net5 Sb VDD VDD ihplogic24
+XP2 net6 A0 net4 VDD ihplogic24
+XN4 net3 S VSS VSS ihplogic17
+XN2 net1 Sb VSS VSS ihplogic17
+XN5 X net6 VSS VSS ihplogic1
+XN0 Sb S VSS VSS ihplogic15
+XN3 net6 A1 net3 VSS ihplogic17
+XN1 net6 A0 net1 VSS ihplogic17
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_mux4_1
+* View name: schematic
+.subckt sg13g2_mux4_1 X A0 A1 A2 A3 S0 S1 VDD VSS
+XN12 X Xb VSS VSS ihplogic17
+XN2 low S0b net7 VSS ihplogic16
+XN3 net7 A0 VSS VSS ihplogic16
+XN6 low S1b Xb VSS ihplogic16
+XN11 high S1 Xb VSS ihplogic16
+XN10 net4 A3 VSS VSS ihplogic16
+XN9 high S0 net4 VSS ihplogic16
+XN8 net6 A2 VSS VSS ihplogic16
+XN7 high S0b net6 VSS ihplogic16
+XN5 net2 A1 VSS VSS ihplogic16
+XN4 low S0 net2 VSS ihplogic16
+XN1 S1b S1 VSS VSS ihplogic16
+XN0 S0b S0 VSS VSS ihplogic16
+XP6 low S1 Xb VDD ihplogic24
+XP11 high S1b Xb VDD ihplogic24
+XP12 X Xb VDD VDD ihplogic28
+XP10 high S0b net3 VDD ihplogic24
+XP9 net3 A3 VDD VDD ihplogic24
+XP8 high S0 net5 VDD ihplogic24
+XP7 net5 A2 VDD VDD ihplogic24
+XP2 net8 A0 VDD VDD ihplogic24
+XP3 low S0 net8 VDD ihplogic24
+XP1 S1b S1 VDD VDD ihplogic24
+XP0 S0b S0 VDD VDD ihplogic24
+XP5 low S0b net1 VDD ihplogic24
+XP4 net1 A1 VDD VDD ihplogic24
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_nand2_1
+* View name: schematic
+.subckt sg13g2_nand2_1 Y A B VDD VSS
+XP1 Y B VDD VDD ihplogic28
+XP0 Y A VDD VDD ihplogic28
+XN1 net1 B VSS VSS ihplogic17
+XN0 Y A net1 VSS ihplogic17
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_nand2_2
+* View name: schematic
+.subckt sg13g2_nand2_2 Y A B VDD VSS
+XP1 Y B VDD VDD ihplogic34
+XP0 Y A VDD VDD ihplogic34
+XN1 net1 B VSS VSS ihplogic0
+XN0 Y A net1 VSS ihplogic0
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_nand2b_1
+* View name: schematic
+.subckt sg13g2_nand2b_1 Y A_N B VDD VSS
+XP2 Y net2 VDD VDD ihplogic28
+XP1 net2 A_N VDD VDD ihplogic45
+XP0 Y B VDD VDD ihplogic28
+XN1 Y net2 net1 VSS ihplogic17
+XN0 net2 A_N VSS VSS ihplogic15
+XN2 net1 B VSS VSS ihplogic17
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_nand2b_2
+* View name: schematic
+.subckt sg13g2_nand2b_2 Y A_N B VDD VSS
+XP2 Y A VDD VDD ihplogic34
+XP0 A A_N VDD VDD ihplogic45
+XP1 Y B VDD VDD ihplogic34
+XN1 Y B net1 VSS ihplogic0
+XN0 A A_N VSS VSS ihplogic15
+XN2 net1 A VSS VSS ihplogic0
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_nand3_1
+* View name: schematic
+.subckt sg13g2_nand3_1 Y A B C VDD VSS
+XP0 Y A VDD VDD ihplogic28
+XP1 Y B VDD VDD ihplogic28
+XP2 Y C VDD VDD ihplogic28
+XN1 net2 B net3 VSS ihplogic17
+XN2 net3 C VSS VSS ihplogic17
+XN0 Y A net2 VSS ihplogic17
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_nand3b_1
+* View name: schematic
+.subckt sg13g2_nand3b_1 Y A_N B C VDD VSS
+XP0 net1 A_N VDD VDD ihplogic45
+XP1 Y net1 VDD VDD ihplogic28
+XP2 Y B VDD VDD ihplogic28
+XP3 Y C VDD VDD ihplogic28
+XN2 net2 B net3 VSS ihplogic17
+XN3 net3 C VSS VSS ihplogic17
+XN0 net1 A_N VSS VSS ihplogic15
+XN1 Y net1 net2 VSS ihplogic17
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_nand4_1
+* View name: schematic
+.subckt sg13g2_nand4_1 Y A B C D VDD VSS
+XP3 Y D VDD VDD ihplogic28
+XP0 Y A VDD VDD ihplogic28
+XP1 Y B VDD VDD ihplogic28
+XP2 Y C VDD VDD ihplogic28
+XN1 net2 B net3 VSS ihplogic17
+XN2 net3 C net5 VSS ihplogic17
+XN0 Y A net2 VSS ihplogic17
+XN3 net5 D VSS VSS ihplogic17
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_nor2_1
+* View name: schematic
+.subckt sg13g2_nor2_1 Y A B VDD VSS
+XN0 Y A VSS VSS ihplogic17
+XN1 Y B VSS VSS ihplogic17
+XP0 net1 A VDD VDD ihplogic28
+XP1 Y B net1 VDD ihplogic28
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_nor2_2
+* View name: schematic
+.subckt sg13g2_nor2_2 Y A B VDD VSS
+XN0 Y A VSS VSS ihplogic1
+XN1 Y B VSS VSS ihplogic1
+XP0 net1 A VDD VDD ihplogic34
+XP1 Y B net1 VDD ihplogic34
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_nor2b_1
+* View name: schematic
+.subckt sg13g2_nor2b_1 Y A B_N VDD VSS
+XN0 B B_N VSS VSS ihplogic15
+XN1 Y A VSS VSS ihplogic17
+XN2 Y B VSS VSS ihplogic17
+XP0 B B_N VDD VDD ihplogic45
+XP1 net1 B VDD VDD ihplogic28
+XP2 Y A net1 VDD ihplogic28
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_nor2b_2
+* View name: schematic
+.subckt sg13g2_nor2b_2 Y A B_N VDD VSS
+XN0 B B_N VSS VSS ihplogic16
+XN1 Y A VSS VSS ihplogic0
+XN2 Y B VSS VSS ihplogic0
+XP0 B B_N VDD VDD ihplogic24
+XP1 net1 B VDD VDD ihplogic34
+XP2 Y A net1 VDD ihplogic34
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_nor3_1
+* View name: schematic
+.subckt sg13g2_nor3_1 Y A B C VDD VSS
+XP2 Y C net2 VDD ihplogic28
+XP1 net2 B net3 VDD ihplogic28
+XP0 net3 A VDD VDD ihplogic28
+XN0 Y A VSS VSS ihplogic19
+XN1 Y B VSS VSS ihplogic19
+XN2 Y C VSS VSS ihplogic19
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_nor3_2
+* View name: schematic
+.subckt sg13g2_nor3_2 Y A B C VDD VSS
+XP2 Y C net2 VDD ihplogic34
+XP1 net2 B net3 VDD ihplogic34
+XP0 net3 A VDD VDD ihplogic34
+XN0 Y A VSS VSS ihplogic1
+XN1 Y B VSS VSS ihplogic1
+XN2 Y C VSS VSS ihplogic1
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_nor4_1
+* View name: schematic
+.subckt sg13g2_nor4_1 Y A B C D VDD VSS
+XP0 net3 A VDD VDD ihplogic28
+XP1 net2 B net3 VDD ihplogic28
+XP2 net1 C net2 VDD ihplogic28
+XP3 Y D net1 VDD ihplogic28
+XN0 Y A VSS VSS ihplogic17
+XN3 Y D VSS VSS ihplogic17
+XN1 Y B VSS VSS ihplogic17
+XN2 Y C VSS VSS ihplogic17
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_nor4_2
+* View name: schematic
+.subckt sg13g2_nor4_2 Y A B C D VDD VSS
+XP0 net3 A VDD VDD ihplogic34
+XP1 net2 B net3 VDD ihplogic34
+XP2 net1 C net2 VDD ihplogic34
+XP3 Y D net1 VDD ihplogic34
+XN0 Y A VSS VSS ihplogic1
+XN3 Y D VSS VSS ihplogic1
+XN1 Y B VSS VSS ihplogic1
+XN2 Y C VSS VSS ihplogic1
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_o21ai_1
+* View name: schematic
+.subckt sg13g2_o21ai_1 Y A1 A2 B1 VDD VSS
+XP0 net14 A1 VDD VDD ihplogic29
+XP1 Y A2 net14 VDD ihplogic29
+XP2 Y B1 VDD VDD ihplogic29
+XN0 net1 A2 VSS VSS ihplogic18
+XN2 net1 A1 VSS VSS ihplogic18
+XN1 Y B1 net1 VSS ihplogic18
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_or2_1
+* View name: schematic
+.subckt sg13g2_or2_1 X A B VDD VSS
+XP1 net2 B net3 VDD ihplogic45
+XP0 net3 A VDD VDD ihplogic45
+XP2 X net2 VDD VDD ihplogic28
+XN1 net2 A VSS VSS ihplogic15
+XN0 net2 B VSS VSS ihplogic15
+XN2 X net2 VSS VSS ihplogic17
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_or2_2
+* View name: schematic
+.subckt sg13g2_or2_2 X A B VDD VSS
+XP1 net2 B net3 VDD ihplogic45
+XP0 net3 A VDD VDD ihplogic45
+XP2 X net2 VDD VDD ihplogic34
+XN1 net2 A VSS VSS ihplogic15
+XN0 net2 B VSS VSS ihplogic15
+XN2 X net2 VSS VSS ihplogic1
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_or3_1
+* View name: schematic
+.subckt sg13g2_or3_1 X A B C VDD VSS
+XN2 net1 C VSS VSS ihplogic15
+XN3 X net1 VSS VSS ihplogic17
+XN1 net1 B VSS VSS ihplogic15
+XN0 net1 A VSS VSS ihplogic15
+XP3 X net1 VDD VDD ihplogic28
+XP1 net9 B net12 VDD ihplogic24
+XP0 net12 A VDD VDD ihplogic24
+XP2 net1 C net9 VDD ihplogic24
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_or3_2
+* View name: schematic
+.subckt sg13g2_or3_2 X A B C VDD VSS
+XN2 net1 C VSS VSS ihplogic15
+XN3 X net1 VSS VSS ihplogic1
+XN1 net1 B VSS VSS ihplogic15
+XN0 net1 A VSS VSS ihplogic15
+XP3 X net1 VDD VDD ihplogic34
+XP1 net9 B net12 VDD ihplogic24
+XP0 net12 A VDD VDD ihplogic24
+XP2 net1 C net9 VDD ihplogic24
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_or4_1
+* View name: schematic
+.subckt sg13g2_or4_1 X A B C D VDD VSS
+XN4 X net1 VSS VSS ihplogic17
+XN3 net1 D VSS VSS ihplogic15
+XN2 net1 C VSS VSS ihplogic15
+XN1 net1 B VSS VSS ihplogic15
+XN0 net1 A VSS VSS ihplogic15
+XP0 net4 A VDD VDD ihplogic24
+XP1 net3 B net4 VDD ihplogic24
+XP2 net2 C net3 VDD ihplogic24
+XP3 net1 D net2 VDD ihplogic24
+XP4 X net1 VDD VDD ihplogic28
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_or4_2
+* View name: schematic
+.subckt sg13g2_or4_2 X A B C D VDD VSS
+XN4 X net1 VSS VSS ihplogic1
+XN3 net1 D VSS VSS ihplogic15
+XN2 net1 C VSS VSS ihplogic15
+XN1 net1 B VSS VSS ihplogic15
+XN0 net1 A VSS VSS ihplogic15
+XP0 net4 A VDD VDD ihplogic24
+XP1 net3 B net4 VDD ihplogic24
+XP2 net2 C net3 VDD ihplogic24
+XP3 net1 D net2 VDD ihplogic24
+XP4 X net1 VDD VDD ihplogic34
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_sdfbbp_1
+* View name: schematic
+.subckt sg13g2_sdfbbp_1 Q Q_N CLK D RESET_B SCD SCE SET_B VDD VSS
+XP1 resetbb RESET_B VDD VDD ihplogic42
+XP19 pre_q DbbLatch2 net8 VDD ihplogic24
+XP20 pre_q SET_B VDD VDD ihplogic24
+XP3 CLKbb CLKb VDD VDD ihplogic28
+XP0 SCEb SCE VDD VDD ihplogic42
+XP7 Db D net3 VDD ihplogic42
+XP13 DbbTG CLKb net10 VDD ihplogic39
+XP12 net10 DbLatchM VDD VDD ihplogic39
+XP6 net3 SCE VDD VDD ihplogic42
+XP21 Q_N pre_q VDD VDD ihplogic28
+XP14 net1 DbLatchM VDD VDD ihplogic45
+XP18 net8 resetbb VDD VDD ihplogic24
+XP11 DbLatchM SET_B VDD VDD ihplogic45
+XP4 net2 SCD VDD VDD ihplogic42
+XP2 CLKb CLK VDD VDD ihplogic28
+XP10 DbLatchM DbbTG net7 VDD ihplogic45
+XP8 Db CLKbb DbbTG VDD ihplogic42
+XP5 Db SCEb net2 VDD ihplogic42
+XP22 pre_qb pre_q VDD VDD ihplogic45
+XP9 net7 resetbb VDD VDD ihplogic45
+XP16 net6 pre_q VDD VDD ihplogic39
+XP17 DbbLatch2 CLKbb net6 VDD ihplogic39
+XP15 DbbLatch2 CLKb net1 VDD ihplogic45
+XP23 Q pre_qb VDD VDD ihplogic28
+XN4 Db SCE net5 VSS ihplogic11
+XN5 net5 SCD VSS VSS ihplogic11
+XN18 pre_q DbbLatch2 net11 VSS ihplogic17
+XN8 Db CLKb DbbTG VSS ihplogic11
+XN7 net4 SCEb VSS VSS ihplogic11
+XN3 CLKbb CLKb VSS VSS ihplogic17
+XN1 resetbb RESET_B VSS VSS ihplogic11
+XN17 net14 pre_q VSS VSS ihplogic11
+XN9 DbLatchM DbbTG net12 VSS ihplogic15
+XN0 SCEb SCE VSS VSS ihplogic11
+XN10 net12 SET_B VSS VSS ihplogic15
+XN13 net15 DbLatchM VSS VSS ihplogic11
+XN19 net11 SET_B VSS VSS ihplogic17
+XN12 DbbTG CLKbb net15 VSS ihplogic11
+XN6 Db D net4 VSS ihplogic11
+XN22 pre_qb pre_q VSS VSS ihplogic15
+XN16 DbbLatch2 CLKb net14 VSS ihplogic11
+XN23 Q pre_qb VSS VSS ihplogic17
+XN15 net13 DbLatchM VSS VSS ihplogic15
+XN2 CLKb CLK VSS VSS ihplogic17
+XN14 DbbLatch2 CLKbb net13 VSS ihplogic15
+XN11 DbLatchM resetbb net12 VSS ihplogic15
+XN21 Q_N pre_q VSS VSS ihplogic17
+XN20 pre_q resetbb net11 VSS ihplogic17
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_sighold
+* View name: schematic
+.subckt sg13g2_sighold SH VDD VSS
+XN1 net1 SH VSS VSS ihplogic5
+XN0 SH net1 VSS VSS ihplogic6
+XP1 net1 SH VDD VDD ihplogic40
+XP0 SH net1 VDD VDD ihplogic36
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_slgcp_1
+* View name: schematic
+.subckt sg13g2_slgcp_1 GCLK CLK GATE SCE VDD VSS
+XP10 GCLK net5 VDD VDD ihplogic28
+XP4 net1 CLKbb net6 VDD ihplogic45
+XP1 CLKbb CLKb VDD VDD ihplogic45
+XP8 net5 int_GATE VDD VDD ihplogic45
+XP2 net3 SCE VDD VDD ihplogic45
+XP7 net6 CLKb net4 VDD ihplogic39
+XP5 int_GATE net6 VDD VDD ihplogic28
+XP0 CLKb CLK VDD VDD ihplogic45
+XP9 net5 CLK VDD VDD ihplogic45
+XP6 net4 int_GATE VDD VDD ihplogic39
+XP3 net1 GATE net3 VDD ihplogic45
+XN5 int_GATE net6 VSS VSS ihplogic17
+XN9 net2 CLK VSS VSS ihplogic16
+XN2 net1 SCE VSS VSS ihplogic15
+XN4 net6 CLKb net1 VSS ihplogic15
+XN7 net7 int_GATE VSS VSS ihplogic11
+XN8 net5 int_GATE net2 VSS ihplogic16
+XN10 GCLK net5 VSS VSS ihplogic17
+XN1 CLKbb CLKb VSS VSS ihplogic17
+XN3 net1 GATE VSS VSS ihplogic15
+XN0 CLKb CLK VSS VSS ihplogic17
+XN6 net6 CLKbb net7 VSS ihplogic11
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_tiehi
+* View name: schematic
+.subckt sg13g2_tiehi L_HI VDD VSS
+XN1 net3 net2 VSS VSS ihplogic20
+XN0 net1 net1 VSS VSS ihplogic7
+XP1 L_HI net3 VDD VDD ihplogic30
+XP0 net2 net1 VDD VDD ihplogic43
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_tielo
+* View name: schematic
+.subckt sg13g2_tielo L_LO VDD VSS
+XN0 net3 net2 VSS VSS ihplogic8
+XN1 L_LO net1 VSS VSS ihplogic22
+XP0 net2 net2 VDD VDD ihplogic37
+XP1 net1 net3 VDD VDD ihplogic27
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_xnor2_1
+* View name: schematic
+.subckt sg13g2_xnor2_1 Y A B VDD VSS
+XP4 Y net1 VDD VDD ihplogic28
+XP3 Y B net4 VDD ihplogic28
+XP2 net4 A VDD VDD ihplogic28
+XP1 net1 B VDD VDD ihplogic45
+XP0 net1 A VDD VDD ihplogic45
+XN3 Y net1 net3 VSS ihplogic17
+XN1 net2 A VSS VSS ihplogic16
+XN0 net1 B net2 VSS ihplogic16
+XN4 net3 B VSS VSS ihplogic17
+XN2 net3 A VSS VSS ihplogic17
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_xor2_1
+* View name: schematic
+.subckt sg13g2_xor2_1 X A B VDD VSS
+XN0 net1 A VSS VSS ihplogic15
+XN3 X B net3 VSS ihplogic17
+XN2 X net1 VSS VSS ihplogic17
+XN4 net3 A VSS VSS ihplogic17
+XN1 net1 B VSS VSS ihplogic15
+XP0 net6 A VDD VDD ihplogic24
+XP1 net1 B net6 VDD ihplogic24
+XP2 net5 A VDD VDD ihplogic28
+XP4 net5 B VDD VDD ihplogic28
+XP3 X net1 net5 VDD ihplogic28
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_a22oi_1
+* View name: schematic
+.subckt sg13g2_a22oi_1 Y A1 A2 B1 B2 VDD VSS
+XN1 net1 B1 VSS VSS ihplogic17
+XN0 Y B2 net1 VSS ihplogic17
+XN3 net2 A2 VSS VSS ihplogic17
+XN2 Y A1 net2 VSS ihplogic17
+XP1 Y B1 net3 VDD ihplogic28
+XP3 Y B2 net3 VDD ihplogic28
+XP2 net3 A2 VDD VDD ihplogic28
+XP0 net3 A1 VDD VDD ihplogic28
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_sdfrbpq_1
+* View name: schematic
+.subckt sg13g2_sdfrbpq_1 Q CLK D RESET_B SCD SCE VDD VSS
+XN3 Db SCD net63 VSS ihplogic17
+XN1 Db D net65 VSS ihplogic17
+XN0 SCEb SCE VSS VSS ihplogic15
+XN4 net63 SCE VSS VSS ihplogic17
+XN2 net65 SCEb VSS VSS ihplogic17
+XN17 net12 net2 VSS VSS ihplogic11
+XN16 net5 clkneg net12 VSS ihplogic11
+XN18 net2 net5 net11 VSS ihplogic11
+XN19 net11 RESET_B VSS VSS ihplogic11
+XN20 Q net2 VSS VSS ihplogic17
+XN6 Dbbb Dbb net10 VSS ihplogic11
+XN7 net10 RESET_B VSS VSS ihplogic11
+XN10 Dbbb clkneg net6 VSS ihplogic11
+XN11 net6 clkpos net9 VSS ihplogic11
+XN12 net9 net4 net8 VSS ihplogic11
+XN13 net8 RESET_B VSS VSS ihplogic11
+XN14 net4 net6 VSS VSS ihplogic17
+XN8 clkneg CLK VSS VSS ihplogic17
+XN15 net4 clkpos net5 VSS ihplogic17
+XN9 clkpos clkneg VSS VSS ihplogic17
+XN5 Dbb Db VSS VSS ihplogic17
+XP1 net64 SCE VDD VDD ihplogic24
+XP3 net62 SCEb VDD VDD ihplogic24
+XP0 SCEb SCE VDD VDD ihplogic45
+XP4 Db SCD net62 VDD ihplogic24
+XP2 Db D net64 VDD ihplogic24
+XP17 net5 clkpos net3 VDD ihplogic39
+XP18 net2 net5 VDD VDD ihplogic39
+XP19 net2 RESET_B VDD VDD ihplogic39
+XP20 Q net2 VDD VDD ihplogic28
+XP10 Dbbb clkpos net6 VDD ihplogic39
+XP6 Dbbb RESET_B VDD VDD ihplogic39
+XP7 Dbbb Dbb VDD VDD ihplogic39
+XP11 net7 net4 VDD VDD ihplogic39
+XP12 net6 clkneg net7 VDD ihplogic39
+XP13 net6 RESET_B VDD VDD ihplogic39
+XP8 clkneg CLK VDD VDD ihplogic28
+XP9 clkpos clkneg VDD VDD ihplogic28
+XP14 net4 net6 VDD VDD ihplogic24
+XP15 net4 clkneg net5 VDD ihplogic24
+XP5 Dbb Db VDD VDD ihplogic28
+XP16 net3 net2 VDD VDD ihplogic39
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_sdfrbpq_2
+* View name: schematic
+.subckt sg13g2_sdfrbpq_2 Q CLK D RESET_B SCD SCE VDD VSS
+XN3 Db SCD net63 VSS ihplogic17
+XN1 Db D net65 VSS ihplogic17
+XN0 SCEb SCE VSS VSS ihplogic15
+XN4 net63 SCE VSS VSS ihplogic17
+XN2 net65 SCEb VSS VSS ihplogic17
+XN5 Dbb Db VSS VSS ihplogic17
+XN17 net12 net2 VSS VSS ihplogic11
+XN16 net5 clkneg net12 VSS ihplogic11
+XN18 net2 net5 net11 VSS ihplogic11
+XN19 net11 RESET_B VSS VSS ihplogic11
+XN20 Q net2 VSS VSS ihplogic1
+XN6 Dbbb Dbb net10 VSS ihplogic11
+XN7 net10 RESET_B VSS VSS ihplogic11
+XN10 Dbbb clkneg net6 VSS ihplogic11
+XN11 net6 clkpos net9 VSS ihplogic11
+XN12 net9 net4 net8 VSS ihplogic11
+XN13 net8 RESET_B VSS VSS ihplogic11
+XN14 net4 net6 VSS VSS ihplogic17
+XN8 clkneg CLK VSS VSS ihplogic17
+XN15 net4 clkpos net5 VSS ihplogic17
+XN9 clkpos clkneg VSS VSS ihplogic17
+XP1 net64 SCE VDD VDD ihplogic24
+XP3 net62 SCEb VDD VDD ihplogic24
+XP0 SCEb SCE VDD VDD ihplogic45
+XP4 Db SCD net62 VDD ihplogic24
+XP2 Db D net64 VDD ihplogic24
+XP5 Dbb Db VDD VDD ihplogic28
+XP17 net5 clkpos net3 VDD ihplogic39
+XP18 net2 net5 VDD VDD ihplogic39
+XP19 net2 RESET_B VDD VDD ihplogic39
+XP20 Q net2 VDD VDD ihplogic34
+XP10 Dbbb clkpos net6 VDD ihplogic39
+XP6 Dbbb RESET_B VDD VDD ihplogic39
+XP7 Dbbb Dbb VDD VDD ihplogic39
+XP11 net7 net4 VDD VDD ihplogic39
+XP12 net6 clkneg net7 VDD ihplogic39
+XP13 net6 RESET_B VDD VDD ihplogic39
+XP8 clkneg CLK VDD VDD ihplogic28
+XP9 clkpos clkneg VDD VDD ihplogic28
+XP14 net4 net6 VDD VDD ihplogic24
+XP15 net4 clkneg net5 VDD ihplogic24
+XP16 net3 net2 VDD VDD ihplogic39
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_sdfrbp_2
+* View name: schematic
+.subckt sg13g2_sdfrbp_2 Q Q_N CLK D RESET_B SCD SCE VDD VSS
+XN3 Db SCD net63 VSS ihplogic17
+XN1 Db D net65 VSS ihplogic17
+XN0 SCEb SCE VSS VSS ihplogic15
+XN4 net63 SCE VSS VSS ihplogic17
+XN2 net65 SCEb VSS VSS ihplogic17
+XN5 Dbb Db VSS VSS ihplogic17
+XN17 net12 net2 VSS VSS ihplogic11
+XN16 net5 clkneg net12 VSS ihplogic11
+XN18 net2 net5 net11 VSS ihplogic11
+XN19 net11 RESET_B VSS VSS ihplogic11
+XN20 Q_N net5 VSS VSS ihplogic1
+XN6 Dbbb Dbb net10 VSS ihplogic11
+XN7 net10 RESET_B VSS VSS ihplogic11
+XN10 Dbbb clkneg net6 VSS ihplogic11
+XN11 net6 clkpos net9 VSS ihplogic11
+XN12 net9 net4 net8 VSS ihplogic11
+XN13 net8 RESET_B VSS VSS ihplogic11
+XN14 net4 net6 VSS VSS ihplogic17
+XN8 clkneg CLK VSS VSS ihplogic17
+XN15 net4 clkpos net5 VSS ihplogic17
+XN9 clkpos clkneg VSS VSS ihplogic17
+XN22 Q net1 VSS VSS ihplogic1
+XN21 net1 net5 VSS VSS ihplogic16
+XP1 net64 SCE VDD VDD ihplogic24
+XP3 net62 SCEb VDD VDD ihplogic24
+XP0 SCEb SCE VDD VDD ihplogic45
+XP4 Db SCD net62 VDD ihplogic24
+XP2 Db D net64 VDD ihplogic24
+XP5 Dbb Db VDD VDD ihplogic28
+XP17 net5 clkpos net3 VDD ihplogic39
+XP18 net2 net5 VDD VDD ihplogic39
+XP19 net2 RESET_B VDD VDD ihplogic39
+XP20 Q_N net5 VDD VDD ihplogic34
+XP10 Dbbb clkpos net6 VDD ihplogic39
+XP6 Dbbb RESET_B VDD VDD ihplogic39
+XP7 Dbbb Dbb VDD VDD ihplogic39
+XP11 net7 net4 VDD VDD ihplogic39
+XP12 net6 clkneg net7 VDD ihplogic39
+XP13 net6 RESET_B VDD VDD ihplogic39
+XP8 clkneg CLK VDD VDD ihplogic28
+XP9 clkpos clkneg VDD VDD ihplogic28
+XP14 net4 net6 VDD VDD ihplogic24
+XP15 net4 clkneg net5 VDD ihplogic24
+XP22 Q net1 VDD VDD ihplogic34
+XP16 net3 net2 VDD VDD ihplogic39
+XP21 net1 net5 VDD VDD ihplogic24
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_sdfrbp_1
+* View name: schematic
+.subckt sg13g2_sdfrbp_1 Q Q_N CLK D RESET_B SCD SCE VDD VSS
+XN3 Db SCD net63 VSS ihplogic17
+XN1 Db D net65 VSS ihplogic17
+XN0 SCEb SCE VSS VSS ihplogic15
+XN4 net63 SCE VSS VSS ihplogic17
+XN2 net65 SCEb VSS VSS ihplogic17
+XN5 net13 Db VSS VSS ihplogic17
+XN17 net12 net2 VSS VSS ihplogic11
+XN16 net5 clkneg net12 VSS ihplogic11
+XN18 net2 net5 net11 VSS ihplogic11
+XN19 net11 RESET_B VSS VSS ihplogic11
+XN20 Q_N net5 VSS VSS ihplogic17
+XN6 Dbb net13 net10 VSS ihplogic11
+XN7 net10 RESET_B VSS VSS ihplogic11
+XN10 Dbb clkneg net6 VSS ihplogic11
+XN11 net6 clkpos net9 VSS ihplogic11
+XN12 net9 net4 net8 VSS ihplogic11
+XN13 net8 RESET_B VSS VSS ihplogic11
+XN14 net4 net6 VSS VSS ihplogic17
+XN8 clkneg CLK VSS VSS ihplogic17
+XN15 net4 clkpos net5 VSS ihplogic17
+XN9 clkpos clkneg VSS VSS ihplogic17
+XN22 Q net1 VSS VSS ihplogic17
+XN21 net1 net5 VSS VSS ihplogic16
+XP1 net64 SCE VDD VDD ihplogic24
+XP3 net62 SCEb VDD VDD ihplogic24
+XP0 SCEb SCE VDD VDD ihplogic45
+XP4 Db SCD net62 VDD ihplogic24
+XP2 Db D net64 VDD ihplogic24
+XP5 net13 Db VDD VDD ihplogic28
+XP17 net5 clkpos net3 VDD ihplogic39
+XP18 net2 net5 VDD VDD ihplogic39
+XP19 net2 RESET_B VDD VDD ihplogic39
+XP20 Q_N net5 VDD VDD ihplogic28
+XP10 Dbb clkpos net6 VDD ihplogic39
+XP6 Dbb RESET_B VDD VDD ihplogic39
+XP7 Dbb net13 VDD VDD ihplogic39
+XP11 net7 net4 VDD VDD ihplogic39
+XP12 net6 clkneg net7 VDD ihplogic39
+XP13 net6 RESET_B VDD VDD ihplogic39
+XP8 clkneg CLK VDD VDD ihplogic28
+XP9 clkpos clkneg VDD VDD ihplogic28
+XP14 net4 net6 VDD VDD ihplogic24
+XP15 net4 clkneg net5 VDD ihplogic24
+XP22 Q net1 VDD VDD ihplogic28
+XP16 net3 net2 VDD VDD ihplogic39
+XP21 net1 net5 VDD VDD ihplogic24
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_dfrbpq_2
+* View name: schematic
+.subckt sg13g2_dfrbpq_2 Q CLK D RESET_B VDD VSS
+XN11 net12 net2 VSS VSS ihplogic11
+XN10 net5 clkneg net12 VSS ihplogic11
+XN12 net2 net5 net11 VSS ihplogic11
+XN13 net11 RESET_B VSS VSS ihplogic11
+XN0 Db D net10 VSS ihplogic11
+XN1 net10 RESET_B VSS VSS ihplogic11
+XN4 Db clkneg net6 VSS ihplogic11
+XN5 net6 clkpos net9 VSS ihplogic11
+XN6 net9 net4 net8 VSS ihplogic11
+XN7 net8 RESET_B VSS VSS ihplogic11
+XN8 net4 net6 VSS VSS ihplogic17
+XN2 clkneg CLK VSS VSS ihplogic17
+XN9 net4 clkpos net5 VSS ihplogic17
+XN3 clkpos clkneg VSS VSS ihplogic17
+XN15 Q net1 VSS VSS ihplogic1
+XN14 net1 net5 VSS VSS ihplogic16
+XP11 net5 clkpos net3 VDD ihplogic39
+XP12 net2 net5 VDD VDD ihplogic39
+XP13 net2 RESET_B VDD VDD ihplogic39
+XP4 Db clkpos net6 VDD ihplogic39
+XP0 Db RESET_B VDD VDD ihplogic39
+XP1 Db D VDD VDD ihplogic39
+XP5 net7 net4 VDD VDD ihplogic39
+XP6 net6 clkneg net7 VDD ihplogic39
+XP7 net6 RESET_B VDD VDD ihplogic39
+XP2 clkneg CLK VDD VDD ihplogic28
+XP3 clkpos clkneg VDD VDD ihplogic28
+XP8 net4 net6 VDD VDD ihplogic24
+XP9 net4 clkneg net5 VDD ihplogic24
+XP15 Q net1 VDD VDD ihplogic34
+XP10 net3 net2 VDD VDD ihplogic39
+XP14 net1 net5 VDD VDD ihplogic24
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_dfrbpq_1
+* View name: schematic
+.subckt sg13g2_dfrbpq_1 Q CLK D RESET_B VDD VSS
+XN11 net12 net2 VSS VSS ihplogic11
+XN10 net5 clkneg net12 VSS ihplogic11
+XN12 net2 net5 net11 VSS ihplogic11
+XN13 net11 RESET_B VSS VSS ihplogic11
+XN0 Db D net10 VSS ihplogic11
+XN1 net10 RESET_B VSS VSS ihplogic11
+XN4 Db clkneg net6 VSS ihplogic11
+XN5 net6 clkpos net9 VSS ihplogic11
+XN6 net9 net4 net8 VSS ihplogic11
+XN7 net8 RESET_B VSS VSS ihplogic11
+XN8 net4 net6 VSS VSS ihplogic17
+XN2 clkneg CLK VSS VSS ihplogic17
+XN9 net4 clkpos net5 VSS ihplogic17
+XN3 clkpos clkneg VSS VSS ihplogic17
+XN15 Q net1 VSS VSS ihplogic17
+XN14 net1 net5 VSS VSS ihplogic17
+XP11 net5 clkpos net3 VDD ihplogic39
+XP12 net2 net5 VDD VDD ihplogic39
+XP13 net2 RESET_B VDD VDD ihplogic39
+XP4 Db clkpos net6 VDD ihplogic39
+XP0 Db RESET_B VDD VDD ihplogic39
+XP1 Db D VDD VDD ihplogic39
+XP5 net7 net4 VDD VDD ihplogic39
+XP6 net6 clkneg net7 VDD ihplogic39
+XP7 net6 RESET_B VDD VDD ihplogic39
+XP2 clkneg CLK VDD VDD ihplogic28
+XP3 clkpos clkneg VDD VDD ihplogic28
+XP8 net4 net6 VDD VDD ihplogic24
+XP9 net4 clkneg net5 VDD ihplogic24
+XP15 Q net1 VDD VDD ihplogic28
+XP10 net3 net2 VDD VDD ihplogic39
+XP14 net1 net5 VDD VDD ihplogic28
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_fill_1
+* View name: schematic
+.subckt sg13g2_fill_1 VDD VSS
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_fill_2
+* View name: schematic
+.subckt sg13g2_fill_2 VDD VSS
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_fill_4
+* View name: schematic
+.subckt sg13g2_fill_4 VDD VSS
+.ends
+* End of subcircuit definition.
+
+* Library name: sg13g2_stdcell
+* Cell name: sg13g2_fill_8
+* View name: schematic
+.subckt sg13g2_fill_8 VDD VSS
+.ends
+* End of subcircuit definition.

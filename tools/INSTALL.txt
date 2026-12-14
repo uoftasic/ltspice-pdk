@@ -9,13 +9,25 @@ LTspice PDK installation for Windows
    Choose one corner section per library. The examples show which names to
    use. Keep the model and library folders together for relative includes.
 
-SKY130 and GF180 symbols are under lib\sym\<pdk>. Press F2 and browse to
+Symbols are under lib\sym\<pdk>. Press F2 and browse to
 the PDK folder. If it does not appear, add the installed lib\sym folder
 under Settings > Search Paths > Symbol Search Paths.
 
-IHP SG13G2 is a netlist preview covering HBTs, diodes, passives, MOS
-capacitors and an experimental varactor. MOSFETs and MOS ESD clamps are
-still in development.
+For IHP SG13G2, open IHP-USAGE.md in the IHP ZIP for the model selection
+table, pin conventions, expected plots and convergence troubleshooting.
+Select ihp-sg13g2 in F2. For MOSFETs and MOS clamps use
+.lib "ihp-sg13g2\ihp_sg13g2_mos.lib" tt
+Use SI units, e.g. l=0.13u w=1u. Try mos_sweep.cir first. The experimental
+PSP model can be slow. It sets circuit-wide itl1 and itl2 to 300.
+For a direct inverter transient see mos_switching.cir. The simplified
+mos_qs_switching.cir uses ihp_sg13g2_mos_qs.lib alone. It shares the four MOSFET
+names and omits noise, gate and bulk spreading resistances and clamps.
+
+For IHP logic select ihp-sg13g2/sg13g2_stdcell in F2. Connect VDD and VSS.
+Use .lib "ihp-sg13g2\stdcells\sg13g2_logic.lib" tt
+Try logic_divider.cir. The native switching approximation is for logic
+function. Do not combine with the separate sg13g2_stdcell.lib cell deck.
+If a library cannot be found, use its full quoted path under lib\sub.
 
 Coverage, corner names and caveats for each PDK:
 https://github.com/uoftasic/ltspice-pdk

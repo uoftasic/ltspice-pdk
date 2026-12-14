@@ -63,6 +63,8 @@ CASES = [
     ("npn13G2_nx2_m2", "npn13G2", "Nx=2 m=2", "0", 2, 1),  # m: no electrical effect (as in the PDK)
     ("npn13G2_dtemp20", "npn13G2", "Nx=1 dtemp=20", "0", 1, 1),
     ("npn13G2_5t_nx2", "npn13G2_5t", "Nx=2", "0 t", 2, 1),
+    ("npn13G2l_5t_nx2", "npn13G2l_5t", "Nx=2 le=2.5u", "0 t", 2, 1),
+    ("npn13G2v_5t_nx2", "npn13G2v_5t", "Nx=2 le=2.5u", "0 t", 2, 1),
     ("npn13G2l_nx1_le1", "npn13G2l", "Nx=1 le=1u", "0", 0.4, 1),
     ("npn13G2l_nx4_le2p5", "npn13G2l", "Nx=4 le=2.5u", "0", 4, 1),
     ("npn13G2v_nx1_le2p5", "npn13G2v", "Nx=1 le=2.5u", "0", 1, 1),

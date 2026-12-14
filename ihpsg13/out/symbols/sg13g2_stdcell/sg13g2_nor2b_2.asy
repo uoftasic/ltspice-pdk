@@ -1,0 +1,44 @@
+Version 4
+SymbolType CELL
+LINE Normal 80 0 80 10
+TEXT 84 4 Left 0 VDD
+LINE Normal 80 96 80 86
+TEXT 84 92 Left 0 VSS
+LINE Normal 32 32 60 32
+LINE Normal 32 64 52 64
+LINE Normal 116 48 128 48
+LINE Normal 56 24 68 24
+LINE Normal 56 72 68 72
+CIRCLE Normal 108 44 116 52
+ARC Normal -27 3 63 93 56 72 56 24
+ARC Normal 9 24 117 131 108 48 68 24
+ARC Normal 9 -35 117 72 68 72 108 48
+CIRCLE Normal 52 60 60 68
+LINE Normal 0 32 32 32
+TEXT 4 24 Left 1 A
+LINE Normal 0 64 32 64
+TEXT 4 56 Left 1 B_N
+LINE Normal 128 48 150 48
+LINE Normal 150 48 150 32
+LINE Normal 150 32 160 32
+TEXT 157 24 Right 1 Y
+WINDOW 0 80 -14 Center 1
+WINDOW 3 80 112 Center 1
+SYMATTR Value sg13g2_nor2b_2
+SYMATTR Prefix X
+SYMATTR Description IHP sg13g2_nor2b_2. Use .lib ihp-sg13g2/stdcells/sg13g2_logic.lib tt. Connect VDD and VSS.
+PIN 160 32 NONE 0
+PINATTR PinName Y
+PINATTR SpiceOrder 1
+PIN 0 32 NONE 0
+PINATTR PinName A
+PINATTR SpiceOrder 2
+PIN 0 64 NONE 0
+PINATTR PinName B_N
+PINATTR SpiceOrder 3
+PIN 80 0 NONE 0
+PINATTR PinName VDD
+PINATTR SpiceOrder 4
+PIN 80 96 NONE 0
+PINATTR PinName VSS
+PINATTR SpiceOrder 5

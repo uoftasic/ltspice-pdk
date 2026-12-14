@@ -61,7 +61,7 @@ Cq a c Q=var_dsubw_qdep(x)+var_dsubw_qsw(x)
 * noise of var_dsubw_cd: shot 2q|I|
 Bzd z0d 0 V=vt*log(1+1000000.0*abs(var_dsubw_cd(V(a,c)))/isn)
 Lzd z0d zd 1e15 Rser=0
-Rzd zd 0 1e9 noiseless
+Rzd zd 0 1 noiseless
 Ezd ed 0 zd 0 1
 Dnd ed sd dn
 Vnd sd 0 0
@@ -232,7 +232,7 @@ Cic1 G1 W0 {cic0*m}
 Cic2 G2 W0 {cic0*m}
 Xnmvcap1 G1 bi1 W0 sg13_hv_mosvar l={l} w={w} m={Nx*Ny*m} dta={trise} p_dlq={4.31E-10*sg13g2_hv_svaricap_dlq} p_dwq={-1.081E-07*sg13g2_hv_svaricap_dwq} p_toxo={toxo*sg13g2_hv_svaricap_toxo} p_vfbo={vfbo*sg13g2_hv_svaricap_vfbo}
 Xnmvcap2 G2 bi2 W0 sg13_hv_mosvar l={l} w={w} m={Nx*Ny*m} dta={trise} p_dlq={4.31E-10*sg13g2_hv_svaricap_dlq} p_dwq={-1.081E-07*sg13g2_hv_svaricap_dwq} p_toxo={toxo*sg13g2_hv_svaricap_toxo} p_vfbo={vfbo*sg13g2_hv_svaricap_vfbo}
-Rww W W0 {(((((rwell0+(rwellvw*(0)))+((rwellw+(rwellwvw*(0)))*w))+(((rwellnx+(rwellnxvw*(0)))*w)/(Nx*Ny)))*Nx)*Ny)/m}
+Rww W W0 {(((((rwell0+(rwellvw*(0)))+((rwellw+(rwellwvw*(0)))*w))+(((rwellnx+(rwellnxvw*(0)))*w)/(Nx*Ny)))*Nx)*Ny)/m} noiseless
 Xdsubw W1 W sg13dj_var_dsubw area={(((Nx*0.38u)+(Nx*l))+1.11u)*(Ny*(w+0.97u))} pj={2*((((Nx*0.38u)+(Nx*l))+1.11u)+(Ny*(w+0.97u)))} m={m}
 rsubw W1 bn {((rsubw0/(sqrt(pow(Nx, rsubwexp))))/(w+rsubwf))/m}
 ck_g12 G1 G2a {((((ck0+(ckw*w))+((ckwnx*w)/(Nx*Ny)))*Nx)*Ny)*m}

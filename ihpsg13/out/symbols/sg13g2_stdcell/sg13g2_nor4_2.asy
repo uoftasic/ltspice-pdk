@@ -1,0 +1,56 @@
+Version 4
+SymbolType CELL
+LINE Normal 36 0 48 0
+LINE Normal -24 -24 -12 -24
+LINE Normal -24 24 -12 24
+LINE Normal -48 -48 -32 -48
+LINE Normal -48 16 -36 16
+LINE Normal -36 8 -36 16
+LINE Normal -36 8 -18 8
+LINE Normal -32 -48 -32 -20
+LINE Normal -32 -20 -22 -20
+LINE Normal -48 -16 -36 -16
+LINE Normal -36 -16 -36 -8
+LINE Normal -36 -8 -18 -8
+LINE Normal -48 48 -32 48
+LINE Normal -32 20 -32 48
+LINE Normal -32 20 -22 20
+CIRCLE Normal 28 -4 36 4
+ARC Normal -107 -45 -17 45 -24 24 -24 -24
+ARC Normal -71 -24 37 83 28 0 -12 -24
+ARC Normal -71 -83 37 24 -12 24 28 0
+TEXT -45 -55 Left 0 A
+TEXT -45 -23 Left 0 B
+TEXT -45 9 Left 0 C
+TEXT -45 41 Left 0 D
+TEXT 45 -7 Right 0 Y
+LINE Normal -16 -64 -16 -54
+TEXT -12 -60 Left 0 VDD
+LINE Normal -16 64 -16 54
+TEXT -12 60 Left 0 VSS
+WINDOW 0 0 -78 Center 1
+WINDOW 3 0 80 Center 1
+SYMATTR Value sg13g2_nor4_2
+SYMATTR Prefix X
+SYMATTR Description IHP sg13g2_nor4_2. Use .lib ihp-sg13g2/stdcells/sg13g2_logic.lib tt. Connect VDD and VSS.
+PIN 48 0 NONE 0
+PINATTR PinName Y
+PINATTR SpiceOrder 1
+PIN -48 -48 NONE 0
+PINATTR PinName A
+PINATTR SpiceOrder 2
+PIN -48 -16 NONE 0
+PINATTR PinName B
+PINATTR SpiceOrder 3
+PIN -48 16 NONE 0
+PINATTR PinName C
+PINATTR SpiceOrder 4
+PIN -48 48 NONE 0
+PINATTR PinName D
+PINATTR SpiceOrder 5
+PIN -16 -64 NONE 0
+PINATTR PinName VDD
+PINATTR SpiceOrder 6
+PIN -16 64 NONE 0
+PINATTR PinName VSS
+PINATTR SpiceOrder 7

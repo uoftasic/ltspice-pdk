@@ -5,4 +5,6 @@ https://github.com/IHP-GmbH/IHP-Open-PDK
 
 The device models were translated or fitted for LTspice. The conversion
 changes are described in ihpsg13/README.md and in the headers of the
-generated libraries. See Apache-2.0.txt for the license.
+generated libraries. Standard-cell symbols adapt IHP Xschem artwork and
+pin definitions for LTspice with explicit supplies and additional logic
+and physical-cell markings. See Apache-2.0.txt for the license.

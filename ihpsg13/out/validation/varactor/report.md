@@ -10,8 +10,8 @@ PDK commit `e73adb4045731ddec21634146d536380057f6a26`. Reference: ngspice-47, PD
 | dc_abs | 6.11e-11 | 1e-14 | **no** |
 | c | 1.41e-14 | 1e-04 | yes |
 | q | 1.49e-06 | 1e-03 | yes |
-| y | 1.01e+00 | 1e-04 | **no** |
-| noise | 5.27e-02 | 1e-04 | **no** |
+| y | 1.00e+00 | 1e-04 | **no** |
+| noise | 6.97e-07 | 1e-04 | yes |
 
 - `dc`: I(W), I(bn) for V(W) = -0.8..5 V with both gates tied to W; relative above 1e-10 A, absolute below (`dc_abs`).
 - `c`: gate-1 capacitance from the imaginary part of Y11, 1 mHz - 100 GHz.
@@ -27,4 +27,4 @@ None.
 
 | case | corner | T | dc | dc_abs | c | q | y | noise |
 |---|---|---|---|---|---|---|---|---|
-| default | tt | 27 | 5.9e-03 | 6.1e-11 | 1.4e-14 | 1.5e-06 | 1.0e+00 | 5.3e-02 |
+| default | tt | 27 | 5.9e-03 | 6.1e-11 | 1.4e-14 | 1.5e-06 | 1.0e+00 | 7.0e-07 |

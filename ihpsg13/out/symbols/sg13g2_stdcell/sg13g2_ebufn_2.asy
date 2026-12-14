@@ -1,0 +1,41 @@
+Version 4
+SymbolType CELL
+LINE Normal 80 0 80 10
+TEXT 84 4 Left 0 VDD
+LINE Normal 80 96 80 86
+TEXT 84 92 Left 0 VSS
+LINE Normal 64 16 64 48
+LINE Normal 64 16 96 32
+LINE Normal 64 48 96 32
+LINE Normal 96 32 112 32
+LINE Normal 48 32 64 32
+LINE Normal 48 64 80 64
+LINE Normal 80 48 80 64
+CIRCLE Normal 76 40 84 48
+LINE Normal 0 32 48 32
+TEXT 4 24 Left 1 A
+LINE Normal 0 64 48 64
+TEXT 4 56 Left 1 TE_B
+LINE Normal 112 32 128 32
+LINE Normal 128 32 160 32
+TEXT 157 24 Right 1 Z
+WINDOW 0 80 -14 Center 1
+WINDOW 3 80 112 Center 1
+SYMATTR Value sg13g2_ebufn_2
+SYMATTR Prefix X
+SYMATTR Description IHP sg13g2_ebufn_2. Use .lib ihp-sg13g2/stdcells/sg13g2_logic.lib tt. Connect VDD and VSS.
+PIN 160 32 NONE 0
+PINATTR PinName Z
+PINATTR SpiceOrder 1
+PIN 0 32 NONE 0
+PINATTR PinName A
+PINATTR SpiceOrder 2
+PIN 0 64 NONE 0
+PINATTR PinName TE_B
+PINATTR SpiceOrder 3
+PIN 80 0 NONE 0
+PINATTR PinName VDD
+PINATTR SpiceOrder 4
+PIN 80 96 NONE 0
+PINATTR PinName VSS
+PINATTR SpiceOrder 5

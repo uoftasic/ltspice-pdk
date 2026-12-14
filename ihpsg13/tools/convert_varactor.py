@@ -346,7 +346,8 @@ def convert(log: Log) -> list[str]:
         elif ref == "rww":
             e = lt_expr(t.split("=", 1)[1].strip().strip("'"))
             e = re.sub(r"v\(2,\s*4\)", "0", e, flags=re.I)
-            W.append(f"Rww {toks[1]} {toks[2]} {{({e})/m}}")
+            # ngspice stamps the voltage-dependent expression as a behavioral branch.
+            W.append(f"Rww {toks[1]} {toks[2]} {{({e})/m}} noiseless")
         elif ref == "dsubw":
             kv = dict(split_assignments(re.sub(r"\s*=\s*", "=", " ".join(x for x in toks[4:] if x.lower() != "off"))))
             a, pj = lt_expr(kv.pop("area").strip("'")), lt_expr(kv.pop("pj").strip("'"))
@@ -363,7 +364,10 @@ def convert(log: Log) -> list[str]:
     kind, kv = models["dsubw"]
     assert kind == "d"
     md = cd.Model("dsubw", "var", kv, SRC.name)
-    out += cd.junction(md) + mv + W
+    # Suppress AC feedthrough from the shot noise bias circuit at 1 mHz.
+    out += cd.junction(md, noise_bias_resistance="1") + mv + W
+    log.add("Varactor", "Rww is noiseless to match the PDK behavioral resistor. The isolated shot-noise "
+            "bias uses a 1 ohm load behind 1e15 H to reject signal feedthrough down to 1 mHz.")
     log.add("Varactor", "`dsubw` (ngspice level-1 diode with jsw/ns, cjp/php/mjsw) uses the junction subckt of "
                         "diodes.lib (`sg13dj_var_dsubw`).")
     log.add("Varactor", "`m` on sg13_hv_svaricap multiplies every element (as ngspice's subckt m does); the "

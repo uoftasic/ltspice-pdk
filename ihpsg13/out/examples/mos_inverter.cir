@@ -1,0 +1,11 @@
+* IHP SG13G2 LV CMOS inverter. Plot V(out).
+.lib "../ihp_sg13g2_mos.lib" tt
+.temp 27
+VDD rail 0 1.5
+VIN in 0 0
+XN out in 0 0 sg13_lv_nmos l=0.13u w=1u
+XP out in rail rail sg13_lv_pmos l=0.13u w=2u
+Rload out 0 1G
+.nodeset V(out)=1.5
+.dc VIN 0 1.5 0.0005
+.end

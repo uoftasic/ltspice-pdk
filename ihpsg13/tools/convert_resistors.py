@@ -38,6 +38,7 @@ import math
 import re
 
 from common import LIBDIR, MODELS, Log, header, lt_expr, write
+from convergence import resistor_core
 
 SRC = MODELS / "resistors_mod.lib"
 DEVICES = ("rsil", "rhigh", "rppd")
@@ -222,8 +223,7 @@ def r3_subckt(d: dict, log: Log) -> list[str]:
         "Bc2 2 i2 V={I(Bc2)*rc1*tcrc(V(dt))/m}",
         # Rk gives i1/i2 a DC path for LTspice's topology check (all body elements are current sources);
         # its current is subtracted in Bb, so the terminal current is unchanged. noiseless: Bn1 carries the noise.
-        "Bb i2 i1 I={m*geff(V(i2,i1),V(bn,i1),V(bn,i2),V(dt))*V(i2,i1)-V(i2,i1)*1e-9}",
-        "Rk i2 i1 1e9 noiseless",
+        *resistor_core(),
         "Cf1 bn i1 {cf*m}",
         "Cf2 bn i2 {cf*m}",
         # self-heating: power per device into dt; sw_et = 0 -> 1e6 W/K shunt (dt = 0) as in the model

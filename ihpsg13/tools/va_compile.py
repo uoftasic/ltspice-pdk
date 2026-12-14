@@ -527,6 +527,7 @@ class Model:
     charges: dict[tuple[str, str], Node] = field(default_factory=dict)    # I(a,b) <+ ddt(Q)
     shorts: list[tuple[str, str]] = field(default_factory=list)          # V(a,b) <+ 0
     variables: dict[str, Node] = field(default_factory=dict)             # final values of module vars
+    noise_vars: dict[str, Node] = field(default_factory=dict)
     assumptions: list = field(default_factory=list)                      # (what, node) that must be nonzero
 
     def terminal_currents(self, terminals=("D", "G", "S", "B")) -> dict[str, Node]:
@@ -579,6 +580,7 @@ class Executor:
         self.g = Graph()
         self.analog = analog
         self.skip = set(skip_blocks)
+        self.noise_vars = {}
         self.simparams = simparams
         self.scopes: list[dict[str, Node]] = [{}]
         self.int_vars: set[str] = {n for n, t in variables if t == "integer"}
@@ -708,7 +710,14 @@ class Executor:
                 return
             self.scopes.append({})
             for x in s[2]:
+                # Optional PSP noise extraction needs the bias-dependent spectra,
+                # not the simulator-specific NOII/NOIR/NOIC branch stamps.
+                if s[1] == "noise" and x[0] == "contrib" and "noise_stamps" in self.skip:
+                    continue
                 self.exec(x)
+            if s[1] == "noise" and "noise_stamps" in self.skip:
+                for scope in self.scopes:
+                    self.noise_vars.update(scope)
             self.scopes.pop()
         elif k == "decl":
             for n in s[2]:
@@ -807,6 +816,7 @@ class Executor:
             else:
                 target[(n1, n2)] = g.op("add", target[(n1, n2)], val) if (n1, n2) in target else val
         m.variables = dict(self.scopes[0])
+        m.noise_vars = self.noise_vars
         m.assumptions = list(self.assumptions)
         return m
 

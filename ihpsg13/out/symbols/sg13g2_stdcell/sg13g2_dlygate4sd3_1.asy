@@ -1,0 +1,39 @@
+Version 4
+SymbolType CELL
+LINE Normal 80 0 80 10
+TEXT 84 4 Left 0 VDD
+LINE Normal 80 64 80 54
+TEXT 84 60 Left 0 VSS
+LINE Normal 64 16 64 48
+LINE Normal 64 16 96 32
+LINE Normal 64 48 96 32
+LINE Normal 96 32 112 32
+LINE Normal 48 32 64 32
+LINE Normal 66 40 72 40
+LINE Normal 72 36 72 40
+LINE Normal 72 36 78 36
+LINE Normal 70 32 76 32
+LINE Normal 76 28 76 32
+LINE Normal 76 28 82 28
+LINE Normal 0 32 48 32
+TEXT 4 24 Left 1 A
+LINE Normal 112 32 128 32
+LINE Normal 128 32 160 32
+TEXT 157 24 Right 1 X
+WINDOW 0 80 -14 Center 1
+WINDOW 3 80 80 Center 1
+SYMATTR Value sg13g2_dlygate4sd3_1
+SYMATTR Prefix X
+SYMATTR Description IHP sg13g2_dlygate4sd3_1. Use .lib ihp-sg13g2/stdcells/sg13g2_logic.lib tt. Connect VDD and VSS.
+PIN 160 32 NONE 0
+PINATTR PinName X
+PINATTR SpiceOrder 1
+PIN 0 32 NONE 0
+PINATTR PinName A
+PINATTR SpiceOrder 2
+PIN 80 0 NONE 0
+PINATTR PinName VDD
+PINATTR SpiceOrder 3
+PIN 80 64 NONE 0
+PINATTR PinName VSS
+PINATTR SpiceOrder 4
