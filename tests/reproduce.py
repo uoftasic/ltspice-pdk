@@ -46,7 +46,7 @@ class Result:
 
 
 def output_files(repo: Path) -> list[Path]:
-    tracked = subprocess.run(["git", "-C", str(repo), "ls-files", "-z", "--", "*/out", "downloads"],
+    tracked = subprocess.run(["git", "-C", str(repo), "ls-files", "-z", "--", ":(glob)*/out/**", "downloads"],
                              capture_output=True, check=True).stdout.split(b"\0")
     return [repo / t.decode() for t in tracked if t]
 
@@ -110,6 +110,27 @@ def compare(committed: bytes, regenerated: bytes, suffix: str) -> str | None:
     return "line count differs"
 
 
+def manifest_diff_is_numeric(committed: bytes, regenerated: bytes, numeric_names: set[str]) -> bool:
+    import json
+    try:
+        a, b = json.loads(committed), json.loads(regenerated)
+    except ValueError:
+        return False
+
+    def leaves(d, prefix=()):
+        if isinstance(d, dict):
+            for k, v in d.items():
+                yield from leaves(v, prefix + (k,))
+        else:
+            yield prefix, d
+
+    la, lb = dict(leaves(a)), dict(leaves(b))
+    if la.keys() != lb.keys():
+        return False
+    changed = [k for k in la if la[k] != lb[k]]
+    return all(Path(k[-1]).name in numeric_names for k in changed)
+
+
 def regenerate(repo: Path, log: Path) -> list[Result]:
     results = []
     with open(log, "a", encoding="utf-8") as fh:
@@ -145,6 +166,19 @@ def run(repo: Path, results_dir: Path) -> list[Result]:
                 numeric.append(f.relative_to(repo).as_posix())
             elif r:
                 failures.append(f"{f.relative_to(repo).as_posix()}: {r}")
+        # A MANIFEST.json records each output's SHA-256, so an output that differs only
+        # within the numeric tolerance changes its manifest entry too. Accept a manifest
+        # whose only differing entries belong to such outputs.
+        numeric_names = {Path(n).name for n in numeric}
+        for item in list(failures):
+            path = item.split(":")[0]
+            if Path(path).name == "MANIFEST.json":
+                f = repo / path
+                if manifest_diff_is_numeric(committed[f], f.read_bytes(), numeric_names):
+                    failures.remove(item)
+                    numeric.append(path)
+        if not subset:
+            failures.append("no committed files found to compare")
         msg = f"{len(subset)} committed files compared"
         if numeric:
             msg += f"; within {NUMERIC_REL_TOL:g} relative: {numeric}"

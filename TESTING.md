@@ -32,7 +32,7 @@ The image is `hpretl/iic-osic-tools` 2026.11, pinned by digest in `scripts/test-
 **reproduce.** Runs every converter twice (sky130 inventory, models, passives, standard cells and symbols; gf180 models and standard cells; the IHP build; the ZIP packager) and checks two things:
 
 - The two runs produce the same bytes for every output file. ZIPs are compared by the contents of their members, because a ZIP header records the host OS.
-- The regenerated files match the committed ones after CRLF line endings are normalised. The committed files were written on Windows. A text file whose only differences are numbers within 1e-9 relative also passes, and the message lists it. The IHP MOS-capacitor fit is evaluated with NumPy, and its last printed digit differs between Windows and Linux.
+- The regenerated files match the committed ones after CRLF line endings are normalised. The committed files were written on Windows. A text file whose only differences are numbers within 1e-9 relative also passes, and the message lists it. The IHP MOS-capacitor fit is evaluated with NumPy, and its last printed digit differs between Windows and Linux. A `MANIFEST.json` whose only changed entries are the hashes of such files also passes.
 
 A failure here means a converter changed without its outputs being regenerated, or the outputs were edited by hand.
 
