@@ -30,4 +30,4 @@ function. Do not combine with the separate sg13g2_stdcell.lib cell deck.
 If a library cannot be found, use its full quoted path under lib\sub.
 
 Coverage, corner names and caveats for each PDK:
-https://github.com/roshan0282/LTSpice-PDKs
+https://github.com/uoftasic/ltspice-pdk

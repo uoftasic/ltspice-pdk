@@ -53,7 +53,7 @@ A DC-only refit with the gds data reached 2.2 % on-state at 1 µm in 6 s. The jo
 
 ## Next steps when resumed
 
-1. Finish the 1 µm joint fit with gds (`wip/geo1.py card_l1w1_j.json 1.0 ...`), then rerun `wip/rf1.py` and confirm y22 and y12 improve.
+1. Finish the 1 µm joint fit with gds, then rerun the RF check and confirm y22 and y12 improve. The scratch scripts used so far (`wip/geo1.py`, `wip/rf1.py`, `wip/fit6.py`, `wip/ltbisect.py`) had machine-specific paths and were removed; they are in commit 0f6857a.
 2. At L = 0.13 µm, do a DC-only pass first; the current start is poor. This is built into `fit_geometry`.
 3. Launch the grid: `python tools/fit_hisim_geo.py sg13_lv_nmos <w_um> <start.json>` for each W in the grid, as parallel processes (22 cores). Each geometry takes roughly 10 minutes.
 4. Emit with `hisim_lib.subckt_interp`, then validate off-grid geometries (DC, C, Y) in LTspice.

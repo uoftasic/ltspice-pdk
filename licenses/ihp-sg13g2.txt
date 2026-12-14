@@ -7,4 +7,4 @@ The device models were translated or fitted for LTspice. The conversion
 changes are described in ihpsg13/README.md and in the headers of the
 generated libraries. Standard-cell symbols adapt IHP Xschem artwork and
 pin definitions for LTspice with explicit supplies and additional logic
-and physical-cell markings. See LICENSE.txt in the package for the license.
+and physical-cell markings. See Apache-2.0.txt for the license.

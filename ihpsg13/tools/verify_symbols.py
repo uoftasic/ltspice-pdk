@@ -75,7 +75,8 @@ def main():
     for line in data.splitlines():
         if not line.startswith("X"):
             continue
-        first, *values = line.split()
+        # LTspice 26 appends the pin names as a ";" comment
+        first, *values = line.split(";")[0].split()
         instance = re.sub(r"^X\xa7", "", first)
         if instance in seen or values != wanted.get(instance):
             raise ValueError((instance, values, wanted.get(instance)))

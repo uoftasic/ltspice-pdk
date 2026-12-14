@@ -1,6 +1,7 @@
 """Run the same deck in ngspice (PDK reference, in the container) and LTspice (this library)."""
 from __future__ import annotations
 
+import os
 import gzip
 import re
 import subprocess
@@ -10,8 +11,8 @@ import numpy as np
 
 from common import LTSPICE_TEST_THREADS, OUT, lt_test_deck
 
-LTSPICE = Path(r"C:\Program Files\ADI\LTspice\LTspice.exe")
-CONTAINER = "chipalooza-sky130"
+LTSPICE = Path(os.environ.get("LTSPICE_EXE", r"C:\Program Files\ADI\LTspice\LTspice.exe"))
+CONTAINER = os.environ.get("LTSPICE_PDK_CONTAINER", "chipalooza-sky130")
 NG_MODELS = "/foss/pdks/ihp-sg13g2/libs.tech/ngspice/models"
 NG_OSDI = "/foss/pdks/ihp-sg13g2/libs.tech/ngspice/osdi"
 OSDI = ("psp103", "psp103_nqs", "r3_cmc", "mosvar", "cap_cmomi", "cap_cmomf")

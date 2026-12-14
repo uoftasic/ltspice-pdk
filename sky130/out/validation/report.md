@@ -387,7 +387,7 @@ A jump present in both simulators is inherent to the PDK bins; LTspice-only jump
 | pfet_01v8_hvt | W | 7 | L=0.15 | 17→8 | 0.0722% | 0.0719% | ok |
 
 ## Improvement over the existing fixed-card library (tt)
-Old library: `C:\Users\Roshan\Documents\LTspice\sky130\sky130.lib` (single card per polarity, extracted at L=0.15 W=1).
+Old library: `sky130.lib` (single card per polarity, extracted at L=0.15 W=1).
 
 | device | analysis | new %FS (worst) | old %FS (worst) | new rel (worst) | old rel (worst) | old: geometries with >10% FS error |
 |---|---|---|---|---|---|---|

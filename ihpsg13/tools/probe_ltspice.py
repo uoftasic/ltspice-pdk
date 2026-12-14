@@ -10,6 +10,7 @@ Writes out/probe/*.net, *.log and out/probe/summary.json (deterministic, sorted 
 """
 from __future__ import annotations
 
+import os
 import json
 import re
 import subprocess
@@ -19,7 +20,7 @@ from common import lt_test_deck
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "out" / "probe"
-LTSPICE = Path(r"C:\Program Files\ADI\LTspice\LTspice.exe")
+LTSPICE = Path(os.environ.get("LTSPICE_EXE", r"C:\Program Files\ADI\LTspice\LTspice.exe"))
 
 
 def read_log(log: Path) -> str:
@@ -44,7 +45,8 @@ def run(name: str, body: str) -> dict:
         m = re.match(r"^(\w+):\s.*=([-+0-9.eE]+)(\s|$)", line) or re.match(r"^(\w+)=([-+0-9.eE]+)", line)
         if m:
             meas[m.group(1).lower()] = float(m.group(2))
-    diag = [ln.strip() for ln in txt.splitlines()
+    # drop the netlist directory from LTspice messages so the summary has no machine-specific paths
+    diag = [re.sub(r"^\S*[\\/](?=[^\\/\s]+\.net\()", "", ln.strip()) for ln in txt.splitlines()
             if re.search(r"unknown|ignor|error|expected|syntax|not |invalid|fatal|can't|cannot|singular|unrecogn|warning",
                          ln, re.I)]
     return {"meas": meas, "diag": diag, "completed": "Total elapsed time" in txt or "run time" in txt.lower()}

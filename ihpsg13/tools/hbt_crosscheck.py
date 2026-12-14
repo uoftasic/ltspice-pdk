@@ -11,6 +11,7 @@ Writes out/phase0/hbt/*.  Deterministic.
 """
 from __future__ import annotations
 
+import os
 import json
 import math
 import re
@@ -24,8 +25,8 @@ from common import lt_test_deck
 ROOT = Path(__file__).resolve().parents[1]
 PDK = ROOT / "pdk" / "ngspice" / "models"
 OUT = ROOT / "out" / "phase0" / "hbt"
-LTSPICE = Path(r"C:\Program Files\ADI\LTspice\LTspice.exe")
-CONTAINER = "chipalooza-sky130"
+LTSPICE = Path(os.environ.get("LTSPICE_EXE", r"C:\Program Files\ADI\LTspice\LTspice.exe"))
+CONTAINER = os.environ.get("LTSPICE_PDK_CONTAINER", "chipalooza-sky130")
 
 DROP = {"vbe_max", "vbc_max", "vce_max", "level"}
 RENAME = {"xrb": "xrbx", "xrc": "xrcx"}

@@ -356,12 +356,22 @@
    "level": "3.0",
    "cards": 1
   },
+  "sky130_fd_pr__model__parasitic__diode_ps2dn__extended_drain": {
+   "type": "d",
+   "level": "3.0",
+   "cards": 1
+  },
   "sky130_fd_pr__model__parasitic__diode_ps2nw": {
    "type": "d",
    "level": "3.0",
    "cards": 1
   },
   "sky130_fd_pr__model__parasitic__diode_pw2dn": {
+   "type": "d",
+   "level": "3.0",
+   "cards": 1
+  },
+  "sky130_fd_pr__model__parasitic__diode_pw2dn__extended_drain": {
    "type": "d",
    "level": "3.0",
    "cards": 1

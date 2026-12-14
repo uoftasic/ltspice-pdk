@@ -3,7 +3,7 @@ Copyright 2020 The SkyWater PDK Authors.
 https://github.com/google/skywater-pdk
 
 The models and transistor-level standard-cell netlists were adapted for
-LTspice. The conversion changes are described in sky130-ltspice/README.md
+LTspice. The conversion changes are described in sky130/README.md
 and in the headers of the generated libraries.
 
 Standard-cell symbol drawings also use artwork from the PDK's xschem

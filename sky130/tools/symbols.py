@@ -32,33 +32,35 @@ HIDE = {"mult", "perim"}          # accepted by the subckts, not shown
 
 HEAD = "Version 4\nSymbolType CELL\n"
 
-MOS_N = """LINE Normal 48 80 48 96
-LINE Normal 16 80 48 80
-LINE Normal 40 48 48 48
-LINE Normal 16 48 40 44
-LINE Normal 16 48 40 52
-LINE Normal 40 44 40 52
+# MOSFET drawing for this project. Pins stay where LTspice's own 4-terminal MOSFET puts them
+# (D 48,0  G 0,80  S 48,96  B 48,48), so schematics drawn with earlier versions still connect.
+# Body arrow: NMOS points into the channel, PMOS points out of it.
+MOS_N = """LINE Normal 22 48 32 43
+LINE Normal 22 48 32 53
+LINE Normal 32 43 32 53
+LINE Normal 32 48 48 48
 """
-MOS_P = """LINE Normal 48 80 48 96
-LINE Normal 16 80 48 80
-LINE Normal 16 48 24 48
-LINE Normal 48 48 24 44
-LINE Normal 48 48 24 52
-LINE Normal 24 44 24 52
+MOS_P = """LINE Normal 36 48 26 43
+LINE Normal 36 48 26 53
+LINE Normal 26 43 26 53
+LINE Normal 22 48 26 48
+LINE Normal 36 48 48 48
 """
-MOS_BODY = """LINE Normal 16 8 16 24
-LINE Normal 16 40 16 56
-LINE Normal 16 72 16 88
-LINE Normal 0 80 8 80
-LINE Normal 8 16 8 80
-LINE Normal 48 16 16 16
-LINE Normal 48 0 48 16
+MOS_BODY = """LINE Normal 0 80 12 80
+LINE Normal 12 24 12 80
+LINE Normal 22 14 22 30
+LINE Normal 22 40 22 56
+LINE Normal 22 66 22 82
+LINE Normal 48 0 48 22
+LINE Normal 48 22 22 22
+LINE Normal 48 96 48 74
+LINE Normal 48 74 22 74
 WINDOW 0 56 16 Left 2
 WINDOW 3 56 48 Left 2
 WINDOW 39 56 80 Left 2
 """
 MOS_PINS = [(48, 0, "NONE"), (0, 80, "NONE"), (48, 96, "NONE"), (48, 48, "NONE"), (0, 112, "LEFT")]
-MOS_SUB = "LINE Normal 0 112 16 112\nLINE Normal 16 112 16 96\n"
+MOS_SUB = "LINE Normal 0 112 22 112\nLINE Normal 22 112 22 90\n"
 
 DIODE = """LINE Normal 16 0 16 24
 LINE Normal 16 40 16 64

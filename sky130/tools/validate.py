@@ -36,11 +36,12 @@ from devices import CORNERS, DEVICES  # noqa: E402
 
 ROOT = sp.ROOT
 VAL = ROOT / "out" / "validation"
-LTSPICE = Path(r"C:\Program Files\ADI\LTspice\LTspice.exe")
+LTSPICE = Path(os.environ.get("LTSPICE_EXE", r"C:\Program Files\ADI\LTspice\LTspice.exe"))
 LIB = ROOT / "out" / "sky130_ltspice.lib"
-OLD_LIB = Path(r"C:\Users\Roshan\Documents\LTspice\sky130\sky130.lib")   # existing fixed-card port
+# Optional: the earlier fixed-card LTspice port, compared in the report when SKY130_OLD_LIB names it.
+OLD_LIB = Path(os.environ["SKY130_OLD_LIB"]) if os.environ.get("SKY130_OLD_LIB") else None
 OLD_MODELS = {"nfet_01v8": "sky130_nmos_130", "pfet_01v8": "sky130_pmos_130"}
-CONTAINER = "chipalooza-sky130"
+CONTAINER = os.environ.get("LTSPICE_PDK_CONTAINER", "chipalooza-sky130")
 NG_PDK = "/tmp/sky130A"
 NG_BIN = "/foss/tools/bin/ngspice"
 NG_WORK = "/tmp/sky130_ltspice_val"
@@ -483,7 +484,7 @@ def main():
                 (ltdir / f"{tag}.net").write_text(lt_netlist(dev, c, a, geo[dev]), encoding="ascii")
                 (ngdir / f"{tag}.spice").write_text(ng_netlist(dev, c, a, geo[dev], f"{tag}.raw"), encoding="ascii")
                 jobs.append((dev, c, a, "new"))
-                if c == "tt" and dev in OLD_MODELS and OLD_LIB.exists():
+                if c == "tt" and dev in OLD_MODELS and OLD_LIB and OLD_LIB.exists():
                     (ltdir / f"{tag}__old.net").write_text(lt_netlist(dev, c, a, geo[dev], old=True), encoding="ascii")
                     jobs.append((dev, c, a, "old"))
     (ngdir / "run_ngspice.sh").write_text(
@@ -650,7 +651,7 @@ def report(args, geo, results, warnings):
     # old library
     if any(k == "old" for (_, _, _, k) in results):
         md += ["", "## Improvement over the existing fixed-card library (tt)",
-               f"Old library: `{OLD_LIB}` (single card per polarity, extracted at L=0.15 W=1).", "",
+               f"Old library: `{OLD_LIB.name}` (single card per polarity, extracted at L=0.15 W=1).", "",
                "| device | analysis | new %FS (worst) | old %FS (worst) | new rel (worst) | old rel (worst) | old: geometries with >10% FS error |",
                "|---|---|---|---|---|---|---|"]
         for dev in OLD_MODELS:
