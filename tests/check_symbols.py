@@ -4,11 +4,13 @@ For each .asy under <project>/out/symbols, the pins sorted by SpiceOrder must
 have the same count and names (case-insensitive) as the ports of the .subckt
 named by the symbol's Value, as written in the project's generated libraries.
 
-Two naming differences are allowed, each with an electrical check instead:
+These naming differences are allowed:
   * bipolar symbols name pins C B E where a subckt says collector base emitter;
   * diode symbols name pins A K (anode, cathode) where the sky130 subckts keep
     the PDK port names N P. There the first D element inside the subckt must
-    run from the first port to the second, so pin 1 is the anode.
+    run from the first port to the second, so pin 1 is the anode;
+  * IHP MOS capacitor symbols label the last (body) pin sub or nw where the
+    subckt says b. Only the label differs; the order is checked.
 """
 from __future__ import annotations
 
@@ -17,7 +19,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-PROJECTS = ("sky130", "gf180")
+PROJECTS = ("sky130", "gf180", "ihpsg13")
 SUBCKT = re.compile(r"^\.subckt\s+(\S+)\s+(.*)$", re.IGNORECASE)
 
 
@@ -29,6 +31,8 @@ def read_text(path: Path) -> str:
 
 
 LONG_NAMES = {"collector": "c", "base": "b", "emitter": "e", "substrate": "s"}
+# A MOS capacitor's body port "b" may be labelled after the region it contacts.
+BODY_LABELS = {"sub", "nw"}
 
 
 def subckt_ports(project: str) -> tuple[dict[str, list[str]], dict[str, list[str]]]:
@@ -79,6 +83,8 @@ def pins_match(pins: list[str], ports: list[str], body: list[str]) -> bool:
     if pins == ports:
         return True
     if pins == [LONG_NAMES.get(p, p) for p in ports]:
+        return True
+    if pins[:-1] == ports[:-1] and ports[-1] == "b" and pins[-1] in BODY_LABELS:
         return True
     return pins == ["a", "k"] and diode_direction_ok(ports, body)
 

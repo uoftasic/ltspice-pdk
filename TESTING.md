@@ -38,7 +38,7 @@ A failure here means a converter changed without its outputs being regenerated, 
 
 **licenses.** The upstream notices in `licenses/` exist and point at files that exist. Each download ZIP carries the Apache-2.0 text and the matching NOTICE. Every `.lib` in a ZIP that contains model data names its source PDK or licence in its header. Files that only select sections and include other files are skipped.
 
-**symbols.** Every `.asy` under `sky130/out/symbols` and `gf180/out/symbols` has `Prefix X`, names an existing `.subckt`, and lists its pins in the subcircuit's port order. Bipolar symbols may say `C B E` where the subcircuit says `collector base emitter`. sky130 diode symbols say `A K` where the subcircuits keep the PDK names `N P`; for those, the first diode element inside the subcircuit must run from port 1 to port 2, so pin 1 is the anode.
+**symbols.** Every `.asy` under `sky130/out/symbols`, `gf180/out/symbols` and `ihpsg13/out/symbols` has `Prefix X`, names an existing `.subckt`, and lists its pins in the subcircuit's port order. Bipolar symbols may say `C B E` where the subcircuit says `collector base emitter`. sky130 diode symbols say `A K` where the subcircuits keep the PDK names `N P`; for those, the first diode element inside the subcircuit must run from port 1 to port 2, so pin 1 is the anode. IHP MOS capacitor symbols label the body pin `sub` or `nw` where the subcircuit says `b`.
 
 **ngspice.** Each case simulates the same circuit twice in ngspice 47, once on the installed PDK and once on the generated LTspice library. The only change made to the generated library is turning LTspice's `if(c, a, b)` into a ternary.
 

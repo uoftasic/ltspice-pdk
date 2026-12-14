@@ -529,6 +529,10 @@
    "source": "libs.tech/qucs-s/user_lib/IHP_PDK_stdcells.lib",
    "sha256": "3c25bec9dfa891d114e52b074e932207e8752730805598d4c1eb673bbf184d69"
   },
+  "pdk/sg13g2_stdcell.spice": {
+   "source": "libs.ref/sg13g2_stdcell/spice/sg13g2_stdcell.spice",
+   "sha256": "e9d9d5f58f118326588323dbb7a0c669ddfc19af700d838d0772e0e31f0841ac"
+  },
   "pdk/verilog-a/README.md": {
    "source": "libs.tech/verilog-a/README.md",
    "sha256": "af6eb22034cb0e84a18279fd9eaf660f4ee730e5e844ace8417f90a81b138fab"
@@ -672,6 +676,342 @@
   "pdk/verilog-a/vbic_1p3/vbic_1p3.va": {
    "source": "libs.tech/verilog-a/vbic_1p3/vbic_1p3.va",
    "sha256": "93f2e9a73e74e89a30445fa43e11e34351c51c5e6898e0e8e3efb4bd25f96121"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_a21o_1.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_a21o_1.sym",
+   "sha256": "437767041503157e5dcc87110d95d33e0a3bbc9905abdb9f8efced4575367894"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_a21o_2.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_a21o_2.sym",
+   "sha256": "18d88768164067672a4f6491ffdd86fa37c2e37f571997606dae6fb5f2fc18de"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_a21oi_1.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_a21oi_1.sym",
+   "sha256": "bbceef6eb26e71f37f9e3fda21c5b31c66d9b94eea27851ec7b41bb0a126fe95"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_a21oi_2.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_a21oi_2.sym",
+   "sha256": "7423b7704a518fd5852d07592c4d898e92f1cf5c6204b5ce550e74bb5b722b8b"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_a221oi_1.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_a221oi_1.sym",
+   "sha256": "1d8f24d1856b1e575184eca28fdb6039329ca37b482657408f2eda2bf05f38e6"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_a22oi_1.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_a22oi_1.sym",
+   "sha256": "2549c2d0c7d6da933dab8755256109b6c8c83ac851fb73a6a9268bd657eadaa8"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_and2_1.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_and2_1.sym",
+   "sha256": "6c82b6ef3ac0db83cc66b22d151ae4cfe1d286de30352073c1452de89eaffc2f"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_and2_2.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_and2_2.sym",
+   "sha256": "c421df72dfcdb571981b0ea5b561c7d2ec919d5cc3f09ec5e0acafde93cac488"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_and3_1.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_and3_1.sym",
+   "sha256": "d44dff5d4b45c19faedeb18509cd9530020836f957a33861e3c87108821044c8"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_and3_2.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_and3_2.sym",
+   "sha256": "8658d1c99114b2b04be7ed209200e9627257047bbcd328f97902584ecba568d5"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_and4_1.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_and4_1.sym",
+   "sha256": "def56154c5404c070fdeb9a13f96740368b43c37d7ce5f55561eb02745f5fd4c"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_and4_2.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_and4_2.sym",
+   "sha256": "3139c53369399182b98bea253ddace6d436b9aabdaec106af2b08afbb0a83934"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_antennanp.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_antennanp.sym",
+   "sha256": "3d9c3df04b1bfadc4518fa6f996340206b9ec59bfcbef2a0c5770970e541c78c"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_buf_1.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_buf_1.sym",
+   "sha256": "98329174c9c5acddbe9604fe96af51ea3db05b4bc447e6b0e4d56556177d1af0"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_buf_16.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_buf_16.sym",
+   "sha256": "42cb2052aa6c7a618bc87267266bb540ac204440e8e820c46a75df4335bf0242"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_buf_2.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_buf_2.sym",
+   "sha256": "9903951cf1647615bac28669581975622fae3c31db9a5af334368843bde7f2c1"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_buf_4.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_buf_4.sym",
+   "sha256": "98176fd6c997c821ba6a20c4251ba8bec0d941c98d1e4272b38b9406e9b6406e"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_buf_8.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_buf_8.sym",
+   "sha256": "4bb50447815d870a33b5b833af647ef79619788d9310919828f6c3170e36168c"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_decap_4.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_decap_4.sym",
+   "sha256": "17edecb6a1bd469c926398fb0d29ae0d7fa650fb44e78a99edf0c04bb91f9eda"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_decap_8.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_decap_8.sym",
+   "sha256": "faca443ca4a733ae98b9a372164aabddb1001a2ba97dacdeafad9f12b3f574e4"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_dfrbp_1.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_dfrbp_1.sym",
+   "sha256": "5fc0c7a4da28230e8379f631a81e7480488ee835d850191b26e1d161b2fdb2a8"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_dfrbp_2.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_dfrbp_2.sym",
+   "sha256": "46dd9ef4e4c7d53017d81b2c6852571bb2ef31099ff4908a8ef8c28b2e1965b9"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_dfrbpq_1.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_dfrbpq_1.sym",
+   "sha256": "24d5e5c326a426e294ba91b345ae3a3509bd16791486ec16b1b2e10a0cddc99b"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_dfrbpq_2.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_dfrbpq_2.sym",
+   "sha256": "227c235c9a96cb32f4bd920d470a18fe5898deb2c62294747f034b9483fe0cad"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_dlhq_1.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_dlhq_1.sym",
+   "sha256": "629284a3b5634be8829112531646d0edb8dd7c164f6f9ec513facf175dc0d29b"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_dlhr_1.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_dlhr_1.sym",
+   "sha256": "a31fd3b1a40ebdd7b139382a2e89810bebf569881ca9dc8424c2e2cef8f0a78d"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_dlhrq_1.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_dlhrq_1.sym",
+   "sha256": "4c50d067d179e180e1f411fa79fdcf778958c8a62804df2fa784f9ff1e57702b"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_dllr_1.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_dllr_1.sym",
+   "sha256": "d97ec30bf20cb536ab92b9181eb79863cd6e4f208f023442bda735a67924d95d"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_dllrq_1.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_dllrq_1.sym",
+   "sha256": "226e63a6c7e82cb67e23e238cb95b68630a8d43213e17b339ef45f58d58331c5"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_dlygate4sd1_1.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_dlygate4sd1_1.sym",
+   "sha256": "3afb51976bb101dddb02e215db628e3be142e1f4045d5d885555fb65bb503169"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_dlygate4sd2_1.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_dlygate4sd2_1.sym",
+   "sha256": "fc50d9b8bb879745849b748d8c7df4f2853b41bfbd3dfec9e8c0a408666068ea"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_dlygate4sd3_1.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_dlygate4sd3_1.sym",
+   "sha256": "6b8b2a51a46bf4e3cf1454e810ff6d88b9c475e4d03f702c7028fde9ca4b20e0"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_ebufn_2.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_ebufn_2.sym",
+   "sha256": "24e1d5f06fb579793d3cd1553a7c295cb3cb32fa790d6325789f06323acf417b"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_ebufn_4.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_ebufn_4.sym",
+   "sha256": "ef7034368e6b0cb1adc6dfa8e871482f01b86a37270e9c122ef4f9f77e13c449"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_ebufn_8.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_ebufn_8.sym",
+   "sha256": "426c151fa8c08f9accaa26e1faa37de80e79b4052d06158aec89eac59942619b"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_einvn_2.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_einvn_2.sym",
+   "sha256": "9fc83b5b7edc55d47064680a62a935874077949286afbdce8a7ade41b293d93d"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_einvn_4.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_einvn_4.sym",
+   "sha256": "81ba8594caa770f7c036b164da3cd7c4e0716d8c05adaa6c1f135c4fd061efe5"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_einvn_8.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_einvn_8.sym",
+   "sha256": "eae9df66ad922116e014bf2afc34aeecc916526ad533946217be17c5e41683e0"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_fill_1.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_fill_1.sym",
+   "sha256": "f03906c8d1e8a75435a613e5459357f7fee4da568fcf40aa6d152cdf4b8199f1"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_fill_2.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_fill_2.sym",
+   "sha256": "8ec0cb8b270f8fe462a18f3705bd9477ddcf64c87994cceddf2c8c5373bb4b06"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_fill_4.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_fill_4.sym",
+   "sha256": "846a54a641026a61a84db7ac749435e418fc480ac8dc9234e1afb5b10e1b1799"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_fill_8.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_fill_8.sym",
+   "sha256": "d65e6052a9b57de6879f27dcfa0c635005133e4fb4658d2af7b29d929102350f"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_inv_1.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_inv_1.sym",
+   "sha256": "d985e53c195b31c2ca51f676c67723823674548d3fe975d1ba01572b501124ab"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_inv_16.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_inv_16.sym",
+   "sha256": "d5373bf43bc73f5e3d6e8bebc115b272c6925a78aa4f0ba9bb99f16daec1de2e"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_inv_2.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_inv_2.sym",
+   "sha256": "c95c40135f30a59ab759308b1033913f1854d9236ae9624da9bdd84cb8f11f9a"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_inv_4.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_inv_4.sym",
+   "sha256": "49a84645eb8d411a89f42da216bc863cd80b93ce22dfe48af0070b154ab7c05b"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_inv_8.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_inv_8.sym",
+   "sha256": "50a386613e96a150bf9e22bde6349448ae9cf16631f2791c4e257139857c886e"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_lgcp_1.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_lgcp_1.sym",
+   "sha256": "b56146347726104019c70c56a60055a75b6b138214d6021ef77852f8382f3150"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_mux2_1.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_mux2_1.sym",
+   "sha256": "2f329596ca2c417edf82b94c867e6422f147aaf9f6962b4f78bd2ab9917e93cd"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_mux2_2.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_mux2_2.sym",
+   "sha256": "4489eeab7827d4c8e47197ad8b9d7036a22c0db5670afbfa159670da5b6b9249"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_mux4_1.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_mux4_1.sym",
+   "sha256": "a1e14edf43b5f952389ba09998d04e1af0c437e4ff24b455645bea3ade60110f"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_nand2_1.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_nand2_1.sym",
+   "sha256": "7ca665e67365211919bd0d6f459ca51d048a151f86b60e4d090edc05dca009e0"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_nand2_2.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_nand2_2.sym",
+   "sha256": "392cd8ddfa40f2d23d17ebc18546783b9f20c35f2e6f8396aa59af5fabf7ae61"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_nand2b_1.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_nand2b_1.sym",
+   "sha256": "150e0dc68e8d480f9358ebfbd9fdf2a4a10ab30951fb7fc257fcc2e700afd432"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_nand2b_2.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_nand2b_2.sym",
+   "sha256": "e49e7377cc88611c5c8d18dfbdbfa04c454914b267ad9eea268850a0d3da919b"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_nand3_1.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_nand3_1.sym",
+   "sha256": "0186e77089ac649bab408cbeb1eef99ca835bc9ced53b59619bdb8707894416a"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_nand3b_1.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_nand3b_1.sym",
+   "sha256": "95bfe8b33387834d5d5ee3cec1f74d0db0325dde4e2e1204e4ef6a21c4484ec0"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_nand4_1.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_nand4_1.sym",
+   "sha256": "19e5e13d090e8cef5a8fdb60733f53d65cb6c0063edf24ce93f4615d20c1e8f7"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_nor2_1.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_nor2_1.sym",
+   "sha256": "167526ad1066ebe34cc27a372589dbc5b1c22393d006fca8f6063653adfd7961"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_nor2_2.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_nor2_2.sym",
+   "sha256": "6e0cc38cb25428c53fc5f6a0612dfcc28bb1d9d686937e74437a68f5a32fae37"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_nor2b_1.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_nor2b_1.sym",
+   "sha256": "3e28829df38690eaa593c70fdebdcb73d5334d007104e6a74ed5c865974f77dd"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_nor2b_2.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_nor2b_2.sym",
+   "sha256": "75d0a014a079524b0b21b421cdd4318defa849b27ca3cec3aea9608c403d82aa"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_nor3_1.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_nor3_1.sym",
+   "sha256": "64b923b4010667695840a0037ed81a6eea96ba3778ba4aca77ea33c2d7b9c3cc"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_nor3_2.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_nor3_2.sym",
+   "sha256": "269eb0e46db9a35032a29323411f0b0338f16e1c8121dde6266f66f41d413392"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_nor4_1.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_nor4_1.sym",
+   "sha256": "7b57e7689a0a546f429e1e7e5d037daf4ad628e6ff8fee29a2ecec775dd23dcc"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_nor4_2.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_nor4_2.sym",
+   "sha256": "9b9c9da47c636982ce86fcb43de1ddc817eb440095b6ebc3f8507cc376d2e15f"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_o21ai_1.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_o21ai_1.sym",
+   "sha256": "bd5c7ae1fba7635f6757cfc5665fb65f4aef101ce5368db2bedcef9a9d2ce04e"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_or2_1.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_or2_1.sym",
+   "sha256": "4c4bb99378d8bcc184133bfb69c85ce9d5ea11282e5ce8fc7100b526c80e2e1d"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_or2_2.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_or2_2.sym",
+   "sha256": "f87cf793bd1d107279e3e3776bd5d190e89412382e4094070f715c58ec83b674"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_or3_1.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_or3_1.sym",
+   "sha256": "2f12ca8f7620383038b09868d1d3f73c8b82395981d017aae1e45a512a92ff84"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_or3_2.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_or3_2.sym",
+   "sha256": "f077e70f10a5edd3fc20623b3624d1b47de98c02a066ff557bf88661fd9ec452"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_or4_1.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_or4_1.sym",
+   "sha256": "f2e1366cd9b040974c24fd92bd0ea41fce4bcfff45ef74c57acc292fb741f172"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_or4_2.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_or4_2.sym",
+   "sha256": "6834a1da468698adee1fb7de3407ffd04d060702dbe0b4f927f3d660c03a05fb"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_sdfbbp_1.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_sdfbbp_1.sym",
+   "sha256": "53a107f335b5106d5124d7fed578d0786fb1f70a69103b890f9ce1cd8bf789ce"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_sdfrbp_1.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_sdfrbp_1.sym",
+   "sha256": "d84cc841e893572e05ab87a303272b4881eb9ac31829bbdba13e5cee0ce46215"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_sdfrbp_2.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_sdfrbp_2.sym",
+   "sha256": "78e4cde9e3614657b01e387a4f6577419ef84d570ebe063ad5e8fe7cac83de25"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_sdfrbpq_1.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_sdfrbpq_1.sym",
+   "sha256": "2897792830a06edfd5015cccf141ad0e7dcd2c5faa1fb910f8a5a1c0743b52e1"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_sdfrbpq_2.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_sdfrbpq_2.sym",
+   "sha256": "a55c0af0c554c031c90c3d72e64751348bfaa87050b42d67ce4149c8dcf411ab"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_sighold.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_sighold.sym",
+   "sha256": "a80f9fd4013747087f38619c147a1fb46f264e2eedb6b19c0e0bf579d6f37058"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_slgcp_1.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_slgcp_1.sym",
+   "sha256": "581247d92b3d6fc940cbeb889865259996f0621960679ff19eccd35021d3f8d0"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_tiehi.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_tiehi.sym",
+   "sha256": "639615c194449e2cca14a4aa70a4367df4b93535387b0b7c6cc7452b609806e3"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_tielo.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_tielo.sym",
+   "sha256": "0426c4387c74a818c863775d5d7d8c441f2ac0c969c07686ca9572023d880d8a"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_xnor2_1.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_xnor2_1.sym",
+   "sha256": "4aba5f8f26494d19737980d8261afd44ddfbdb61f35520f29da47a7313028a24"
+  },
+  "pdk/xschem/sg13g2_stdcell/sg13g2_xor2_1.sym": {
+   "source": "libs.ref/sg13g2_stdcell/sym/xschem/sg13g2_xor2_1.sym",
+   "sha256": "6c11a4b65ef23def27a195aba010c2cdfb5f2267b9799098a59fec4c33e77f07"
   },
   "pdk/xyce/models/capacitors_mod.lib": {
    "source": "libs.tech/xyce/models/capacitors_mod.lib",
