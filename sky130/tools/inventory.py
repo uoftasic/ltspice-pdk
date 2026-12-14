@@ -140,7 +140,7 @@ def main():
                f"{dict(sorted(expr_params[dev].items()))}",
                f"- identifiers referenced but not defined as .param: {sorted(undefined[dev]) or 'none'}", ""]
 
-    md += ["## Expression functions used", f"{dict(funcs_used)}", "",
+    md += ["## Expression functions used", f"{dict(sorted(funcs_used.items()))}", "",
            "## Union of model parameter names in target devices", "",
            ", ".join(sorted(all_param_names)), ""]
     report["targets"] = {d: {k: v for k, v in per_dev[d].items() if not k.startswith("_")} for d in TARGETS}
