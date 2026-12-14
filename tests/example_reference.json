@@ -1,0 +1,5 @@
+{
+ "_comment": "Measurements from the shipped LTspice examples, run in ngspice 47 (iic-osic-tools 2026.11) on the converted libraries. tests/ngspice_compare.py checks ngspice against these within 0.1 %; tests/ltspice_checks.py checks LTspice within 1 %.",
+ "sky130/out/examples/inverter_tt.net": {"tpd_hl": 2.72514e-11, "tpd_lh": 3.17405e-11},
+ "gf180/out/examples/inverter_tt.net": {"tphl": 7.12512e-11, "tplh": 7.87645e-11}
+}

@@ -35,3 +35,6 @@ __pycache__/
 /sky130/out/smoke/
 
 /downloads/*.tmp
+
+# Test reports from scripts/test-in-docker.sh
+/test-results/
