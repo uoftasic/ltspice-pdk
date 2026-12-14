@@ -22,7 +22,7 @@ Community LTspice ports of SKY130A, GF180MCU-D, and IHP SG13G2. Download the ZIP
 
 ### Use in your own schematics
 
-Press **F2** and browse to the `sky130` or `gf180` component folder. If it doesn't appear, add the full path to the installed `lib\sym` folder under **Settings → Search Paths → Symbol Search Paths**.
+Add the full path to the installed `lib\sym` folder under **Settings → Search Paths → Symbol Search Paths**, then press **F2** and browse to the `sky130` or `gf180` component folder. In LTspice 26 the path is needed even when the folder appears under F2: without it, a schematic run in batch mode leaves the PDK transistors out of the netlist without an error.
 
 Add a SPICE directive for each library your circuit uses, with one corner section per library. The following typical-corner directives use full paths. Substitute the path to your LTspice User Files folder.
 
@@ -66,6 +66,6 @@ After refreshing the converter outputs, rebuild the linked downloads from the re
 python tools/package_pdks.py
 ```
 
-Commit the refreshed ZIPs in `downloads/` alongside the generated library changes. The README links serve those archives directly on GitHub, and the same ZIPs can be attached to a release.
+Commit the refreshed ZIPs in `downloads/` alongside the generated library changes. [TESTING.md](TESTING.md) describes the test suite, which checks that the committed outputs and ZIPs match a fresh regeneration. The README links serve those archives directly on GitHub, and the same ZIPs can be attached to a release.
 
 The PDK-derived files retain their upstream license terms. Each package includes the [Apache 2.0 license text](licenses/Apache-2.0.txt) and its [upstream notices](licenses/). The ports were developed against LTspice 24.1.9 on Windows. Use the original foundry models with a supported flow for sign-off.
