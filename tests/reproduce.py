@@ -151,4 +151,9 @@ def run(repo: Path, results_dir: Path) -> list[Result]:
         if failures:
             msg += f"; out of date: {failures[:10]}"
         results.append(Result(f"up to date: {project}", not failures, msg))
+
+    # Put the committed files back, so later stages test what is committed
+    # rather than this run's regeneration.
+    for f, data in committed.items():
+        f.write_bytes(data)
     return results
