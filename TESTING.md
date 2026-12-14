@@ -68,6 +68,16 @@ make test-ltspice    # builds ltspice-pdk-ltspice:local on first use
 
 The stage installs each download ZIP into the LTspice User Files folder as the README describes, runs every shipped example with `LTspice.exe -b`, and checks that the log has no errors. The example delays must be within 1 % of the ngspice reference. That limit is looser than the ngspice one because the two simulators control the time step differently.
 
+### IHP MOSFET sweeps in LTspice
+
+`tests/ihp_mos_sweeps.py` compares the four IHP MOSFETs in `ihp_sg13g2_mos.lib` with the PDK's PSP model in ngspice. It runs 192 DC curves: Id-Vg at two drain biases and Id-Vd at two gate biases, on TT at 27 °C for four sizes including minimum L, on SS, FF, SF and FS, and on TT at -40 °C and 125 °C. It needs both images and took 37 minutes on the test machine, so it is not part of `make test`:
+
+```sh
+make test-ihp-mos    # report in test-results/ihp_mos_sweeps/report.md
+```
+
+Each curve fails if LTspice does not finish it, or if its relative error exceeds 0.5% where the ngspice |Id| is above 1 nA and above 0.1% of the curve's peak. The LTspice decks use supply/500 steps and sweep Id-Vd from the supply down to 0 V. `ihpsg13/USAGE.md` explains why.
+
 ## Continuous integration
 
 `.github/workflows/test.yml` runs `scripts/test-in-docker.sh` on pull requests and on pushes to `main`, and uploads `test-results/` as an artifact. The LTspice stage does not run in CI.
